@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T03:01:14.148999+09:00",
+  "fetched_at": "2026-11-29T03:31:11.386689+09:00",
   "security_news": [
     {
       "title": "[뉴스이슈&비즈] GS, 동해에 1.2GW 첫 삽…AI 전력전쟁 뛰어들었다",
@@ -4428,18 +4428,6 @@
       "source": "naver",
       "published": "2026-11-26T04:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "미 법원, 북한 IT 인력 연루 가상자산 94만 달러 몰수 결정",
-      "summary": "트랜스텔레콤은 지난 2017년부터 북한 정부에 인터넷 접속을 제공해 왔으며, 같은 대역의 인터넷 주소는 다른 북한 IT 인력 수사에서도 표적 이메일 해킹 등에 쓰인 것으로 확인됐다고 판결문은 전했습니다.FBI는...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 북한 IT 인력 연루 가상자산 94만 달러 몰수 결정\n2. 트랜스텔레콤, 북한 정부에 인터넷 접속 제공하며 범죄 악용\n3. FBI, 표적 이메일 해킹 등 북한 IT 인력 수사 확대",
-      "link": "https://www.voakorea.com/a/us-court-dprk-it-worker-usdt-forfeiture/8227909.html",
-      "source": "naver",
-      "published": "2026-11-26T03:16:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4876,21 +4864,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-134070",
       "source": "cvefeed",
       "published": "2026-11-26T04:37:43+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-99811 - vfio/cdx: prevent read-only region mappings from becoming writable",
-      "summary": "CVE ID :CVE-2026-99811\n  \nPublished : Nov. 25, 2026, 6:26 p.m. | 35 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nvfio/cdx: prevent read-only region mappings from becoming writable\n\nvfio_cdx_mmap() rejects writable mappings of regions without the WRITE\nflag, but leaves VM_MAYWRITE set.  Userspace can map such a region\nread-only and then upgrade the mapping to writable with mprotect(),\nwriting to MMIO regions the device marks read-only.\n\nClear VM_MAYWRITE for regions without the WRITE flag, as i915 does for\nits read-only objects and as fixed in drm/vc4 (CVE-2026-68445),\ndrm/panthor (CVE-2024-53071) and commit a5edadbae57e (\"ptp: vmclock:\nprevent read-only mappings from becoming writable\").\n\nNote this is defensive hardening: no in-tree cdx device currently\npublishes a region without the WRITE flag.  The guard costs nothing and\nkeeps the mmap() interface honest if a read-only region ever appears.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-99811\n  \nPublished : Nov. 25, 2026, 6:26 p.m. | 35 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nvfio/cdx: prevent read-only region mappings from becoming writable\n\nvfio_cdx_mmap() rejects writable mappings of regions without the WRITE\nflag, but leaves VM_MAYWRITE set.  Userspace can map such a region\nread-only and then upgrade the mapping to writable with mprotect(),\nwriting to MMIO regions the device marks read-only.\n\nClear VM_MAYWRITE for regions without the WRITE flag, as i915 does for\nits read-only objects and as fixed in drm/vc4 (CVE-2026-68445),\ndrm/panthor (CVE-2024-53071) and commit a5edadbae57e (\"ptp: vmclock:\nprevent read-only mappings from becoming writable\").\n\nNote this is defensive hardening: no in-tree cdx device currently\npublishes a region without the WRITE flag.  The guard costs nothing and\nkeeps the mmap() interface honest if a read-only region ever appears.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-99811\n2. 26.11.26 오전3:26\n3. In the Linux kernel, the following vulnerability h",
-      "cve_id": "CVE-2026-99811",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-99811",
-      "source": "cvefeed",
-      "published": "2026-11-26T03:26:11+09:00",
       "lang": "en"
     }
   ],
