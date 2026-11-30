@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-01T04:02:24.465602+09:00",
+  "fetched_at": "2026-12-01T04:32:27.155728+09:00",
   "security_news": [
+    {
+      "title": "쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출",
+      "summary": "글로벌 사이버 보안 기업 크라우드스트라이크가 올 3월 발표한 '2026 글로벌 위협 보고서'에 따르면 AI 기반... 산업계와 보안업계는 AI로 인해 해킹 공격의 양상이 근본적으로 달라진 만큼, 정부가 과징금 같은 사후...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출 글로벌 사이버 보안 \n2. 산업계와 보안업계는 AI로 인해 해킹 공격의 양상이 근본적으로 달라진 만큼, 정부가 과징금",
+      "link": "https://n.news.naver.com/mnews/article/469/0000968700?sid=101",
+      "source": "naver",
+      "published": "2026-12-01T04:31:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "[기고]징벌적 과징금 제재의 그늘",
+      "summary": "지난 10월 AI를 이용해 국내 대기업, 대학, 병원, 골프장 등 90개 업체를 해킹해 820만건의 정보를 빼간 일당이 붙잡혔는데 이들은 피해 업체들에게 '정보 유출 사실을 외부에 알리겠다'고 협박하며 돈을 요구했다고 한다....",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 지난 10월 AI를 이용해 국내 대기업, 대학, 병원, 골프장 등 90개 업체를 해킹해 8",
+      "link": "https://n.news.naver.com/mnews/article/008/0005448620?sid=110",
+      "source": "naver",
+      "published": "2026-12-01T04:30:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
       "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.\nThe post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
@@ -3603,6 +3627,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-137185 - Code Graph RAG: EXECUTE_SHELL allowlist and dangerous-pattern blacklist both miss xargs  -c — approved/yolo shell commands reach unconfined RCE",
+      "summary": "CVE ID :CVE-2026-137185\n  \nPublished : Nov. 30, 2026, 6:38 p.m. | 21 minutes ago\n  \nDescription :Code Graph RAG is an AI-powered knowledge graph and retrieval system for querying, understanding, and editing multi-language codebases. In 0.0.844 and earlier, execute_shell_command in codebase_rag/tools/shell_command.py validates only the base command, not the program launched by allowlisted xargs. Its dangerous-pattern filter misses Python interpreter code using modules such as subprocess instead of importing os, allowing an unlisted interpreter to execute arbitrary code. An attacker influencing a model-issued command can execute code outside the project root as the process user after human approval in default mode, or without approval in --yolo mode. The noninteractive shell wrapper does not allow xargs. This issue is fixed in 0.0.845.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-137185\n  \nPublished : Nov. 30, 2026, 6:38 p.m. | 21 minutes ago\n  \nDescription :Code Graph RAG is an AI-powered knowledge graph and retrieval system for querying, understanding, and editing multi-language codebases. In 0.0.844 and earlier, execute_shell_command in codebase_rag/tools/shell_command.py validates only the base command, not the program launched by allowlisted xargs. Its dangerous-pattern filter misses Python interpreter code using modules such as subprocess instead of importing os, allowing an unlisted interpreter to execute arbitrary code. An attacker influencing a model-issued command can execute code outside the project root as the process user after human approval in default mode, or without approval in --yolo mode. The noninteractive shell wrapper does not allow xargs. This issue is fixed in 0.0.845.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-137185\n2. 26.12.01 오전3:38\n3. Code Graph RAG is an AI-powered knowledge graph an",
+      "cve_id": "CVE-2026-137185",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137185",
+      "source": "cvefeed",
+      "published": "2026-12-01T03:38:13+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-137021 - enclave-os-mini: vault wrap accepted a caller-supplied AES-GCM nonce, allowing nonce reuse",
       "summary": "CVE ID :CVE-2026-137021\n  \nPublished : Nov. 30, 2026, 5:12 p.m. | 12 minutes ago\n  \nDescription :Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to enclave-vaults version 0.33.0, Enclave OS Mini's handle_wrap operation accepted the caller-supplied iv_b64 value and passed it to aes_gcm_seal as the AES-256-GCM nonce. A principal authorized for Wrap could reuse a nonce under the same key across multiple plaintexts when using a client path that forwarded the nonce, allowing an observer of the resulting ciphertexts to derive plaintext relationships and recover authentication material needed to forge ciphertexts accepted by Unwrap. The Privasys vault serve PKCS#11 key-value shim forwarded the nonce, while the KMIP gateway did not. The issue primarily violates the expectations of consumers of wrapped ciphertexts and is most significant for directly authored Wrap-only policies. This issue is fixed in enclave-vaults version 0.33.0.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
