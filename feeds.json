@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-01T05:02:38.209453+09:00",
+  "fetched_at": "2026-12-01T05:32:23.102632+09:00",
   "security_news": [
+    {
+      "title": "미국도 'AI 안경' 골머리…SAT도 뚫렸다",
+      "summary": "미국판 수능 'SAT'를 시행하는 기관도 AI 해킹공격을 받았습니다. 김주영 기자입니다. [기자] AI 안경에게... 미국 대학입학시험 SAT를 주관하는 칼리지보드는 최근 해킹공격으로 일부 개인정보가 유출됐다고 밝혔습니다....",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 미국도 'AI 안경' 골머리…SAT도 뚫렸다 미국판 수능 'SAT'를 시행하는 기관도 AI\n2. [기자] AI 안경에게...\n3. 미국 대학입학시험 SAT를 주관하는 칼리지보드는 최근 해킹공격으로 일부 개인정보가 유출됐다",
+      "link": "https://n.news.naver.com/mnews/article/422/0000931501?sid=104",
+      "source": "naver",
+      "published": "2026-12-01T05:26:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "[마감 후] AI 혼란이 정부에 던진 숙제",
+      "summary": "계속되는 대규모 해킹과 개인정보 유출, 기업의 영업비밀 유출 가능성에 대한 준비는 하고 있을까. 한 보안 전문 관계자는 \"2, 3개월간 어떻게 준비하고 대응하느냐에 따라 피해 규모가 상당히 달라질 것\"이라고 뀌뜀했다....",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [마감 후] AI 혼란이 정부에 던진 숙제 계속되는 대규모 해킹과 개인정보 유출, 기업의 \n2. 한 보안 전문 관계자는 \"2, 3개월간 어떻게 준비하고 대응하느냐에 따라 피해 규모가 상당",
+      "link": "https://www.etoday.co.kr/news/view/2654813",
+      "source": "naver",
+      "published": "2026-12-01T05:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[취재수첩] 내년, AI가 몰고 올 더 큰 소용돌이… 한국은 준비됐나",
       "summary": "하루가 멀다 하고 기업과 기관의 해킹·정보 유출 소식이 들려온다. AI는 취약점 탐색과 공격 자동화에 활용되며 사이버 위협의 속도와 규모를 바꾸고 있다. 전문가들은 AI를 악용한 공격이 더욱 정교해질 것으로...",
@@ -3639,6 +3663,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-137162 - Quadratic CPU consumption in mdex auto-close block quote prefix expansion",
+      "summary": "CVE ID :CVE-2026-137162\n  \nPublished : Nov. 30, 2026, 7:17 p.m. | 18 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who supplies Markdown to exhaust CPU via a long run of block quote markers when auto-close is enabled.\n\nWhen Markdown is rendered with auto_close: true or through MDEx.stream/2, MDEx.FragmentParser checks whether the last paragraph ends in an incomplete link reference definition. If that paragraph contains >, each line's leading quote prefix is expanded by expand_quote_prefix/2 in lib/mdex/fragment_parser.ex. That function is body-recursive and prepends each character to the prefix built so far, copying it again for every leading space, tab or >, so a line of N such bytes costs O(N²). The prefix length is not bounded. A single line of a few hundred kilobytes of > ties up a scheduler for seconds, while the same input renders in milliseconds with auto-close off.\n\nThis issue affects mdex: from 0.14.2 before 0.15.0.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-137162\n  \nPublished : Nov. 30, 2026, 7:17 p.m. | 18 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who supplies Markdown to exhaust CPU via a long run of block quote markers when auto-close is enabled.\n\nWhen Markdown is rendered with auto_close: true or through MDEx.stream/2, MDEx.FragmentParser checks whether the last paragraph ends in an incomplete link reference definition. If that paragraph contains >, each line's leading quote prefix is expanded by expand_quote_prefix/2 in lib/mdex/fragment_parser.ex. That function is body-recursive and prepends each character to the prefix built so far, copying it again for every leading space, tab or >, so a line of N such bytes costs O(N²). The prefix length is not bounded. A single line of a few hundred kilobytes of > ties up a scheduler for seconds, while the same input renders in milliseconds with auto-close off.\n\nThis issue affects mdex: from 0.14.2 before 0.15.0.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-137162\n2. 26.12.01 오전4:17\n3. Inefficient Algorithmic Complexity vulnerability i",
+      "cve_id": "CVE-2026-137162",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137162",
+      "source": "cvefeed",
+      "published": "2026-12-01T04:17:55+09:00",
+      "lang": "fr"
+    },
     {
       "title": "CVE-2026-137185 - Code Graph RAG: EXECUTE_SHELL allowlist and dangerous-pattern blacklist both miss xargs  -c — approved/yolo shell commands reach unconfined RCE",
       "summary": "CVE ID :CVE-2026-137185\n  \nPublished : Nov. 30, 2026, 6:38 p.m. | 21 minutes ago\n  \nDescription :Code Graph RAG is an AI-powered knowledge graph and retrieval system for querying, understanding, and editing multi-language codebases. In 0.0.844 and earlier, execute_shell_command in codebase_rag/tools/shell_command.py validates only the base command, not the program launched by allowlisted xargs. Its dangerous-pattern filter misses Python interpreter code using modules such as subprocess instead of importing os, allowing an unlisted interpreter to execute arbitrary code. An attacker influencing a model-issued command can execute code outside the project root as the process user after human approval in default mode, or without approval in --yolo mode. The noninteractive shell wrapper does not allow xargs. This issue is fixed in 0.0.845.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
