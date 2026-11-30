@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T01:34:43.102332+09:00",
+  "fetched_at": "2026-12-01T02:01:12.762347+09:00",
   "security_news": [
     {
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -3627,6 +3627,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-107690 - SQL Injection via Sort Parameter in Cloud Native Coverity (CNC)",
+      "summary": "CVE ID :CVE-2026-107690\n  \nPublished : Nov. 30, 2026, 4:25 p.m. | 33 minutes ago\n  \nDescription :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Cloud Native Coverity (CNC) allows an authenticated user to read arbitrary data from the application database via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.\n\n\n\nCNC uses a managed PostgreSQL database in which the application role is not a superuser and cannot access the host filesystem, so the impact is limited to disclosure of database contents (including credential hashes); remote code execution is not reachable.\n\n\n\nThe read capability is complete (any database content is reachable), but data is returned through a rate-limited, chunked error-oracle (an integer-cast error that reflects roughly one value per request), so bulk extraction is slow and generates a high volume of database errors that make it readily detectable; targeted reads of a specific value are inexpensive.\n\n\n\nIn the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-107690\n  \nPublished : Nov. 30, 2026, 4:25 p.m. | 33 minutes ago\n  \nDescription :Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Cloud Native Coverity (CNC) allows an authenticated user to read arbitrary data from the application database via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.\n\n\n\nCNC uses a managed PostgreSQL database in which the application role is not a superuser and cannot access the host filesystem, so the impact is limited to disclosure of database contents (including credential hashes); remote code execution is not reachable.\n\n\n\nThe read capability is complete (any database content is reachable), but data is returned through a rate-limited, chunked error-oracle (an integer-cast error that reflects roughly one value per request), so bulk extraction is slow and generates a high volume of database errors that make it readily detectable; targeted reads of a specific value are inexpensive.\n\n\n\nIn the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-107690\n2. 26.12.01 오전1:25\n3. Improper Neutralization of Special Elements used i",
+      "cve_id": "CVE-2026-107690",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-107690",
+      "source": "cvefeed",
+      "published": "2026-12-01T01:25:40+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-119226 - Reprise License Manager Unauthenticated Remote File Creation and Truncation via Logging Directives",
       "summary": "CVE ID :CVE-2026-119226\n  \nPublished : Nov. 30, 2026, 2:24 p.m. | 55 minutes ago\n  \nDescription :Missing authentication for command in the license protocol of Reprise Software Reprise License Manager allows an unauthenticated remote attacker to create or truncate files via attacker-controlled logging directives. \nThe command overwrites the rlm.opt options file with attacker-supplied content, which the daemon immediately parses without requiring a restart.\nDirectives accept file paths and cause the daemon to open the specified files for writing. Existing writable files can be truncated immediately, and new files can be created where permitted by the daemon's privileges, regardless of whether log data is subsequently written.\nThis can cause file integrity loss and denial of service.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
