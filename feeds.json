@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T21:32:17.548619+09:00",
+  "fetched_at": "2026-12-01T22:01:15.467632+09:00",
   "security_news": [
     {
       "title": "개인정보 유출에 불운 겹친 아비즈, 퍼블로그 수습·잉크사자 종료",
@@ -4575,6 +4575,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-59110 - WinLats built-in FTP auto-updater executes downloaded code without integrity verification",
+      "summary": "CVE ID :CVE-2026-59110\n  \nPublished : Dec. 1, 2026, 12:17 p.m. | 27 minutes ago\n  \nDescription :The built-in FTP auto-update feature in WinLats 3.04 (winlats.exe) by SIA Assako Smart retrieves a replacement archive (WINLATS.ARJ) over cleartext, unauthenticated FTP from a hardcoded host (www.assako.lv) using hardcoded credentials, extracts it with ARJ E -y, and installs the contained winlats.exe with no code-signing, hash, or integrity verification. Because the update domain assako.lv was unregistered at disclosure, a remote unauthenticated attacker who registers it (or performs MITM on the cleartext channel) can serve an attacker-controlled executable, yielding arbitrary code execution as the local user when a user initiates the in-app update.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-59110\n  \nPublished : Dec. 1, 2026, 12:17 p.m. | 27 minutes ago\n  \nDescription :The built-in FTP auto-update feature in WinLats 3.04 (winlats.exe) by SIA Assako Smart retrieves a replacement archive (WINLATS.ARJ) over cleartext, unauthenticated FTP from a hardcoded host (www.assako.lv) using hardcoded credentials, extracts it with ARJ E -y, and installs the contained winlats.exe with no code-signing, hash, or integrity verification. Because the update domain assako.lv was unregistered at disclosure, a remote unauthenticated attacker who registers it (or performs MITM on the cleartext channel) can serve an attacker-controlled executable, yielding arbitrary code execution as the local user when a user initiates the in-app update.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-59110\n2. 26.12.01 오후9:17\n3. The built-in FTP auto-update feature in WinLats 3.",
+      "cve_id": "CVE-2026-59110",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59110",
+      "source": "cvefeed",
+      "published": "2026-12-01T21:17:34+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-118787 - NXP rpmsg-lite TOCTOU Race Condition in Shared-Memory Message Handling Leads to Out-of-Bounds Access",
       "summary": "CVE ID :CVE-2026-118787\n  \nPublished : Dec. 1, 2026, 11:01 a.m. | 26 minutes ago\n  \nDescription :A time-of-check to time-of-use (TOCTOU) race condition in\nNXP rpmsg-lite before v5.6.0 may allow a compromised peer core to modify\nmessage-handling state held in shared memory, potentially resulting in\nout-of-bounds memory access, denial of service, or memory corruption on the\nreceiving core. Software version 26.12.00-pvw2 has fixed this issue.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
