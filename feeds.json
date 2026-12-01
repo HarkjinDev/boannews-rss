@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T02:01:38.010658+09:00",
+  "fetched_at": "2026-12-02T02:32:23.037222+09:00",
   "security_news": [
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 왓츠앱, 오래된 iOS 취약점 악용한 악성코드 확산 경고\n2. 웹사이트 방문만으로 아이폰 감염, 왓츠앱 포함 모든 앱 위험\n3. 최신 iOS 업데이트로 아이폰 사용자 보호 촉구",
+      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "thehackernews",
+      "published": "2026-12-02T01:50:26+09:00",
+      "lang": "en"
+    },
     {
       "title": "옵스나우, 개인정보·클라우드 정보 유출···국제인증 석 달여 만",
       "summary": "개발·운영·개인정보 관리체계를 검증받고 금융·공공 고객의 보안 실사 대응 기반을 확보했다고... AWS·Azure·GCP 등 멀티 클라우드 환경의 비용·자원·성능·보안을 통합 관리하는 옵스나우 핀옵스(OpsNow FinOps)와...",
@@ -4587,6 +4599,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-141372 - Unlimited inflation of points, level and leaderboard position in The Hackers Labs Academy through repeatable awards for reversible actions",
+      "summary": "CVE ID :CVE-2026-141372\n  \nPublished : Dec. 1, 2026, 5:17 p.m. | 14 minutes ago\n  \nDescription :Improper Enforcement of a Single, Unique Action (CWE-837) in the leaderboard award paths of The Hackers Labs Academy allows any authenticated user to raise their own points, level and leaderboard position without limit, by repeating an action they are able to reverse themselves. LikeToggleView (backend/apps/community/views.py) creates a LeaderboardPoint of action LIKE_RECEIVED, worth 2 points, for the author of a post when a like is created; on the next call it deletes the Like row and leaves the point in place, so a like, unlike and like again sequence adds 2 points per cycle. That view carries no check that the liker is not the author of the post, so the sequence can be run against the user's own post, and its only permission class is IsAuthenticated. MarkLessonCompleteView (backend/apps/classroom/views.py) creates a LeaderboardPoint of action LESSON_COMPLETED, worth 20 points, under a guard on progress.completed, while its DELETE method sets completed back to False without removing the point, so the guard passes again and a complete, uncomplete and complete again sequence adds 20 points per cycle; that path additionally requires an active membership. No negative or compensating event exists for a reversed action. LeaderboardPoint.save recalculates user.points as the sum of every point row belonging to the user and persists it, the level property of the user model derives from user.points, and build_ranking orders the top 50 by that same sum, so an inflated total carries into the level and into the weekly, monthly and global rankings. This results in the points, level and ranking position of an account being settable to any value by that account alone.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-141372\n  \nPublished : Dec. 1, 2026, 5:17 p.m. | 14 minutes ago\n  \nDescription :Improper Enforcement of a Single, Unique Action (CWE-837) in the leaderboard award paths of The Hackers Labs Academy allows any authenticated user to raise their own points, level and leaderboard position without limit, by repeating an action they are able to reverse themselves. LikeToggleView (backend/apps/community/views.py) creates a LeaderboardPoint of action LIKE_RECEIVED, worth 2 points, for the author of a post when a like is created; on the next call it deletes the Like row and leaves the point in place, so a like, unlike and like again sequence adds 2 points per cycle. That view carries no check that the liker is not the author of the post, so the sequence can be run against the user's own post, and its only permission class is IsAuthenticated. MarkLessonCompleteView (backend/apps/classroom/views.py) creates a LeaderboardPoint of action LESSON_COMPLETED, worth 20 points, under a guard on progress.completed, while its DELETE method sets completed back to False without removing the point, so the guard passes again and a complete, uncomplete and complete again sequence adds 20 points per cycle; that path additionally requires an active membership. No negative or compensating event exists for a reversed action. LeaderboardPoint.save recalculates user.points as the sum of every point row belonging to the user and persists it, the level property of the user model derives from user.points, and build_ranking orders the top 50 by that same sum, so an inflated total carries into the level and into the weekly, monthly and global rankings. This results in the points, level and ranking position of an account being settable to any value by that account alone.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-141372\n2. 26.12.02 오전2:17\n3. Improper Enforcement of a Single, Unique Action (C",
+      "cve_id": "CVE-2026-141372",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141372",
+      "source": "cvefeed",
+      "published": "2026-12-02T02:17:39+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-135485 - Comodo Internet Security ccekrnl.sys Privilege Escalation via IOCTL 0x22e01f",
       "summary": "CVE ID :CVE-2026-135485\n  \nPublished : Dec. 1, 2026, 3:44 p.m. | 39 minutes ago\n  \nDescription :Comodo Internet Security through 13.0.0.8190 with Cleaning Essentials or Kill Switch installed contains a local privilege escalation vulnerability in the ccekrnl.sys kernel driver (all versions before 13.0.1.8194, shipped as ccekrnl.dat), which creates the \\Device\\CCEKrnl device without a security descriptor and exposes IOCTL 0x22e01f, which calls ZwOpenProcess from kernel mode with a caller-supplied process ID and access mask and returns the handle to the caller. Any authenticated local user can open the device and obtain a PROCESS_ALL_ACCESS handle to any process, bypassing all access checks including Protected Process Light. An attacker can use the returned handle to terminate any process on the system, including PPL-protected security software such as antivirus and EDR agents, by calling NtTerminateProcess. The same handle also enables full privilege escalation to SYSTEM, for example through parent process spoofing. The vulnerability is fixed in Comodo Internet Security 13.0.1.8194 (ccekrnl.sys 13.0.1.8194). The affected component was also shipped in Xcitium Client Security, from which it was removed by November 5, 2026, and the signed vulnerable driver can be loaded on other Windows hosts.\n  \nSeverity: 8.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
