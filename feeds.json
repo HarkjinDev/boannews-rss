@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-02T04:01:22.199295+09:00",
+  "fetched_at": "2026-12-02T04:31:18.232463+09:00",
   "security_news": [
+    {
+      "title": "\"은행 해킹, 중소기업 생산까지 위협…금융안정 새 위험\"[만났습니다]",
+      "summary": "최근에는 금융권 보안 전문기관인 금융보안원에서도 정보유출 사고가 났다. 일본에서는 지난 10월 증권사 해킹으로 주식이 무단 거래되는 사고가 터졌다. 금융권의 보안 취약점과 대응 체계를 점검해야 한다는 목소리가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 금융보안원, 일본 증권사 등 금융권 정보유출 사고 발생\n2. 중소기업 생산 시스템 노린 공격, 금융안정 위협 증대\n3. 금융권 보안 취약점 점검 및 대응 체계 강화 필요",
+      "link": "https://n.news.naver.com/mnews/article/018/0006418564?sid=101",
+      "source": "naver",
+      "published": "2026-12-02T04:11:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
       "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
@@ -4560,21 +4572,24 @@
       "source": "dailysecu",
       "published": "2026-11-29T04:37:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받...",
-      "summary": "행정기관 업무용 이메일 해킹 사고에서 정부가 확인한 것은 300여 개 계정에 비정상 접속이 있었다는... 300여 개는 비정상 접속 계정 수…피해 인원과는 차이 행안부가 유관기관으로부터 해킹 사실을 통보받은 날은 11월...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 행안부 업무메일 300여 계정 해킹, 비정상 접속 확인\n2. 민원인 개인정보 유출 통지, 피해 인원 미확인\n3. 유관기관으로부터 해킹 통보, 신속 대응 필요",
-      "link": "https://www.dailysecu.com/news/articleView.html?idxno=209825",
-      "source": "naver",
-      "published": "2026-11-29T04:18:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-140236 - node-tar: Archive framing differential: PAX `size` is still applied to GNU/PAX meta entries via `ReadEntry`, and related size/precedence inconsistencies",
+      "summary": "CVE ID :CVE-2026-140236\n  \nPublished : Dec. 1, 2026, 6:17 p.m. | 31 minutes ago\n  \nDescription :node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, ReadEntry still applies PAX size values to GNU and PAX metadata entries, causing node-tar to frame archive bodies differently from other tar implementations. Related inconsistencies can bypass maxMetaEntrySize and reverse local-versus-global PAX precedence. The output-archive variant requires the archive-file input repacking feature or Pack.add(ReadEntry); a mismatch between the declared header size and copied body bytes can create additional members in the output archive. Ordinary creation from filesystem inputs is not that repacking surface. This issue is fixed in version 8.0.0.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-140236\n  \nPublished : Dec. 1, 2026, 6:17 p.m. | 31 minutes ago\n  \nDescription :node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, ReadEntry still applies PAX size values to GNU and PAX metadata entries, causing node-tar to frame archive bodies differently from other tar implementations. Related inconsistencies can bypass maxMetaEntrySize and reverse local-versus-global PAX precedence. The output-archive variant requires the archive-file input repacking feature or Pack.add(ReadEntry); a mismatch between the declared header size and copied body bytes can create additional members in the output archive. Ordinary creation from filesystem inputs is not that repacking surface. This issue is fixed in version 8.0.0.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-140236\n2. 26.12.02 오전3:17\n3. node-tar is a tar archive manipulation library for",
+      "cve_id": "CVE-2026-140236",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140236",
+      "source": "cvefeed",
+      "published": "2026-12-02T03:17:27+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-141372 - Unlimited inflation of points, level and leaderboard position in The Hackers Labs Academy through repeatable awards for reversible actions",
       "summary": "CVE ID :CVE-2026-141372\n  \nPublished : Dec. 1, 2026, 5:17 p.m. | 14 minutes ago\n  \nDescription :Improper Enforcement of a Single, Unique Action (CWE-837) in the leaderboard award paths of The Hackers Labs Academy allows any authenticated user to raise their own points, level and leaderboard position without limit, by repeating an action they are able to reverse themselves. LikeToggleView (backend/apps/community/views.py) creates a LeaderboardPoint of action LIKE_RECEIVED, worth 2 points, for the author of a post when a like is created; on the next call it deletes the Like row and leaves the point in place, so a like, unlike and like again sequence adds 2 points per cycle. That view carries no check that the liker is not the author of the post, so the sequence can be run against the user's own post, and its only permission class is IsAuthenticated. MarkLessonCompleteView (backend/apps/classroom/views.py) creates a LeaderboardPoint of action LESSON_COMPLETED, worth 20 points, under a guard on progress.completed, while its DELETE method sets completed back to False without removing the point, so the guard passes again and a complete, uncomplete and complete again sequence adds 20 points per cycle; that path additionally requires an active membership. No negative or compensating event exists for a reversed action. LeaderboardPoint.save recalculates user.points as the sum of every point row belonging to the user and persists it, the level property of the user model derives from user.points, and build_ranking orders the top 50 by that same sum, so an inflated total carries into the level and into the weekly, monthly and global rankings. This results in the points, level and ranking position of an account being settable to any value by that account alone.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
