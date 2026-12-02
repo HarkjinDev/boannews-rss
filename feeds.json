@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T04:01:15.484791+09:00",
+  "fetched_at": "2026-12-03T04:31:13.865741+09:00",
   "security_news": [
     {
       "title": "FATF “미, 5년간 북한 관련 금융기관 68건 조사…2천100만 달러 자산 동...",
@@ -5139,6 +5139,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.\r",
+      "description": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. SSH Bots Are Guessing Passwords for AI Agents' Acc\n2. SANS_ISC\n3. People who&#;x26;#;39;ve set up an AI agent on a L",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33570",
+      "source": "sans_isc",
+      "published": "2026-12-03T04:16:07+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-92146 - CKAN MCP Server: SSRF guard bypass - isBlockedIp misses NAT64/6to4/IPv4-compatible IPv6 ranges (CVE-2026-61612 chain incomplete)",
       "summary": "CVE ID :CVE-2026-92146\n  \nPublished : Dec. 2, 2026, 6:19 p.m. | 42 minutes ago\n  \nDescription :CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.119, there is one missing normalization-and-classification pass in isBlockedIp. The affected ranges (64:ff9b::/96, 64:ff9b:1::/48, 2002::/16, ::/96) are not independently fixable — they are the same gap seen from different prefixes, and any patch that classifies a parsed address correctly closes all of them at once, while any patch that appends one prefix to the string-matching chain leaves the rest (and the non-canonical spellings of each) open. Because isBlockedIp() is the single shared decision point for BOTH the literal-URL guard (validateServerUrl) and the connection-time DNS-resolution guard (createSsrfSafeLookup / assertHostnameResolvesSafe), the gap applied to both halves: an attacker could pass the address as an IPv6 literal, or as a hostname whose AAAA record resolves to one. This issue has been patched in version 0.4.119.\n  \nSeverity: 6.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
