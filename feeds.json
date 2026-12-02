@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T22:31:06.293332+09:00",
+  "fetched_at": "2026-12-02T23:01:13.141469+09:00",
   "security_news": [
     {
       "title": "올리브영, 개인정보 790명 유출… 내 정보도 털렸을까?",
@@ -5175,6 +5175,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-142099 - FreeRDP before 3.34.0 Use-After-Free via RDPDR Drive Hotplug Teardown",
+      "summary": "CVE ID :CVE-2026-142099\n  \nPublished : Dec. 2, 2026, 12:19 p.m. | 31 minutes ago\n  \nDescription :FreeRDP before 3.34.0 contains a use-after-free vulnerability in the Windows RDPDR drive hotplug worker in rdpdr_main.c that occurs during channel teardown. When a session disconnects while the hotplug thread is still starting, drive_hotplug_thread_func() writes the window handle into the freed rdpdrPlugin structure, causing heap corruption or client crashes.\n  \nSeverity: 4.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-142099\n  \nPublished : Dec. 2, 2026, 12:19 p.m. | 31 minutes ago\n  \nDescription :FreeRDP before 3.34.0 contains a use-after-free vulnerability in the Windows RDPDR drive hotplug worker in rdpdr_main.c that occurs during channel teardown. When a session disconnects while the hotplug thread is still starting, drive_hotplug_thread_func() writes the window handle into the freed rdpdrPlugin structure, causing heap corruption or client crashes.\n  \nSeverity: 4.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-142099\n2. 26.12.02 오후9:19\n3. FreeRDP before 3.34.0 contains a use-after-free vu",
+      "cve_id": "CVE-2026-142099",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142099",
+      "source": "cvefeed",
+      "published": "2026-12-02T21:19:54+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-142065 - FOG Project before 1.5.10.2149 Root Command Injection via Multicast Image Path and Filenames",
       "summary": "CVE ID :CVE-2026-142065\n  \nPublished : Dec. 2, 2026, 11:47 a.m. | 13 minutes ago\n  \nDescription :FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2765 contains an OS command injection vulnerability in MulticastTask::getCMD() in multicasttask.class.php, which interpolates the image path, image filenames, and multicast settings unescaped into the udp-sender command line that the root FOGMulticastManager service runs through proc_open(). Attackers on the imaging network can plant a filename containing shell metacharacters in an image directory through the world-writable NFS export, and authenticated users can supply a crafted image path or multicast setting, to execute arbitrary commands as root when the image is multicast.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
