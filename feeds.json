@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T05:02:19.239980+09:00",
+  "fetched_at": "2026-12-03T05:31:09.447269+09:00",
   "security_news": [
     {
       "title": "“대학 100곳 해킹” 주장한 ‘김젠’, 연구관리 시스템까지 노렸다",
@@ -5112,30 +5112,6 @@
       "source": "naver",
       "published": "2026-11-30T05:48:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "진짜 등기로 가짜 집배원 전화할라…우체국 해킹, 표적형 피싱 비상",
-      "summary": "우체국이 해킹 공격을 받아 등기우편 이용자의 이름과 주소, 전화번호 등 개인정보 뿐만 아니라 등기우편을... 이번 해킹으로 실제 등기우편 발송기관과 수취인 정보까지 유출되면서 이 같은 범죄에 악용될 가능성이...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 진짜 등기로 가짜 집배원 전화할라…우체국 해킹, 표적형 피싱 비상 우체국이 해킹 공격을 받\n2. 이번 해킹으로 실제 등기우편 발송기관과 수취인 정보까지 유출되면서 이 같은 범죄에 악용될 ",
-      "link": "https://n.news.naver.com/mnews/article/421/0009316501?sid=105",
-      "source": "naver",
-      "published": "2026-11-30T05:30:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황",
-      "summary": "보드'가 해킹 공격을 받아 일부 개인정보가 노출된 것으로 나타났다. 29일(현지시간) 로이터 통신 등... 이번 해킹 공격에는 중국어 기반 오픈소스 인공지능(AI) 도구인 아르텍스(ARTEX)가 사용된 것으로 보인다고 리치...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황 보드'가 해킹 공격을 \n2. 29일(현지시간) 로이터 통신 등...\n3. 이번 해킹 공격에는 중국어 기반 오픈소스 인공지능(AI) 도구인 아르텍스(ARTEX)가 사",
-      "link": "https://n.news.naver.com/mnews/article/001/0016470019?sid=102",
-      "source": "naver",
-      "published": "2026-11-30T05:12:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5152,6 +5128,36 @@
       "link": "https://isc.sans.edu/diary/rss/33570",
       "source": "sans_isc",
       "published": "2026-12-03T04:16:07+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-141547 - PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
+      "summary": "CVE ID :CVE-2026-141547\n  \nPublished : Dec. 2, 2026, 6:58 p.m. | 30 minutes ago\n  \nDescription :PDM is a Python package and dependency manager. From 2.27.0 until 2.29.8, a repository-controlled pdm.toml can override the global_only setting cache_dir because src/pdm/project/config.py enforces the restriction on writes but not when project configuration is read. In src/pdm/project/core.py, Project.config gives the project value precedence and project_plugins_dir is computed beneath the resulting cache directory. During Core.__init__ in src/pdm/core.py, load_plugins calls site.addsitedir on that directory's site-packages, processing executable .pth import lines before argument parsing. A malicious checkout can therefore execute Python code as the invoking user when PDM runs, including for pdm --version, if the prepared plugin directory matches the checkout path and Python version and PDM_CACHE_DIR is not set. This bypasses the earlier relocation of project plugins out of the checkout for CVE-2026-47781. This issue is fixed in version 2.29.8.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-141547\n  \nPublished : Dec. 2, 2026, 6:58 p.m. | 30 minutes ago\n  \nDescription :PDM is a Python package and dependency manager. From 2.27.0 until 2.29.8, a repository-controlled pdm.toml can override the global_only setting cache_dir because src/pdm/project/config.py enforces the restriction on writes but not when project configuration is read. In src/pdm/project/core.py, Project.config gives the project value precedence and project_plugins_dir is computed beneath the resulting cache directory. During Core.__init__ in src/pdm/core.py, load_plugins calls site.addsitedir on that directory's site-packages, processing executable .pth import lines before argument parsing. A malicious checkout can therefore execute Python code as the invoking user when PDM runs, including for pdm --version, if the prepared plugin directory matches the checkout path and Python version and PDM_CACHE_DIR is not set. This bypasses the earlier relocation of project plugins out of the checkout for CVE-2026-47781. This issue is fixed in version 2.29.8.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-141547\n2. 26.12.03 오전3:58\n3. PDM is a Python package and dependency manager. Fr",
+      "cve_id": "CVE-2026-141547",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141547",
+      "source": "cvefeed",
+      "published": "2026-12-03T03:58:22+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-142457 - Io.netty/netty-codec-http: netty: unbounded per-connection queue growth in websocketserverextensionhandler leads to denial of service",
+      "summary": "CVE ID :CVE-2026-142457\n  \nPublished : Dec. 2, 2026, 6:28 p.m. | 1 hour, 1 minute ago\n  \nDescription :Netty's WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtensions). An entry is added for every inbound HttpRequest and removed only when the application writes an HttpResponse. The queue has no size limit. A remote, unauthenticated client can use HTTP/1.1 pipelining to send requests faster than the application responds, so the queue grows without bound for the life of the connection.\n\nThe queue grows on the plain HTTP port for any well-formed HTTP request, not only WebSocket upgrade requests. No WebSocket upgrade has to succeed and no authentication is needed. The handler removes itself from the pipeline only after a successful 101 Switching Protocols response, so a client that never completes an upgrade keeps the handler and its queue alive. Requests that offer a valid permessage-deflate extension cost roughly 100 bytes of heap each.\n\nThe impact is denial of service. Memory is reclaimed only when the connection closes, so a client that keeps connections open and keeps pipelining can exhaust the JVM heap and cause an OutOfMemoryError. Spreading the traffic across many connections multiplies the effect. Because the requests are syntactically valid HTTP, upstream filters are unlikely to distinguish them from legitimate pipelining.\n\nAffected are users of netty-codec-http that use WebSocketServerExtensionHandler or its subclasses, including WebSocketServerCompressionHandler, which is the standard way to enable permessage-deflate. The affected versions are 4.1.88.Final through 4.1.137.Final and 4.2.0.Final through 4.2.17.Final. The issue is fixed in 4.1.138.Final and 4.2.18.Final.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-142457\n  \nPublished : Dec. 2, 2026, 6:28 p.m. | 1 hour, 1 minute ago\n  \nDescription :Netty's WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtensions). An entry is added for every inbound HttpRequest and removed only when the application writes an HttpResponse. The queue has no size limit. A remote, unauthenticated client can use HTTP/1.1 pipelining to send requests faster than the application responds, so the queue grows without bound for the life of the connection.\n\nThe queue grows on the plain HTTP port for any well-formed HTTP request, not only WebSocket upgrade requests. No WebSocket upgrade has to succeed and no authentication is needed. The handler removes itself from the pipeline only after a successful 101 Switching Protocols response, so a client that never completes an upgrade keeps the handler and its queue alive. Requests that offer a valid permessage-deflate extension cost roughly 100 bytes of heap each.\n\nThe impact is denial of service. Memory is reclaimed only when the connection closes, so a client that keeps connections open and keeps pipelining can exhaust the JVM heap and cause an OutOfMemoryError. Spreading the traffic across many connections multiplies the effect. Because the requests are syntactically valid HTTP, upstream filters are unlikely to distinguish them from legitimate pipelining.\n\nAffected are users of netty-codec-http that use WebSocketServerExtensionHandler or its subclasses, including WebSocketServerCompressionHandler, which is the standard way to enable permessage-deflate. The affected versions are 4.1.88.Final through 4.1.137.Final and 4.2.0.Final through 4.2.17.Final. The issue is fixed in 4.1.138.Final and 4.2.18.Final.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-142457\n2. 26.12.03 오전3:28\n3. Netty's WebSocketServerExtensionHandler keeps a pe",
+      "cve_id": "CVE-2026-142457",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142457",
+      "source": "cvefeed",
+      "published": "2026-12-03T03:28:00+09:00",
       "lang": "en"
     },
     {
