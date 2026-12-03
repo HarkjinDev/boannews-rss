@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T00:31:42.678761+09:00",
+  "fetched_at": "2026-12-04T01:01:32.993782+09:00",
   "security_news": [
     {
       "title": "비트코인 폭락, 암호체계 붕괴 위기인가?",
@@ -4932,33 +4932,24 @@
       "source": "naver",
       "published": "2026-12-01T01:02:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "해킹 뉴스 뒤 ‘피해보상·명의도용 차단’ 안내가 온다…돈 요구 없이...",
-      "summary": "해킹이나 개인정보 유출 소식이 전해진 뒤 ‘피해보상 신청’, ‘명의도용 차단’, ‘가상자산 환급’을... 처음에는 돈을 요구하지 않고 신청서 작성과 본인확인만 요구하는 경우도 있어 알아채기 어렵다.해킹 뉴스가...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 해킹 뉴스 뒤 ‘피해보상·명의도용 차단’ 안내가 온다…돈 요구 없이...\n2. 해킹이나 개인정보 유출 소식이 전해진 뒤 ‘피해보상 신청’, ‘명의도용 차단’, ‘가상자산\n3. 처음에는 돈을 요구하지 않고 신청서 작성과 본인확인만 요구하는 경우도 있어 알아채기 어렵다",
-      "link": "https://www.wikitree.co.kr/articles/1179174",
-      "source": "naver",
-      "published": "2026-12-01T00:52:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[한마당] 해커 부대",
-      "summary": "프로그래밍과 해킹 기법을 배웠다. 북한의 인재 양성 방식은 냉전시대 동독의 엘리트 체육선수 육성 체계와... 북한 해커들의 실력이 세계에 알려진 것은 2014년 소니픽처스 해킹 사건이었다. 김정은 암살을 소재로 한...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 프로그래밍과 해킹 기법을 배웠다.\n2. 북한의 인재 양성 방식은 냉전시대 동독의 엘리트 체육선수 육성 체계와... 북한 해커들의 \n3. 김정은 암살을 소재로 한...",
-      "link": "https://n.news.naver.com/mnews/article/005/0001888394?sid=110",
-      "source": "naver",
-      "published": "2026-12-01T00:42:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-119783 - x86: Incorrect ordering of page-freeing and p2m flush",
+      "summary": "CVE ID :CVE-2026-119783\n  \nPublished : Dec. 3, 2026, 3:16 p.m. | 17 minutes ago\n  \nDescription :[This CNA information record relates to multiple CVEs; the\ntext explains which aspects/vulnerabilities correspond to which CVE.]\n\nFor HVM and PVH guests using HAP, Xen defers the TLB flush that follows\na p2m change until the p2m lock is released, so that several changes\ndone under the same locked region issue a single flush.\n\nSome paths that remove a page from the p2m however drop the last\nreference to the page before that flush is done.  The page is then\nfreed, and can be reused, while stale TLB entries still allow the guest\nto access it.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-119783\n  \nPublished : Dec. 3, 2026, 3:16 p.m. | 17 minutes ago\n  \nDescription :[This CNA information record relates to multiple CVEs; the\ntext explains which aspects/vulnerabilities correspond to which CVE.]\n\nFor HVM and PVH guests using HAP, Xen defers the TLB flush that follows\na p2m change until the p2m lock is released, so that several changes\ndone under the same locked region issue a single flush.\n\nSome paths that remove a page from the p2m however drop the last\nreference to the page before that flush is done.  The page is then\nfreed, and can be reused, while stale TLB entries still allow the guest\nto access it.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-119783\n2. 26.12.04 오전12:16\n3. [This CNA information record relates to multiple C",
+      "cve_id": "CVE-2026-119783",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-119783",
+      "source": "cvefeed",
+      "published": "2026-12-04T00:16:55+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-137846 - Zimbra Collaboration Suite Delegated SaveDraftRequest Authorization Bypass Exposes Private Briefcase Documents and Enables Send-As",
       "summary": "CVE ID :CVE-2026-137846\n  \nPublished : Dec. 3, 2026, 1:17 p.m. | 14 minutes ago\n  \nDescription :An authorization vulnerability in the delegated SaveDraftRequest path of Zimbra Collaboration Suite (ZCS) allows a send-only delegate to retrieve private documents and send unattributed mail as the delegating user. After accepting sendOnBehalfOf authority, the handler reparses the attacker-supplied message under a mailbox-owner OperationContext. An optional Briefcase attachment that is absent from the attacker's mailbox can therefore be resolved and attached from the victim's mailbox during the second parse. A delegate who knows an existing private document path can send its contents to an attacker-controlled recipient. The owner context also suppresses the Sender attribution normally required for sendOnBehalfOf, producing true send-as. The affected delegation branch was introduced in ZCS 10.1.17 and remains present through 10.1.21. It is distinct from the original no-delegation CVE-2026-73571 path.\n  \nSeverity: 6.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
