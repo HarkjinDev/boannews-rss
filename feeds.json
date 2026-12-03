@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T04:01:20.414042+09:00",
+  "fetched_at": "2026-12-04T04:31:14.598964+09:00",
   "security_news": [
     {
       "title": "한국인터넷진흥원(KISA), AI 에이전트 도입 사이버 모의훈련서 취약점 2...",
@@ -4860,42 +4860,6 @@
       "source": "naver",
       "published": "2026-12-01T05:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "다크웹에 뜬 한국인 민증 사진… 털린 개인정보까지 돈 받고 판다",
-      "summary": "보안업체 S2W의 집계에 따르면 9월 한 달간 전 세계 랜섬웨어 조직이 운영하는 다크웹 사이트에 피해 대상으로... 보안 업계에서는 이름과 연락처에 대출 이력이나 질환처럼 개인 사정이 담긴 정보가 붙으면 특정 대상을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 다크웹에 뜬 한국인 민증 사진… 털린 개인정보까지 돈 받고 판다 보안업체 S2W의 집계에 \n2. 보안 업계에서는 이름과 연락처에 대출 이력이나 질환처럼 개인 사정이 담긴 정보가 붙으면 특",
-      "link": "https://n.news.naver.com/mnews/article/469/0000968705?sid=105",
-      "source": "naver",
-      "published": "2026-12-01T04:31:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출",
-      "summary": "글로벌 사이버 보안 기업 크라우드스트라이크가 올 3월 발표한 '2026 글로벌 위협 보고서'에 따르면 AI 기반... 산업계와 보안업계는 AI로 인해 해킹 공격의 양상이 근본적으로 달라진 만큼, 정부가 과징금 같은 사후...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출 글로벌 사이버 보안 \n2. 산업계와 보안업계는 AI로 인해 해킹 공격의 양상이 근본적으로 달라진 만큼, 정부가 과징금",
-      "link": "https://n.news.naver.com/mnews/article/469/0000968700?sid=101",
-      "source": "naver",
-      "published": "2026-12-01T04:31:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[기고]징벌적 과징금 제재의 그늘",
-      "summary": "지난 10월 AI를 이용해 국내 대기업, 대학, 병원, 골프장 등 90개 업체를 해킹해 820만건의 정보를 빼간 일당이 붙잡혔는데 이들은 피해 업체들에게 '정보 유출 사실을 외부에 알리겠다'고 협박하며 돈을 요구했다고 한다....",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 지난 10월 AI를 이용해 국내 대기업, 대학, 병원, 골프장 등 90개 업체를 해킹해 8",
-      "link": "https://n.news.naver.com/mnews/article/008/0005448620?sid=110",
-      "source": "naver",
-      "published": "2026-12-01T04:30:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6023,21 +5987,6 @@
       "source": "cvefeed",
       "published": "2026-12-01T05:17:56+09:00",
       "lang": "en"
-    },
-    {
-      "title": "CVE-2026-137162 - Quadratic CPU consumption in mdex auto-close block quote prefix expansion",
-      "summary": "CVE ID :CVE-2026-137162\n  \nPublished : Nov. 30, 2026, 7:17 p.m. | 18 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who supplies Markdown to exhaust CPU via a long run of block quote markers when auto-close is enabled.\n\nWhen Markdown is rendered with auto_close: true or through MDEx.stream/2, MDEx.FragmentParser checks whether the last paragraph ends in an incomplete link reference definition. If that paragraph contains >, each line's leading quote prefix is expanded by expand_quote_prefix/2 in lib/mdex/fragment_parser.ex. That function is body-recursive and prepends each character to the prefix built so far, copying it again for every leading space, tab or >, so a line of N such bytes costs O(N²). The prefix length is not bounded. A single line of a few hundred kilobytes of > ties up a scheduler for seconds, while the same input renders in milliseconds with auto-close off.\n\nThis issue affects mdex: from 0.14.2 before 0.15.0.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-137162\n  \nPublished : Nov. 30, 2026, 7:17 p.m. | 18 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who supplies Markdown to exhaust CPU via a long run of block quote markers when auto-close is enabled.\n\nWhen Markdown is rendered with auto_close: true or through MDEx.stream/2, MDEx.FragmentParser checks whether the last paragraph ends in an incomplete link reference definition. If that paragraph contains >, each line's leading quote prefix is expanded by expand_quote_prefix/2 in lib/mdex/fragment_parser.ex. That function is body-recursive and prepends each character to the prefix built so far, copying it again for every leading space, tab or >, so a line of N such bytes costs O(N²). The prefix length is not bounded. A single line of a few hundred kilobytes of > ties up a scheduler for seconds, while the same input renders in milliseconds with auto-close off.\n\nThis issue affects mdex: from 0.14.2 before 0.15.0.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-137162\n2. 26.12.01 오전4:17\n3. Inefficient Algorithmic Complexity vulnerability i",
-      "cve_id": "CVE-2026-137162",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137162",
-      "source": "cvefeed",
-      "published": "2026-12-01T04:17:55+09:00",
-      "lang": "fr"
     }
   ],
   "reputation": [
