@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-04T05:01:21.586967+09:00",
+  "fetched_at": "2026-12-04T05:31:25.464979+09:00",
   "security_news": [
+    {
+      "title": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 '먹통'",
+      "summary": "최근 외부 해킹 공격으로 고객과 임직원 등 5100여명의 정보가 유출된 NH투자증권이 한밤중 홈페이지 서비스를 긴급 중단했다. 해킹 피해 사실을 공식 발표한 지 불과 사흘 만으로 추가 침해 여부에 관심이 쏠린다. 4일...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. NH투자증권, 5100여 명 정보 유출 후 또 홈페이지 장애\n2. 한밤중 홈페이지 '먹통'으로 추가 해킹 정황 조사 중\n3. 고객 정보 유출 사흘 만에 발생, 추가 피해 우려",
+      "link": "https://n.news.naver.com/mnews/article/088/0001043963?sid=101",
+      "source": "naver",
+      "published": "2026-12-04T05:04:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "한국인터넷진흥원(KISA), AI 에이전트 도입 사이버 모의훈련서 취약점 2...",
       "summary": "111개 기업의 웹 서버와 네트워크·보안 장비를 대상으로 실제 공격을 가한 분산 서비스 거부(DDoS) 공격... 기초 보안 관리 미흡 사례가 74건을 차지했다. KISA는 점검 결과를 각 참여 기업에 통보해 침해사고 악용 소지가...",
@@ -4824,30 +4836,6 @@
       "source": "naver",
       "published": "2026-12-01T05:40:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "미국도 'AI 안경' 골머리…SAT도 뚫렸다",
-      "summary": "미국판 수능 'SAT'를 시행하는 기관도 AI 해킹공격을 받았습니다. 김주영 기자입니다. [기자] AI 안경에게... 미국 대학입학시험 SAT를 주관하는 칼리지보드는 최근 해킹공격으로 일부 개인정보가 유출됐다고 밝혔습니다....",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 미국도 'AI 안경' 골머리…SAT도 뚫렸다 미국판 수능 'SAT'를 시행하는 기관도 AI\n2. [기자] AI 안경에게...\n3. 미국 대학입학시험 SAT를 주관하는 칼리지보드는 최근 해킹공격으로 일부 개인정보가 유출됐다",
-      "link": "https://n.news.naver.com/mnews/article/422/0000931501?sid=104",
-      "source": "naver",
-      "published": "2026-12-01T05:26:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[마감 후] AI 혼란이 정부에 던진 숙제",
-      "summary": "계속되는 대규모 해킹과 개인정보 유출, 기업의 영업비밀 유출 가능성에 대한 준비는 하고 있을까. 한 보안 전문 관계자는 \"2, 3개월간 어떻게 준비하고 대응하느냐에 따라 피해 규모가 상당히 달라질 것\"이라고 뀌뜀했다....",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [마감 후] AI 혼란이 정부에 던진 숙제 계속되는 대규모 해킹과 개인정보 유출, 기업의 \n2. 한 보안 전문 관계자는 \"2, 3개월간 어떻게 준비하고 대응하느냐에 따라 피해 규모가 상당",
-      "link": "https://www.etoday.co.kr/news/view/2654813",
-      "source": "naver",
-      "published": "2026-12-01T05:02:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5959,21 +5947,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-140008",
       "source": "cvefeed",
       "published": "2026-12-01T06:36:50+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-140025 - PeaZip active content confirmation is bypassed by a trailing dot or space in an archived file name",
-      "summary": "CVE ID :CVE-2026-140025\n  \nPublished : Nov. 30, 2026, 8:17 p.m. | 41 minutes ago\n  \nDescription :Improper Resolution of Path Equivalence (CWE-41) in the active content confirmation of PeaZip from 10.5.0 before 11.3.0 on Windows allows a party who supplies an archive to have an entry opened without the warning the product shows before a file type with active content is handed to the system handler, because grid_obj_open compares each entry of the SECEXTCONST denylist against the listing's extension column for exact string equality, and that column holds ExtractFileExt of the name the archive declares. Windows removes trailing dots and spaces from the final path component, so an entry named payload.exe. resolves to payload.exe, while ExtractFileExt returns . for a name that ends in a dot and returns the extension with the space still attached for a name that ends in a space. Neither value matches any denylist entry. The row is not rejected before that either: checkfiledirname refuses control characters, the reserved characters * ? < > | and \", seven or more consecutive spaces, path separators and : inside the file name, and the Windows reserved device names, but not a trailing dot or a single trailing space. Both forms are legal in the ZIP and 7z name fields and neither can be typed in Explorer. The default configuration is affected, since seccond is 0, which applies the check to active content coming from archives, and the extension list is the SECEXTCONST default, which in the affected releases holds exe, cmd, msi, bat, ps1, vbs and reg. This results in no confirmation being shown for an entry whose name the attacker chooses, where the same entry named without the trailing character is shown one.\n  \nSeverity: 4.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-140025\n  \nPublished : Nov. 30, 2026, 8:17 p.m. | 41 minutes ago\n  \nDescription :Improper Resolution of Path Equivalence (CWE-41) in the active content confirmation of PeaZip from 10.5.0 before 11.3.0 on Windows allows a party who supplies an archive to have an entry opened without the warning the product shows before a file type with active content is handed to the system handler, because grid_obj_open compares each entry of the SECEXTCONST denylist against the listing's extension column for exact string equality, and that column holds ExtractFileExt of the name the archive declares. Windows removes trailing dots and spaces from the final path component, so an entry named payload.exe. resolves to payload.exe, while ExtractFileExt returns . for a name that ends in a dot and returns the extension with the space still attached for a name that ends in a space. Neither value matches any denylist entry. The row is not rejected before that either: checkfiledirname refuses control characters, the reserved characters * ? < > | and \", seven or more consecutive spaces, path separators and : inside the file name, and the Windows reserved device names, but not a trailing dot or a single trailing space. Both forms are legal in the ZIP and 7z name fields and neither can be typed in Explorer. The default configuration is affected, since seccond is 0, which applies the check to active content coming from archives, and the extension list is the SECEXTCONST default, which in the affected releases holds exe, cmd, msi, bat, ps1, vbs and reg. This results in no confirmation being shown for an entry whose name the attacker chooses, where the same entry named without the trailing character is shown one.\n  \nSeverity: 4.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-140025\n2. 26.12.01 오전5:17\n3. Improper Resolution of Path Equivalence (CWE-41) i",
-      "cve_id": "CVE-2026-140025",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140025",
-      "source": "cvefeed",
-      "published": "2026-12-01T05:17:56+09:00",
       "lang": "en"
     }
   ],
