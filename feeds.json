@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T02:01:22.410342+09:00",
+  "fetched_at": "2026-12-04T02:31:05.425038+09:00",
   "security_news": [
     {
       "title": "비트코인 폭락, 암호체계 붕괴 위기인가?",
@@ -6040,21 +6040,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137185",
       "source": "cvefeed",
       "published": "2026-12-01T03:38:13+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-137021 - enclave-os-mini: vault wrap accepted a caller-supplied AES-GCM nonce, allowing nonce reuse",
-      "summary": "CVE ID :CVE-2026-137021\n  \nPublished : Nov. 30, 2026, 5:12 p.m. | 12 minutes ago\n  \nDescription :Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to enclave-vaults version 0.33.0, Enclave OS Mini's handle_wrap operation accepted the caller-supplied iv_b64 value and passed it to aes_gcm_seal as the AES-256-GCM nonce. A principal authorized for Wrap could reuse a nonce under the same key across multiple plaintexts when using a client path that forwarded the nonce, allowing an observer of the resulting ciphertexts to derive plaintext relationships and recover authentication material needed to forge ciphertexts accepted by Unwrap. The Privasys vault serve PKCS#11 key-value shim forwarded the nonce, while the KMIP gateway did not. The issue primarily violates the expectations of consumers of wrapped ciphertexts and is most significant for directly authored Wrap-only policies. This issue is fixed in enclave-vaults version 0.33.0.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-137021\n  \nPublished : Nov. 30, 2026, 5:12 p.m. | 12 minutes ago\n  \nDescription :Enclave OS Mini is a Rust-based runtime for confidential applications inside Intel SGX enclaves. Prior to enclave-vaults version 0.33.0, Enclave OS Mini's handle_wrap operation accepted the caller-supplied iv_b64 value and passed it to aes_gcm_seal as the AES-256-GCM nonce. A principal authorized for Wrap could reuse a nonce under the same key across multiple plaintexts when using a client path that forwarded the nonce, allowing an observer of the resulting ciphertexts to derive plaintext relationships and recover authentication material needed to forge ciphertexts accepted by Unwrap. The Privasys vault serve PKCS#11 key-value shim forwarded the nonce, while the KMIP gateway did not. The issue primarily violates the expectations of consumers of wrapped ciphertexts and is most significant for directly authored Wrap-only policies. This issue is fixed in enclave-vaults version 0.33.0.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-137021\n2. 26.12.01 오전2:12\n3. Enclave OS Mini is a Rust-based runtime for confid",
-      "cve_id": "CVE-2026-137021",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137021",
-      "source": "cvefeed",
-      "published": "2026-12-01T02:12:15+09:00",
       "lang": "en"
     }
   ],
