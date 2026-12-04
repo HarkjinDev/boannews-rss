@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T01:32:17.189494+09:00",
+  "fetched_at": "2026-12-05T02:01:15.703983+09:00",
   "security_news": [
     {
       "title": "그레이트북스, '사칭 메일 주의'라더니 문의처가 지메일",
@@ -4524,33 +4524,24 @@
       "source": "naver",
       "published": "2026-12-02T04:11:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 왓츠앱, 오래된 iOS 취약점 악용한 악성코드 확산 경고\n2. 웹사이트 방문만으로 아이폰 감염, 왓츠앱 포함 모든 앱 위험\n3. 최신 iOS 업데이트로 아이폰 사용자 보호 촉구",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "source": "thehackernews",
-      "published": "2026-12-02T01:50:26+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "옵스나우, 개인정보·클라우드 정보 유출···국제인증 석 달여 만",
-      "summary": "개발·운영·개인정보 관리체계를 검증받고 금융·공공 고객의 보안 실사 대응 기반을 확보했다고... AWS·Azure·GCP 등 멀티 클라우드 환경의 비용·자원·성능·보안을 통합 관리하는 옵스나우 핀옵스(OpsNow FinOps)와...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 옵스나우, 개인·클라우드 정보 유출 발생\n2. 국제인증 3개월 만에 발생, 핀옵스 솔루션 관련\n3. 금융·공공 고객 보안 실사 대응 기반 흔들",
-      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028276",
-      "source": "naver",
-      "published": "2026-12-02T01:44:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-144938 - add-and-commit commits a nested git repository as a gitlink chosen by an outside contributor",
+      "summary": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-144938\n2. 26.12.05 오전12:36\n3. Improper Check for Unusual or Exceptional Conditio",
+      "cve_id": "CVE-2026-144938",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144938",
+      "source": "cvefeed",
+      "published": "2026-12-05T00:36:57+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-140849 - Multiple control-plane and subscriber-facing malformed packet handling vulnerabilities in Nokia SR OS",
       "summary": "CVE ID :CVE-2026-140849\n  \nPublished : Dec. 4, 2026, 10:51 a.m. | 33 minutes ago\n  \nDescription :Multiple malformed-packet handling vulnerabilities exist in a number of Nokia SR OS control-plane protocols (BGP-LS, BGP SR-TE, CMP, DHCP Client, DNS, FTP, GTPv2, OAM BIER, LSP Ping/Trace, TWAMP, STAMP, OSPFv3, PIMv6, PCEP, PFCP, PTP, RADIUS, RPKI, SNMP, WPP, Subscriber Management HTTP Redirect and the Deepfield Mitigation System ACE QUIC tracker). Successful exploitation can result in a denial of service when receiving specifically crafted malformed packets by causing the CPM or ISA/ESA card to reset.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -5539,51 +5530,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-141372",
       "source": "cvefeed",
       "published": "2026-12-02T02:17:39+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-124953 - Incomplete Client Certificate Validation in Network Communication Between Room Devices and Peripherals",
-      "summary": "CVE ID :CVE-2026-124953\n  \nPublished : Dec. 1, 2026, 5 p.m. | 28 minutes ago\n  \nDescription :Logitech Rally Bar/Rally Bar Mini/RoomMate/Rally Bar Huddle and Tap IP contain a vulnerability in mutual-TLS (mTLS) certificate validation used for network communication between room devices and peripherals. The vulnerability results from incomplete validation of the client certificate chain, potentially allowing an attacker to impersonate a trusted peripheral and modify device settings. Exploitation requires the attacker to be within BLE communication range of the devices and to have access to the managed corporate network to which the devices are connected. Fixed in CollabOS 2.2.C and later.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-124953\n  \nPublished : Dec. 1, 2026, 5 p.m. | 28 minutes ago\n  \nDescription :Logitech Rally Bar/Rally Bar Mini/RoomMate/Rally Bar Huddle and Tap IP contain a vulnerability in mutual-TLS (mTLS) certificate validation used for network communication between room devices and peripherals. The vulnerability results from incomplete validation of the client certificate chain, potentially allowing an attacker to impersonate a trusted peripheral and modify device settings. Exploitation requires the attacker to be within BLE communication range of the devices and to have access to the managed corporate network to which the devices are connected. Fixed in CollabOS 2.2.C and later.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-124953\n2. 26.12.02 오전2:00\n3. Logitech Rally Bar/Rally Bar Mini/RoomMate/Rally B",
-      "cve_id": "CVE-2026-124953",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-124953",
-      "source": "cvefeed",
-      "published": "2026-12-02T02:00:21+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-123780 - Unbounded Memory Growth in ECH Transcript Buffer From Repeated ClientHellos",
-      "summary": "CVE ID :CVE-2026-123780\n  \nPublished : Dec. 1, 2026, 4:36 p.m. | 51 minutes ago\n  \nDescription :Issue summary: A peer that can make an OpenSSL TLS or DTLS server process\nrepeated ClientHellos on the same connection, causes the server to append\nevery message to a per-connection buffer without any limit. This happens even\nif the server does not use ECH (Encrypted Client Hello) support.\n\nImpact summary: An unauthenticated peer can exhaust a server's memory by\nsending ClientHellos that the server retains, causing Denial of Service.\nServers in their default configuration are affected, including TLS 1.2 only\nservers. The attacker must send as much data as is retained, and the memory is\nreleased when the connection is freed.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: OpenSSL keeps a per-connection copy of the inner ClientHello so\nthat ECH (Encrypted Client Hello) can confirm the handshake. However,\nthe server appends every ClientHello carrying an encrypted_client_hello\nextension of type inner to that copy, including ones the server goes on\nto refuse, and the copy is only freed with the connection.\nAlthough ECH is only defined for TLS 1.3, this code runs for every ClientHello\na server receives, whether or not the server has an ECH configuration and\nwhether or not it supports TLS 1.3. ECH support is built in by default.\n\nAny peer that can make a server read one ClientHello after another on the same\nconnection therefore controls how much memory that connection holds. By\ndefault a TLS 1.2 or DTLS 1.2 server refuses a client-initiated renegotiation\nwith a warning alert and keeps the connection open, so a client that has\ncompleted a handshake can repeat this indefinitely. A DTLS server doing cookie\nexchange (as openssl s_server -dtls does, and as a DTLS listener created with\nSSL_new_listener() does by default in OpenSSL 4.1) reads ClientHellos the same\nway before the peer's address is validated, as does a TLS 1.3 server that\ncalls SSL_stateless() repeatedly on one SSL object. Servers using\nDTLSv1_listen() are not affected by the cookie exchange path, but are affected\nthrough renegotiation.\n\nEach ClientHello can add up to about 128 KB. The attacker must send as much\ndata as the server retains, so there is no amplification, and the memory is\nfreed when the application frees the connection. Because a single connection\ncan grow without limit and servers in their default configuration are\naffected, this issue was assessed as Moderate severity.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-123780\n  \nPublished : Dec. 1, 2026, 4:36 p.m. | 51 minutes ago\n  \nDescription :Issue summary: A peer that can make an OpenSSL TLS or DTLS server process\nrepeated ClientHellos on the same connection, causes the server to append\nevery message to a per-connection buffer without any limit. This happens even\nif the server does not use ECH (Encrypted Client Hello) support.\n\nImpact summary: An unauthenticated peer can exhaust a server's memory by\nsending ClientHellos that the server retains, causing Denial of Service.\nServers in their default configuration are affected, including TLS 1.2 only\nservers. The attacker must send as much data as is retained, and the memory is\nreleased when the connection is freed.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: OpenSSL keeps a per-connection copy of the inner ClientHello so\nthat ECH (Encrypted Client Hello) can confirm the handshake. However,\nthe server appends every ClientHello carrying an encrypted_client_hello\nextension of type inner to that copy, including ones the server goes on\nto refuse, and the copy is only freed with the connection.\nAlthough ECH is only defined for TLS 1.3, this code runs for every ClientHello\na server receives, whether or not the server has an ECH configuration and\nwhether or not it supports TLS 1.3. ECH support is built in by default.\n\nAny peer that can make a server read one ClientHello after another on the same\nconnection therefore controls how much memory that connection holds. By\ndefault a TLS 1.2 or DTLS 1.2 server refuses a client-initiated renegotiation\nwith a warning alert and keeps the connection open, so a client that has\ncompleted a handshake can repeat this indefinitely. A DTLS server doing cookie\nexchange (as openssl s_server -dtls does, and as a DTLS listener created with\nSSL_new_listener() does by default in OpenSSL 4.1) reads ClientHellos the same\nway before the peer's address is validated, as does a TLS 1.3 server that\ncalls SSL_stateless() repeatedly on one SSL object. Servers using\nDTLSv1_listen() are not affected by the cookie exchange path, but are affected\nthrough renegotiation.\n\nEach ClientHello can add up to about 128 KB. The attacker must send as much\ndata as the server retains, so there is no amplification, and the memory is\nfreed when the application frees the connection. Because a single connection\ncan grow without limit and servers in their default configuration are\naffected, this issue was assessed as Moderate severity.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-123780\n2. 26.12.02 오전1:36\n3. Issue summary: A peer that can make an OpenSSL TLS",
-      "cve_id": "CVE-2026-123780",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-123780",
-      "source": "cvefeed",
-      "published": "2026-12-02T01:36:47+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-120667 - Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX",
-      "summary": "CVE ID :CVE-2026-120667\n  \nPublished : Dec. 1, 2026, 4:36 p.m. | 52 minutes ago\n  \nDescription :Issue summary: An application that parses a maliciously crafted DER CRL,\ncertificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer\noverflow when OpenSSL re-encodes the item's cached encoding.\n\nImpact summary: An attacker who supplies a crafted CRL, certificate or CSR to\nan application that parses untrusted DER from a buffer larger than 4 GiB\ncauses a heap out-of-bounds write of attacker-controlled data, crashing the\nprocess: Denial of Service.\n\nCWE: CWE-787: Out-of-bounds Write\n\nDescription: ASN1_item_i2d() encodes an item in two passes, sizing the buffer\nfirst and writing it second. For an item with a cached DER encoding,\nossl_asn1_enc_restore() reports that length through an int while copying the\nfull long. A cached encoding longer than INT_MAX is reported truncated, so the\ncaller allocates a small buffer and the second pass copies the whole span into\nit.\n\nThe cache is kept for the signed parts of CRLs, certificates and CSRs. Parsing\na CRL reaches it: d2i_X509_CRL() fingerprints the CRL and re-encodes that\npart, and a CRL inside PKCS#7 or CMS triggers it when the container is parsed.\nCertificates reach it at the first X509_verify() or extension-cache\nfingerprint, CSRs at X509_REQ_verify(). The attacker must supply a DER object\nwhose signed part spans more than 2^32 bytes from a buffer of at least 4 GiB,\non a platform with a 64-bit long. TLS, the HTTP CRL fetch, the BIO, PEM,\ndecoder and store readers cap input below 4 GiB.\n\nThe oversized copy runs off the end of the heap mapping and the process dies.\nNothing is read out of bounds or returned to the attacker, and the fixed\noverrun size leaves no partial overwrite to steer.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-120667\n  \nPublished : Dec. 1, 2026, 4:36 p.m. | 52 minutes ago\n  \nDescription :Issue summary: An application that parses a maliciously crafted DER CRL,\ncertificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer\noverflow when OpenSSL re-encodes the item's cached encoding.\n\nImpact summary: An attacker who supplies a crafted CRL, certificate or CSR to\nan application that parses untrusted DER from a buffer larger than 4 GiB\ncauses a heap out-of-bounds write of attacker-controlled data, crashing the\nprocess: Denial of Service.\n\nCWE: CWE-787: Out-of-bounds Write\n\nDescription: ASN1_item_i2d() encodes an item in two passes, sizing the buffer\nfirst and writing it second. For an item with a cached DER encoding,\nossl_asn1_enc_restore() reports that length through an int while copying the\nfull long. A cached encoding longer than INT_MAX is reported truncated, so the\ncaller allocates a small buffer and the second pass copies the whole span into\nit.\n\nThe cache is kept for the signed parts of CRLs, certificates and CSRs. Parsing\na CRL reaches it: d2i_X509_CRL() fingerprints the CRL and re-encodes that\npart, and a CRL inside PKCS#7 or CMS triggers it when the container is parsed.\nCertificates reach it at the first X509_verify() or extension-cache\nfingerprint, CSRs at X509_REQ_verify(). The attacker must supply a DER object\nwhose signed part spans more than 2^32 bytes from a buffer of at least 4 GiB,\non a platform with a 64-bit long. TLS, the HTTP CRL fetch, the BIO, PEM,\ndecoder and store readers cap input below 4 GiB.\n\nThe oversized copy runs off the end of the heap mapping and the process dies.\nNothing is read out of bounds or returned to the attacker, and the fixed\noverrun size leaves no partial overwrite to steer.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-120667\n2. 26.12.02 오전1:36\n3. Issue summary: An application that parses a malici",
-      "cve_id": "CVE-2026-120667",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-120667",
-      "source": "cvefeed",
-      "published": "2026-12-02T01:36:21+09:00",
       "lang": "en"
     }
   ],
