@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T02:31:17.060909+09:00",
+  "fetched_at": "2026-12-05T03:01:30.144107+09:00",
   "security_news": [
     {
       "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
@@ -4540,6 +4540,21 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-144412 - GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+      "summary": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-144412\n2. 26.12.05 오전2:30\n3. GotaTun is a userspace WireGuard implementation in",
+      "cve_id": "CVE-2026-144412",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144412",
+      "source": "cvefeed",
+      "published": "2026-12-05T02:30:10+09:00",
+      "lang": "en"
+    },
+    {
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
       "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
       "description": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
@@ -4552,6 +4567,36 @@
       "link": "https://isc.sans.edu/diary/rss/33576",
       "source": "sans_isc",
       "published": "2026-12-05T02:26:31+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-41188 - Calico app-policy discloses sensitive HTTP request data",
+      "summary": "CVE ID :CVE-2026-41188\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :Calico's Dikastes application layer policy (ALP) server writes sensitive HTTP request data to its log at Debug level. When Dikastes is started with the --debug flag, every HTTP request evaluated through Envoy's ext_authz filter causes the request headers to be written verbatim to the container's standard output. This includes Authorization, Cookie and custom authentication headers such as X-Api-Key, and the full request path including the query string. If Envoy is configured to forward request bodies to the authorization server, the request body (up to the configured size limit) is logged as well. These logs can be read by any principal with access to pods/log in the namespace, from the node's container log files, and through any downstream log-collection pipeline. An attacker with read access to those log sinks can harvest live application credentials without further interaction with the workload. Dikastes is not deployed by a default Calico installation and does not log at Debug level by default. It is strongly advised to avoid running with --debug flag in production.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-41188\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :Calico's Dikastes application layer policy (ALP) server writes sensitive HTTP request data to its log at Debug level. When Dikastes is started with the --debug flag, every HTTP request evaluated through Envoy's ext_authz filter causes the request headers to be written verbatim to the container's standard output. This includes Authorization, Cookie and custom authentication headers such as X-Api-Key, and the full request path including the query string. If Envoy is configured to forward request bodies to the authorization server, the request body (up to the configured size limit) is logged as well. These logs can be read by any principal with access to pods/log in the namespace, from the node's container log files, and through any downstream log-collection pipeline. An attacker with read access to those log sinks can harvest live application credentials without further interaction with the workload. Dikastes is not deployed by a default Calico installation and does not log at Debug level by default. It is strongly advised to avoid running with --debug flag in production.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-41188\n2. 26.12.05 오전2:19\n3. Calico's Dikastes application layer policy (ALP) s",
+      "cve_id": "CVE-2026-41188",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-41188",
+      "source": "cvefeed",
+      "published": "2026-12-05T02:19:57+09:00",
+      "lang": "it"
+    },
+    {
+      "title": "CVE-2026-16789 - Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses",
+      "summary": "CVE ID :CVE-2026-16789\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-16789\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-16789\n2. 26.12.05 오전2:19\n3. In Calico deployments that use the Kubernetes API ",
+      "cve_id": "CVE-2026-16789",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-16789",
+      "source": "cvefeed",
+      "published": "2026-12-05T02:19:56+09:00",
       "lang": "en"
     },
     {
