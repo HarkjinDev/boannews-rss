@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-05T02:01:15.703983+09:00",
+  "fetched_at": "2026-12-05T02:31:17.060909+09:00",
   "security_news": [
+    {
+      "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
+      "summary": "전사 시스템 보안 관제를 강화했으며, 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 신고를... 서상현 골프존카운티 대표는 \"고객님께 큰 불편과 걱정을 끼쳐드린 점 다시 한번 깊이 사과드린다\"며 \"보안...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 골프존카운티, 예약정보 유출 위험으로 조사 중\n2. 개인정보 유출 신고, KISA와 함께 정밀 조사 진행\n3. 보안 관제 강화, 고객 불편 사과 및 재발 방지 노력",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028494",
+      "source": "naver",
+      "published": "2026-12-05T02:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "그레이트북스, '사칭 메일 주의'라더니 문의처가 지메일",
       "summary": "5일 그레이트북스에 따르면 지난 3일 고객 개인정보 유출 사실을 확인, 외부 접근을 차단하고 보안 취약점을... 외부 접근과 보안 취약점에 따른 유출은 규모와 관계없이 인지 후 72시간 이내 개인정보보호위원회...",
@@ -4528,6 +4540,21 @@
   ],
   "vulnerability": [
     {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
+      "description": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-114938\n2. SANS_ISC\n3. About two weeks ago, the \"Java4Shell\" vulnerabilit",
+      "cve_id": "CVE-2026-114938",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33576",
+      "source": "sans_isc",
+      "published": "2026-12-05T02:26:31+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-144938 - add-and-commit commits a nested git repository as a gitlink chosen by an outside contributor",
       "summary": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -5515,21 +5542,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-140236",
       "source": "cvefeed",
       "published": "2026-12-02T03:17:27+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141372 - Unlimited inflation of points, level and leaderboard position in The Hackers Labs Academy through repeatable awards for reversible actions",
-      "summary": "CVE ID :CVE-2026-141372\n  \nPublished : Dec. 1, 2026, 5:17 p.m. | 14 minutes ago\n  \nDescription :Improper Enforcement of a Single, Unique Action (CWE-837) in the leaderboard award paths of The Hackers Labs Academy allows any authenticated user to raise their own points, level and leaderboard position without limit, by repeating an action they are able to reverse themselves. LikeToggleView (backend/apps/community/views.py) creates a LeaderboardPoint of action LIKE_RECEIVED, worth 2 points, for the author of a post when a like is created; on the next call it deletes the Like row and leaves the point in place, so a like, unlike and like again sequence adds 2 points per cycle. That view carries no check that the liker is not the author of the post, so the sequence can be run against the user's own post, and its only permission class is IsAuthenticated. MarkLessonCompleteView (backend/apps/classroom/views.py) creates a LeaderboardPoint of action LESSON_COMPLETED, worth 20 points, under a guard on progress.completed, while its DELETE method sets completed back to False without removing the point, so the guard passes again and a complete, uncomplete and complete again sequence adds 20 points per cycle; that path additionally requires an active membership. No negative or compensating event exists for a reversed action. LeaderboardPoint.save recalculates user.points as the sum of every point row belonging to the user and persists it, the level property of the user model derives from user.points, and build_ranking orders the top 50 by that same sum, so an inflated total carries into the level and into the weekly, monthly and global rankings. This results in the points, level and ranking position of an account being settable to any value by that account alone.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141372\n  \nPublished : Dec. 1, 2026, 5:17 p.m. | 14 minutes ago\n  \nDescription :Improper Enforcement of a Single, Unique Action (CWE-837) in the leaderboard award paths of The Hackers Labs Academy allows any authenticated user to raise their own points, level and leaderboard position without limit, by repeating an action they are able to reverse themselves. LikeToggleView (backend/apps/community/views.py) creates a LeaderboardPoint of action LIKE_RECEIVED, worth 2 points, for the author of a post when a like is created; on the next call it deletes the Like row and leaves the point in place, so a like, unlike and like again sequence adds 2 points per cycle. That view carries no check that the liker is not the author of the post, so the sequence can be run against the user's own post, and its only permission class is IsAuthenticated. MarkLessonCompleteView (backend/apps/classroom/views.py) creates a LeaderboardPoint of action LESSON_COMPLETED, worth 20 points, under a guard on progress.completed, while its DELETE method sets completed back to False without removing the point, so the guard passes again and a complete, uncomplete and complete again sequence adds 20 points per cycle; that path additionally requires an active membership. No negative or compensating event exists for a reversed action. LeaderboardPoint.save recalculates user.points as the sum of every point row belonging to the user and persists it, the level property of the user model derives from user.points, and build_ranking orders the top 50 by that same sum, so an inflated total carries into the level and into the weekly, monthly and global rankings. This results in the points, level and ranking position of an account being settable to any value by that account alone.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141372\n2. 26.12.02 오전2:17\n3. Improper Enforcement of a Single, Unique Action (C",
-      "cve_id": "CVE-2026-141372",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141372",
-      "source": "cvefeed",
-      "published": "2026-12-02T02:17:39+09:00",
       "lang": "en"
     }
   ],
