@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-05T06:32:18.959806+09:00",
+  "fetched_at": "2026-12-05T07:02:37.267939+09:00",
   "security_news": [
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. G.SKILL website hacked to distribute malware in so",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-05T06:56:42+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
+      "summary": "\"기업마다 업종과 경영 전략이 다른 만큼 보안 방어체계도 달라야 합니다. 정부가 제시하는 매뉴얼이나... \" 이상직 인터넷법제도포럼 회장은 4일 서울 강남구 섬유센터에서 열린 '2026 사이버보안 정책 포럼 워크숍...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도 \"기업마다 업종과 경영 전략\n2. 정부가 제시하는 매뉴얼이나...\n3. \" 이상직 인터넷법제도포럼 회장은 4일 서울 강남구 섬유센터에서 열린 '2026 사이버보안",
+      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002683",
+      "source": "naver",
+      "published": "2026-12-05T06:36:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "오픈AI·앤트로픽, 국가 배후 해킹에 무방비?…AI 안보 비상",
       "summary": "배후 해킹 조직의 공격까지 방어하기에는 부족한 수준이다. 핵심 보호 대상은 AI의 두뇌에 해당하는 '모델... 외부 해킹뿐 아니라 내부자에 의한 기술 유출 가능성까지 차단해야 하기 때문이다. 미국 연방정부가...",
@@ -4500,33 +4524,24 @@
       "source": "naver",
       "published": "2026-12-02T07:08:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[취약점 쇼크②] '사후 패치'만으론 역부족…보안 전략 재편 시급",
-      "summary": "프랑스 국가사이버보안국(ANSSI)이 지난해 5월 발표한 보고서에 따르면, 중국과 연계된 것으로 추정되는 해킹조직은 이반티 제품에서 발견된 취약점을 악용해 프랑스 기업·기관을 공격했다. 이때 해커는 공격을 마친...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [취약점 쇼크②] '사후 패치'만으론 역부족…보안 전략 재편 시급 프랑스 국가사이버보안국(\n2. 이때 해커는 공격을 마친...",
-      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243324",
-      "source": "naver",
-      "published": "2026-12-02T07:00:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "저축은행 개인정보 유출 13만건 넘어…전산망 공동 방어 필요성 커져",
-      "summary": "실제 각 사 반기재무제표에 따르면 해킹사고 저축은행 5곳의 올해 상반기 전산업무비는 총... 저축은행업계 관계자는 \"매년 보안 관련 예산을 늘리고 있지만 해킹 공격 자체가 매년 새로운 방식으로 이뤄지면서 자체...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 저축은행 개인정보 유출 13만건 넘어…전산망 공동 방어 필요성 커져 실제 각 사 반기재무제\n2. 저축은행업계 관계자는 \"매년 보안 관련 예산을 늘리고 있지만 해킹 공격 자체가 매년 새로운",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430957",
-      "source": "naver",
-      "published": "2026-12-02T07:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-145368 - Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "summary": "CVE ID :CVE-2026-145368\n  \nPublished : Dec. 4, 2026, 9:35 p.m. | 24 minutes ago\n  \nDescription :Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, when Kubernetes Gateway API support is disabled (PILOT_ENABLE_GATEWAY_API=false), istiod calls methods on an uninitialized Gateway API controller without a nil check, causing a nil pointer dereference panic through two paths. Adding the gateway.networking.k8s.io/gateway-name label to an injected workload pod crashes istiod when that proxy's inbound listeners are generated. Separately, an Istio Gateway whose TLS credentialName, credentialNames, or kubernetes-gateway:// caCertCredentialName references a Secret in another namespace crashes istiod when the servers are merged for a gateway proxy whose verified identity namespace matches the Gateway's namespace. Either path requires only namespace-scoped permissions and causes a mesh-wide istiod crash loop that continues after the attacker loses access, until the label or Gateway is removed. While istiod is unavailable, configuration and security-policy updates stop propagating, certificate issuance stalls, and the sidecar injection and validation webhooks fail. This issue is fixed in versions 1.30.9, 1.31.5, and 1.32.1.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-145368\n  \nPublished : Dec. 4, 2026, 9:35 p.m. | 24 minutes ago\n  \nDescription :Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, when Kubernetes Gateway API support is disabled (PILOT_ENABLE_GATEWAY_API=false), istiod calls methods on an uninitialized Gateway API controller without a nil check, causing a nil pointer dereference panic through two paths. Adding the gateway.networking.k8s.io/gateway-name label to an injected workload pod crashes istiod when that proxy's inbound listeners are generated. Separately, an Istio Gateway whose TLS credentialName, credentialNames, or kubernetes-gateway:// caCertCredentialName references a Secret in another namespace crashes istiod when the servers are merged for a gateway proxy whose verified identity namespace matches the Gateway's namespace. Either path requires only namespace-scoped permissions and causes a mesh-wide istiod crash loop that continues after the attacker loses access, until the label or Gateway is removed. While istiod is unavailable, configuration and security-policy updates stop propagating, certificate issuance stalls, and the sidecar injection and validation webhooks fail. This issue is fixed in versions 1.30.9, 1.31.5, and 1.32.1.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145368\n2. 26.12.05 오전6:35\n3. Istio is an open platform to connect, manage, and ",
+      "cve_id": "CVE-2026-145368",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145368",
+      "source": "cvefeed",
+      "published": "2026-12-05T06:35:11+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-12546 - Security Advisory 0142",
       "summary": "CVE ID :CVE-2026-12546\n  \nPublished : Dec. 4, 2026, 7:13 p.m. | 24 minutes ago\n  \nDescription :On affected platforms running Arista EOS (Extensible Operating System) configured with next-hop redirection features—such as Policy-Based Routing (PBR), Border Gateway Protocol (BGP) Flowspec, Traffic Policy, DirectFlow, or Segment Security—certain specific classes of IP packets requiring exception handling may bypass the configured redirection action. Instead of being redirected to the designated next hop, these packets may be handled via fallback software forwarding paths, which can result in the packets being routed according to the system's standard forwarding information.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
