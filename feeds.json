@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T00:03:47.843609+09:00",
+  "fetched_at": "2026-12-05T00:31:08.248218+09:00",
   "security_news": [
     {
       "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
@@ -4560,18 +4560,6 @@
       "source": "naver",
       "published": "2026-12-02T00:48:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는...",
-      "summary": "| 내외경제TV=정동진 기자 | 망고페이를 운영하는 스타트업 엠피솔루션스가 조성민 대표이사 명의로 두 차례의 개인정보 유출 사실과 1차 보안 강화 완료를 안내했다. 조 대표는 \"당사의 보안 관리 소홀로 발생한...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는...\n2. | 내외경제TV=정동진 기자 | 망고페이를 운영하는 스타트업 엠피솔루션스가 조성민 대표이사\n3. 조 대표는 \"당사의 보안 관리 소홀로 발생한...",
-      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028272",
-      "source": "naver",
-      "published": "2026-12-02T00:26:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5623,66 +5611,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-135485",
       "source": "cvefeed",
       "published": "2026-12-02T00:44:49+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-135494 - Sliver 1.5.27 - 1.7.9 Teamserver DoS via Unchecked Type Assertion in gRPC Audit Interceptor",
-      "summary": "CVE ID :CVE-2026-135494\n  \nPublished : Dec. 1, 2026, 3:23 p.m. | 26 minutes ago\n  \nDescription :Sliver versions 1.5.27 through 1.7.9, fixed in commit cfc3f58, contain an unchecked type assertion in the multiplayer gRPC audit interceptor that allows an authenticated operator to crash the entire teamserver. The getActiveTarget function in server/transport/middleware.go asserts that the top-level Request field of each JSON-marshaled unary request is an object, but clientpb.BeaconTask.Request is a byte array that marshals to a base64 string, so a GetBeaconTaskContent or CancelBeaconTask call with a non-empty Request field triggers a panic. No interceptor recovers the panic, so the teamserver process exits, disconnecting all operators and dropping every session and beacon connection, and the request can be repeated.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-135494\n  \nPublished : Dec. 1, 2026, 3:23 p.m. | 26 minutes ago\n  \nDescription :Sliver versions 1.5.27 through 1.7.9, fixed in commit cfc3f58, contain an unchecked type assertion in the multiplayer gRPC audit interceptor that allows an authenticated operator to crash the entire teamserver. The getActiveTarget function in server/transport/middleware.go asserts that the top-level Request field of each JSON-marshaled unary request is an object, but clientpb.BeaconTask.Request is a byte array that marshals to a base64 string, so a GetBeaconTaskContent or CancelBeaconTask call with a non-empty Request field triggers a panic. No interceptor recovers the panic, so the teamserver process exits, disconnecting all operators and dropping every session and beacon connection, and the request can be repeated.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-135494\n2. 26.12.02 오전12:23\n3. Sliver versions 1.5.27 through 1.7.9, fixed in com",
-      "cve_id": "CVE-2026-135494",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-135494",
-      "source": "cvefeed",
-      "published": "2026-12-02T00:23:42+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-86086 - Unvalidated userspace pointer dereference in zsock_getsockopt syscall verifier allows limited kernel memory disclosure and system halt",
-      "summary": "CVE ID :CVE-2026-86086\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 31 minutes ago\n  \nDescription :The CONFIG_USERSPACE syscall verifier for getsockopt() in subsys/net/lib/sockets/sockets.c dereferenced the caller-supplied optlen pointer without validating it. z_vrfy_zsock_getsockopt() began with net_socklen_t kernel_optlen = (net_socklen_t )optlen;, reading four bytes through an unprivileged thread's pointer while executing in supervisor mode, before any K_SYSCALL_MEMORY_READ or k_usermode_from_copy() check. Every sibling verifier in the same file — z_vrfy_zsock_accept(), z_vrfy_zsock_recvfrom(), z_vrfy_zsock_getpeername(), z_vrfy_zsock_getsockname() — validated the equivalent addrlen pointer correctly; getsockopt was the sole outlier.\n\nzsock_getsockopt() is declared __syscall in include/zephyr/net/socket.h, so any user-mode thread holding (or able to create) a socket can invoke it directly with an arbitrary pointer value. No preparation, race, or heap grooming is required: a single call is enough. The issue is only present in builds with CONFIG_USERSPACE=y and CONFIG_NET_SOCKETS=y, which is precisely the configuration intended to contain an untrusted thread.\n\nThe word read is not returned to the caller directly: the trailing k_usermode_to_copy() writes the updated length back through optlen itself, and for a kernel address that write is rejected with a kernel oops. The leak is instead an oracle. The word read through optlen becomes the length checked by K_SYSCALL_MEMORY_WRITE(optval, kernel_optlen): a value larger than the caller's writable span at optval fails cleanly with -EPERM, while a smaller one proceeds to the oopsing write-back (or, for a large value, to a failed k_usermode_alloc_from_copy()). A thread can therefore learn whether a chosen kernel word is below a chosen threshold, but every \"yes\" answer costs a fatal error, which keeps the disclosure limited. That fatal error is the larger impact: the default k_sys_fatal_error_handler() halts or warm-reboots the whole system on a kernel oops rather than aborting only the offending thread, and passing NULL or an address not mapped for supervisor access as optlen faults in supervisor mode with the same result. The subsequent length-bounded copies remain checked, so there is no out-of-bounds write.\n\nThe fix replaces the raw dereference with K_OOPS(k_usermode_from_copy(&kernel_optlen, optlen, sizeof(net_socklen_t))), which validates read access before copying and turns a malicious pointer into a clean kernel oops on the calling thread.\n  \nSeverity: 6.1 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-86086\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 31 minutes ago\n  \nDescription :The CONFIG_USERSPACE syscall verifier for getsockopt() in subsys/net/lib/sockets/sockets.c dereferenced the caller-supplied optlen pointer without validating it. z_vrfy_zsock_getsockopt() began with net_socklen_t kernel_optlen = (net_socklen_t )optlen;, reading four bytes through an unprivileged thread's pointer while executing in supervisor mode, before any K_SYSCALL_MEMORY_READ or k_usermode_from_copy() check. Every sibling verifier in the same file — z_vrfy_zsock_accept(), z_vrfy_zsock_recvfrom(), z_vrfy_zsock_getpeername(), z_vrfy_zsock_getsockname() — validated the equivalent addrlen pointer correctly; getsockopt was the sole outlier.\n\nzsock_getsockopt() is declared __syscall in include/zephyr/net/socket.h, so any user-mode thread holding (or able to create) a socket can invoke it directly with an arbitrary pointer value. No preparation, race, or heap grooming is required: a single call is enough. The issue is only present in builds with CONFIG_USERSPACE=y and CONFIG_NET_SOCKETS=y, which is precisely the configuration intended to contain an untrusted thread.\n\nThe word read is not returned to the caller directly: the trailing k_usermode_to_copy() writes the updated length back through optlen itself, and for a kernel address that write is rejected with a kernel oops. The leak is instead an oracle. The word read through optlen becomes the length checked by K_SYSCALL_MEMORY_WRITE(optval, kernel_optlen): a value larger than the caller's writable span at optval fails cleanly with -EPERM, while a smaller one proceeds to the oopsing write-back (or, for a large value, to a failed k_usermode_alloc_from_copy()). A thread can therefore learn whether a chosen kernel word is below a chosen threshold, but every \"yes\" answer costs a fatal error, which keeps the disclosure limited. That fatal error is the larger impact: the default k_sys_fatal_error_handler() halts or warm-reboots the whole system on a kernel oops rather than aborting only the offending thread, and passing NULL or an address not mapped for supervisor access as optlen faults in supervisor mode with the same result. The subsequent length-bounded copies remain checked, so there is no out-of-bounds write.\n\nThe fix replaces the raw dereference with K_OOPS(k_usermode_from_copy(&kernel_optlen, optlen, sizeof(net_socklen_t))), which validates read access before copying and turns a malicious pointer into a clean kernel oops on the calling thread.\n  \nSeverity: 6.1 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-86086\n2. 26.12.02 오전12:18\n3. The CONFIG_USERSPACE syscall verifier for getsocko",
-      "cve_id": "CVE-2026-86086",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-86086",
-      "source": "cvefeed",
-      "published": "2026-12-02T00:18:11+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141297 - Race condition lets paid Postiz users exceed their monthly AI image credit limit",
-      "summary": "CVE ID :CVE-2026-141297\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 31 minutes ago\n  \nDescription :Postiz checked an organization's remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance.\n\nThe issue affects usage within the caller's own organization. In the reported test, 38 image generations succeeded on a plan with a monthly allowance of 20.\n  \nSeverity: 3.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141297\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 31 minutes ago\n  \nDescription :Postiz checked an organization's remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance.\n\nThe issue affects usage within the caller's own organization. In the reported test, 38 image generations succeeded on a plan with a monthly allowance of 20.\n  \nSeverity: 3.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141297\n2. 26.12.02 오전12:18\n3. Postiz checked an organization's remaining AI imag",
-      "cve_id": "CVE-2026-141297",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141297",
-      "source": "cvefeed",
-      "published": "2026-12-02T00:18:10+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141252 - Crowi before v2.0.0-alpha.30 Authorization Bypass via Stale Collaboration Credential",
-      "summary": "CVE ID :CVE-2026-141252\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 32 minutes ago\n  \nDescription :Crowi before v2.0.0-alpha.30 contains an authorization bypass vulnerability in its real-time collaboration functionality that allows a user whose page access was revoked to continue modifying that page using a previously issued collaboration/WebSocket credential, because the collaboration authentication path does not re-check the current page ACL and ACL revocation does not advance the collabLifecycleVersion lifecycle epoch. Attackers with a legitimately issued but now-revoked collaboration token can authenticate to the collaboration layer for up to approximately 300 seconds and submit page modifications that persist as new page updates, resulting in unauthorized content changes.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141252\n  \nPublished : Dec. 1, 2026, 3:18 p.m. | 32 minutes ago\n  \nDescription :Crowi before v2.0.0-alpha.30 contains an authorization bypass vulnerability in its real-time collaboration functionality that allows a user whose page access was revoked to continue modifying that page using a previously issued collaboration/WebSocket credential, because the collaboration authentication path does not re-check the current page ACL and ACL revocation does not advance the collabLifecycleVersion lifecycle epoch. Attackers with a legitimately issued but now-revoked collaboration token can authenticate to the collaboration layer for up to approximately 300 seconds and submit page modifications that persist as new page updates, resulting in unauthorized content changes.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141252\n2. 26.12.02 오전12:18\n3. Crowi before v2.0.0-alpha.30 contains an authoriza",
-      "cve_id": "CVE-2026-141252",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141252",
-      "source": "cvefeed",
-      "published": "2026-12-02T00:18:09+09:00",
       "lang": "en"
     }
   ],
