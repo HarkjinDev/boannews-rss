@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T03:31:08.011990+09:00",
+  "fetched_at": "2026-12-05T04:01:21.013240+09:00",
   "security_news": [
     {
       "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
@@ -4540,6 +4540,81 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-77469 - FediHome: Unauthenticated draft/scheduled post disclosure via GET /api/micropub?q=source",
+      "summary": "CVE ID :CVE-2026-77469\n  \nPublished : 2026年12月4日 18:18 | 21 分 ago\n  \nDescription :FediHome is a self-hosted, single-user publishing platform that connects to the Fediverse via ActivityPub. Prior to version 1.10.1, GET /api/micropub?q=source&url=/post/ (src/app/api/micropub/route.ts, GET handler ~line 42) performs no token check — only the POST handler authenticates. It resolves the post by slug with prisma.post.findUnique({ where: { slug } }) with no published filter and returns the full content, title, excerpt, tags, and an explicit post-status of draft. This allows anyone on the internet can read the complete body of an unpublished draft or a not-yet-published scheduled post before publication, no auth required. Slugs are guessable (slugified title, or first-5-words + base36 timestamp for untitled posts). This issue has been patched in version 1.10.1.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-77469\n  \nPublished : 2026年12月4日 18:18 | 21 分 ago\n  \nDescription :FediHome is a self-hosted, single-user publishing platform that connects to the Fediverse via ActivityPub. Prior to version 1.10.1, GET /api/micropub?q=source&url=/post/ (src/app/api/micropub/route.ts, GET handler ~line 42) performs no token check — only the POST handler authenticates. It resolves the post by slug with prisma.post.findUnique({ where: { slug } }) with no published filter and returns the full content, title, excerpt, tags, and an explicit post-status of draft. This allows anyone on the internet can read the complete body of an unpublished draft or a not-yet-published scheduled post before publication, no auth required. Slugs are guessable (slugified title, or first-5-words + base36 timestamp for untitled posts). This issue has been patched in version 1.10.1.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-77469\n2. 26.12.05 오전3:18\n3. FediHome is a self-hosted, single-user publishing ",
+      "cve_id": "CVE-2026-77469",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77469",
+      "source": "cvefeed",
+      "published": "2026-12-05T03:18:25+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-77529 - FacturaScripts: Stored XSS via EmailSentHtml client-side regex sanitizer that admins can bypass to attack other admins",
+      "summary": "CVE ID :CVE-2026-77529\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html value through Tools::fixHtml(), which reverses the Tools::noHtml HTML-entity escaping that EmailSent::test() applied at write time. The browser-side Tab/EmailSentHtml.html.twig then assigns data.html straight to html.innerHTML inside an open shadow DOM after running it through a hand-rolled regex sanitizer (limpiarJS) that strips  blocks and inline event handlers via four regex passes. The filter is overlapping, single-pass, and oblivious to nested or unclosed tags, alternative XSS sinks (javascript: URIs, ,",
+      "description": "CVE ID :CVE-2026-77529\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, EditEmailSent::getHtmlAction returns the stored EmailSent::html value through Tools::fixHtml(), which reverses the Tools::noHtml HTML-entity escaping that EmailSent::test() applied at write time. The browser-side Tab/EmailSentHtml.html.twig then assigns data.html straight to html.innerHTML inside an open shadow DOM after running it through a hand-rolled regex sanitizer (limpiarJS) that strips  blocks and inline event handlers via four regex passes. The filter is overlapping, single-pass, and oblivious to nested or unclosed tags, alternative XSS sinks (javascript: URIs, ,",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-77529\n2. 26.12.05 오전3:17\n3. FacturaScripts is an open source accounting and in",
+      "cve_id": "CVE-2026-77529",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77529",
+      "source": "cvefeed",
+      "published": "2026-12-05T03:17:39+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-77526 - FacturaScripts: Path traversal in UploadedFile::move() via getClientOriginalName() — arbitrary file write outside MyFiles/ leading to   RCE",
+      "summary": "CVE ID :CVE-2026-77526\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an authenticated user submitting a filename containing ../ segments can write the uploaded content to any directory writable by the web-server user, escaping the intended MyFiles/ location. Because the shipped htaccess-sample (the documented production Apache configuration) excludes Dinamic/Assets/ and node_modules/ from the index.php rewrite, files written into those directories are served directly by Apache. Combined with .htaccess not being in BLOCKED_EXTENSIONS, the primitive escalates from arbitrary file write to remote code execution. This issue has been patched in version 2026.3.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-77526\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every caller in the codebase passes UploadedFile::getClientOriginalName() — the unsanitized client-supplied filename — as $destinyName, so an authenticated user submitting a filename containing ../ segments can write the uploaded content to any directory writable by the web-server user, escaping the intended MyFiles/ location. Because the shipped htaccess-sample (the documented production Apache configuration) excludes Dinamic/Assets/ and node_modules/ from the index.php rewrite, files written into those directories are served directly by Apache. Combined with .htaccess not being in BLOCKED_EXTENSIONS, the primitive escalates from arbitrary file write to remote code execution. This issue has been patched in version 2026.3.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-77526\n2. 26.12.05 오전3:17\n3. FacturaScripts is an open source accounting and in",
+      "cve_id": "CVE-2026-77526",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77526",
+      "source": "cvefeed",
+      "published": "2026-12-05T03:17:39+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-145249 - vulnerability-lookup API self-registration returns unconfirmed account API key enabling authentication bypass after email confirmation",
+      "summary": "CVE ID :CVE-2026-145249\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :vulnerability-lookup's API self-registration endpoint (POST /api/user/) returned the newly created account's API key in the HTTP response body. On an instance with self-registration enabled, an unauthenticated attacker could register an email address they do not own and receive the associated API key. While the API key is rejected while the account remains unconfirmed, the key was not rotated when the account was subsequently confirmed through the email confirmation link. Consequently, an attacker who registered a victim's email address retained a valid API key that began authenticating successfully as soon as the legitimate owner of that address confirmed the account, granting the attacker access to the victim's account without requiring the password or second factor.\n\nThe vulnerability resides in the API user registration handler (website/web/api/v1/user.py) and the user model's account confirmation logic (website/models/user.py). The primary precondition is that self-registration is enabled on the instance. The security impact is an authentication bypass leading to account takeover: an attacker can gain authenticated access to a user account they do not own, bypassing password and second-factor authentication.\n  \nSeverity: 5.1 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-145249\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :vulnerability-lookup's API self-registration endpoint (POST /api/user/) returned the newly created account's API key in the HTTP response body. On an instance with self-registration enabled, an unauthenticated attacker could register an email address they do not own and receive the associated API key. While the API key is rejected while the account remains unconfirmed, the key was not rotated when the account was subsequently confirmed through the email confirmation link. Consequently, an attacker who registered a victim's email address retained a valid API key that began authenticating successfully as soon as the legitimate owner of that address confirmed the account, granting the attacker access to the victim's account without requiring the password or second factor.\n\nThe vulnerability resides in the API user registration handler (website/web/api/v1/user.py) and the user model's account confirmation logic (website/models/user.py). The primary precondition is that self-registration is enabled on the instance. The security impact is an authentication bypass leading to account takeover: an attacker can gain authenticated access to a user account they do not own, bypassing password and second-factor authentication.\n  \nSeverity: 5.1 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145249\n2. 26.12.05 오전3:17\n3. vulnerability-lookup's API self-registration endpo",
+      "cve_id": "CVE-2026-145249",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145249",
+      "source": "cvefeed",
+      "published": "2026-12-05T03:17:38+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-144417 - JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
+      "summary": "CVE ID :CVE-2026-144417\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :JimuReport is an open source reporting and business intelligence tool. Prior to 2.5.4, the dataset-preview endpoint POST /jmreport/qurestSql performs raw string substitution of request values into ${param} placeholders in SQL read from jimu_report_db.db_dyn_sql. The post-1.9.x authentication gate does not prevent this path because JimuReportTokenInterceptor.isSharingEffective authorizes an apiSelectId whenever its owning report has an active password-less share, even when the request carries no share token. The share-whitelisted POST /jmreport/getQueryInfo endpoint exposes the dataset identifiers needed to target the query. Crafted placeholder values can then produce boolean-based SQL injection against the report datasource and disclose arbitrary data available to that connection. This issue is fixed in 2.5.4.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-144417\n  \nPublished : 2026年12月4日 18:17 | 22 分 ago\n  \nDescription :JimuReport is an open source reporting and business intelligence tool. Prior to 2.5.4, the dataset-preview endpoint POST /jmreport/qurestSql performs raw string substitution of request values into ${param} placeholders in SQL read from jimu_report_db.db_dyn_sql. The post-1.9.x authentication gate does not prevent this path because JimuReportTokenInterceptor.isSharingEffective authorizes an apiSelectId whenever its owning report has an active password-less share, even when the request carries no share token. The share-whitelisted POST /jmreport/getQueryInfo endpoint exposes the dataset identifiers needed to target the query. Crafted placeholder values can then produce boolean-based SQL injection against the report datasource and disclose arbitrary data available to that connection. This issue is fixed in 2.5.4.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-144417\n2. 26.12.05 오전3:17\n3. JimuReport is an open source reporting and busines",
+      "cve_id": "CVE-2026-144417",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144417",
+      "source": "cvefeed",
+      "published": "2026-12-05T03:17:30+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-144412 - GotaTun: Oversized UDP datagram can stop default Windows Device reception",
       "summary": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4567,6 +4642,21 @@
       "link": "https://isc.sans.edu/diary/rss/33576",
       "source": "sans_isc",
       "published": "2026-12-05T02:26:31+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-77456 - OpenID4VP: Presentation holder-binding / nonce replay protection can be bypassed (SD-JWT VC: KB-JWT optional · mDOC: DeviceAuth never verified)",
+      "summary": "CVE ID :CVE-2026-77456\n  \nPublished : 2026年12月4日 17:19 | 1 小時, 20 分 ago\n  \nDescription :OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-77456\n  \nPublished : 2026年12月4日 17:19 | 1 小時, 20 分 ago\n  \nDescription :OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-77456\n2. 26.12.05 오전2:19\n3. OpenID4VP is an open-source credential parsing lib",
+      "cve_id": "CVE-2026-77456",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77456",
+      "source": "cvefeed",
+      "published": "2026-12-05T02:19:59+09:00",
       "lang": "en"
     },
     {
