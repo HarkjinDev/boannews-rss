@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-05T04:01:21.013240+09:00",
+  "fetched_at": "2026-12-05T04:32:18.446728+09:00",
   "security_news": [
+    {
+      "title": "[단독] 인터넷우체국 유출에 해외 IP 100여 개 동원... 임의 등기번호 반...",
+      "summary": "미국 사이버보안 기업 휴먼시큐리티가 3월 발간한 'AI 트래픽 및 사이버 위협 벤치마크 보고서'를 보면, 지난해 세계 고객사를 대상으로 한 스크래핑 공격 시도량은 전년 대비 47%, 2022년 대비 138% 증가했다. 황석진 동국대...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 인터넷우체국서 해외 IP 100여개, 임의 등기번호 탈취 시도\n2. AI 트래픽 보고서, 작년 스크래핑 공격 시도량 47% 증가\n3. 스크래핑 공격, AI 이용해 대규모 정보 수집 시도",
+      "link": "https://n.news.naver.com/mnews/article/469/0000969636?sid=105",
+      "source": "naver",
+      "published": "2026-12-05T04:30:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
       "summary": "전사 시스템 보안 관제를 강화했으며, 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 신고를... 서상현 골프존카운티 대표는 \"고객님께 큰 불편과 걱정을 끼쳐드린 점 다시 한번 깊이 사과드린다\"며 \"보안...",
@@ -4524,18 +4536,6 @@
       "source": "naver",
       "published": "2026-12-02T04:41:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"은행 해킹, 중소기업 생산까지 위협…금융안정 새 위험\"[만났습니다]",
-      "summary": "최근에는 금융권 보안 전문기관인 금융보안원에서도 정보유출 사고가 났다. 일본에서는 지난 10월 증권사 해킹으로 주식이 무단 거래되는 사고가 터졌다. 금융권의 보안 취약점과 대응 체계를 점검해야 한다는 목소리가...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 금융보안원, 일본 증권사 등 금융권 정보유출 사고 발생\n2. 중소기업 생산 시스템 노린 공격, 금융안정 위협 증대\n3. 금융권 보안 취약점 점검 및 대응 체계 강화 필요",
-      "link": "https://n.news.naver.com/mnews/article/018/0006418564?sid=101",
-      "source": "naver",
-      "published": "2026-12-02T04:11:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5648,21 +5648,6 @@
       "source": "cvefeed",
       "published": "2026-12-02T13:17:21+09:00",
       "lang": "fr"
-    },
-    {
-      "title": "CVE-2026-141426 - The Google Drive client secret is written with permissions readable by other local users in whatstk",
-      "summary": "CVE ID :CVE-2026-141426\n  \nPublished : Dec. 1, 2026, 7:09 p.m. | 51 minutes ago\n  \nDescription :Incorrect Default Permissions (CWE-276) in gdrive_init() (whatstk/utils/gdrive.py) in whatstk from 0.5.0 before 0.9.0 allows another user of the same machine to read the Google Drive OAuth client secret of the user who ran it. The function creates ~/.config/whatstk/gdrive with os.makedirs and no mode argument, copies the supplied client secret file to client_secrets.json with shutil.copyfile, and writes settings.yaml through a plain open call, so all three take whatever the process umask allows. Under a default umask of 022 the directory is created 0755 and both files 0644. shutil.copyfile does not carry the source file's permissions over, so a client secret the user had restricted to 0600 is written out at 0644. Whether the files end up readable by other local users therefore depends on the umask in force when gdrive_init runs and on the permissions of the directories above them, and not on the permissions of the file the user supplied. The refresh token in credentials.json is written by pydrive2 rather than by whatstk and is observed at 0600. This results in the OAuth client secret and the generated settings being readable in plain text by other users of the machine.\n  \nSeverity: 2.0 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141426\n  \nPublished : Dec. 1, 2026, 7:09 p.m. | 51 minutes ago\n  \nDescription :Incorrect Default Permissions (CWE-276) in gdrive_init() (whatstk/utils/gdrive.py) in whatstk from 0.5.0 before 0.9.0 allows another user of the same machine to read the Google Drive OAuth client secret of the user who ran it. The function creates ~/.config/whatstk/gdrive with os.makedirs and no mode argument, copies the supplied client secret file to client_secrets.json with shutil.copyfile, and writes settings.yaml through a plain open call, so all three take whatever the process umask allows. Under a default umask of 022 the directory is created 0755 and both files 0644. shutil.copyfile does not carry the source file's permissions over, so a client secret the user had restricted to 0600 is written out at 0644. Whether the files end up readable by other local users therefore depends on the umask in force when gdrive_init runs and on the permissions of the directories above them, and not on the permissions of the file the user supplied. The refresh token in credentials.json is written by pydrive2 rather than by whatstk and is observed at 0600. This results in the OAuth client secret and the generated settings being readable in plain text by other users of the machine.\n  \nSeverity: 2.0 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141426\n2. 26.12.02 오전4:09\n3. Incorrect Default Permissions (CWE-276) in gdrive_",
-      "cve_id": "CVE-2026-141426",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141426",
-      "source": "cvefeed",
-      "published": "2026-12-02T04:09:50+09:00",
-      "lang": "en"
     }
   ],
   "reputation": [
