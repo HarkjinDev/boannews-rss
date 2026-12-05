@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T05:02:17.312935+09:00",
+  "fetched_at": "2026-12-06T05:31:01.770764+09:00",
   "security_news": [
     {
       "title": "美 구치소 태블릿에 뜬 폭탄 위협…이란 연계 해커, 130기가바이트 유출...",
@@ -3804,18 +3804,6 @@
       "source": "naver",
       "published": "2026-12-03T05:48:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"AI로 해킹 10배 빨라져…보안 인력 2명이 AI로 200명 몫도\"",
-      "summary": "(AI)으로 해킹을 비롯한 사이버보안 분야의 변화 속도가 10배 빨라졌지만, AI를 제대로 활용하면 보안 인력 1~2명이 200명만큼 효과적으로 일할 수도 있다는 해외 보안 전문가의 진단이 나왔다. 글로벌 모의 해킹 교육...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI로 해킹 속도 10배 빨라져\n2. AI 활용 시 보안 인력 2명이 200명 몫 가능\n3. 해외 보안 전문가, AI 보안 혁신 진단",
-      "link": "https://n.news.naver.com/mnews/article/421/0009323814?sid=102",
-      "source": "naver",
-      "published": "2026-12-03T05:30:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4837,81 +4825,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-142593",
       "source": "cvefeed",
       "published": "2026-12-03T06:39:42+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141548 - pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
-      "summary": "CVE ID :CVE-2026-141548\n  \nPublished : Dec. 2, 2026, 8:20 p.m. | 16 minutes ago\n  \nDescription :pymonocypher uses cython to wrap the Monocypher C library. From 4.0.2.4 until 4.0.3.6, argon2i_32 in c_monocypher.pyx multiplies nb_blocks by 1024 in a 32-bit size_t, causing the allocated work-area size to wrap when nb_blocks is at least 2**22. When the smaller allocation succeeds, crypto_argon2 fills 1024-byte blocks up to nb_blocks rounded down to a multiple of four, causing an out-of-bounds heap write that can crash the calling process. If the allocation fails, the call instead raises MemoryError. An affected application must run a 32-bit build and pass an attacker-influenced nb_blocks value without bounding it below 2**22; 64-bit builds and callers enforcing that bound are not affected. This issue is fixed in version 4.0.3.6.\n  \nSeverity: 3.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141548\n  \nPublished : Dec. 2, 2026, 8:20 p.m. | 16 minutes ago\n  \nDescription :pymonocypher uses cython to wrap the Monocypher C library. From 4.0.2.4 until 4.0.3.6, argon2i_32 in c_monocypher.pyx multiplies nb_blocks by 1024 in a 32-bit size_t, causing the allocated work-area size to wrap when nb_blocks is at least 2**22. When the smaller allocation succeeds, crypto_argon2 fills 1024-byte blocks up to nb_blocks rounded down to a multiple of four, causing an out-of-bounds heap write that can crash the calling process. If the allocation fails, the call instead raises MemoryError. An affected application must run a 32-bit build and pass an attacker-influenced nb_blocks value without bounding it below 2**22; 64-bit builds and callers enforcing that bound are not affected. This issue is fixed in version 4.0.3.6.\n  \nSeverity: 3.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141548\n2. 26.12.03 오전5:20\n3. pymonocypher uses cython to wrap the Monocypher C ",
-      "cve_id": "CVE-2026-141548",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141548",
-      "source": "cvefeed",
-      "published": "2026-12-03T05:20:39+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-104375 - Genesys Supply Chain Compromise via Polyfill.io Dependency Injection",
-      "summary": "CVE ID :CVE-2026-104375\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The Genesys demo page — deployed publicly at `https://ssagov.github.io/genesys/demo/genesys-demo.html` and linked from the repository README — loads executable JavaScript from `cdn.polyfill.io`, a domain that was **sold to Funnull Technology Inc. in February 2024** and **served malicious payloads** (device-fingerprinted redirects to sports-betting and scam sites via `googie-anaiytics.com`) **in June 2024**. Google suspended Ads for embedding sites, Namecheap suspended the domain, Cloudflare and Fastly stood up safe mirrors, and the hostname is on Google Safe Browsing and uBlock Origin blocklists. Ownership of the domain remains with the hostile party.\\n\\nThe vendored Mavo v0.2.0 bundle — the library behind the toolkit's data-persistence feature (the release notes record \\\"Added Data Persistence (Mavo)\\\" at `docs/Release-Notes.md:179`, and the demo template loads the bundle at `demo/genesys-demo.html:36`) — contains a second, runtime reference: when browser feature-detection finds any missing capability, Mavo dynamically injects a `\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-104375\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The Genesys demo page — deployed publicly at `https://ssagov.github.io/genesys/demo/genesys-demo.html` and linked from the repository README — loads executable JavaScript from `cdn.polyfill.io`, a domain that was **sold to Funnull Technology Inc. in February 2024** and **served malicious payloads** (device-fingerprinted redirects to sports-betting and scam sites via `googie-anaiytics.com`) **in June 2024**. Google suspended Ads for embedding sites, Namecheap suspended the domain, Cloudflare and Fastly stood up safe mirrors, and the hostname is on Google Safe Browsing and uBlock Origin blocklists. Ownership of the domain remains with the hostile party.\\n\\nThe vendored Mavo v0.2.0 bundle — the library behind the toolkit's data-persistence feature (the release notes record \\\"Added Data Persistence (Mavo)\\\" at `docs/Release-Notes.md:179`, and the demo template loads the bundle at `demo/genesys-demo.html:36`) — contains a second, runtime reference: when browser feature-detection finds any missing capability, Mavo dynamically injects a `\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-104375\n2. 26.12.03 오전5:19\n3. The Genesys demo page — deployed publicly at `http",
-      "cve_id": "CVE-2026-104375",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-104375",
-      "source": "cvefeed",
-      "published": "2026-12-03T05:19:08+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-104374 - GitHub Government.github.com Repository False Positive Vulnerability Reporting",
-      "summary": "CVE ID :CVE-2026-104374\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The repository is SSA's 2018 fork of GitHub Inc.'s `github/government.github.com` marketing site, created solely to contribute a data-list entry upstream. SSA's total contribution — six commits, all from `open.source@ssa.gov` on 2018-07-27, verified against the git history at the reviewed commit:\\n\\n```diff\\n# 32a9f1e / ae54031 — _data/governments.yml (\\\"U.S. Federal\\\" section)\\n+  - SSAgov\\n# f0885ce / a295d10 — _data/governments.yml (dead-link removal)\\n-  - OntarioDigital\\n# d00a9a9 — _data/civic_hackers.yml (dead-link removal)\\n-  - spendb\\n# b2af669 — _data/research.yml (dead-link removal)\\n-  - scalability-llnl\\n```\\n\\nThe reviewed commit `0580274` is a merge authored from a `github.com` maintainer address on 2018-07-31, combining SSA's contribution branch (`patch-1`) with the then-current upstream branch; the last push was 2018-08-01 and the repository has been dormant since. No SSA-authored code, configuration, workflow, hostname, or secret exists anywhere in it. Of the eight branches, `patch-1` is SSA's contribution branch (YAML edits only) and the other six non-default branches are upstream feature branches inherited at fork time, authored 2015–2018 from non-SSA addresses.\\n\\nBecause the repository is a 2018 snapshot of a third-party (GitHub Inc.) codebase whose only surviving SSA-authored content is one YAML list line (`_data/governments.yml:701`, confirmed by blame), static-analysis, dependency, and secret-scan results it produces are upstream-attributable — see *Not filed* for the full disposition of all 33 scanner results. None represents an SSA vulnerability. The repository also is not deployed: `CNAME` names `government.github.com`, a GitHub-owned domain already bound to the upstream repository's own Pages deployment, and GitHub Pages will not bind the same custom domain to a second repository.\\n\\nFiled as Informational because dormant contribution forks under an agency GitHub organization create recurring false-positive load on organization-wide security scanning and expose the agency to supply-chain-alert fatigue for code it neither wrote nor operates.\\n\\nAdditional affected files (entire file): N/A — Informational\n  \nSeverity: 0.0 | NONE\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-104374\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The repository is SSA's 2018 fork of GitHub Inc.'s `github/government.github.com` marketing site, created solely to contribute a data-list entry upstream. SSA's total contribution — six commits, all from `open.source@ssa.gov` on 2018-07-27, verified against the git history at the reviewed commit:\\n\\n```diff\\n# 32a9f1e / ae54031 — _data/governments.yml (\\\"U.S. Federal\\\" section)\\n+  - SSAgov\\n# f0885ce / a295d10 — _data/governments.yml (dead-link removal)\\n-  - OntarioDigital\\n# d00a9a9 — _data/civic_hackers.yml (dead-link removal)\\n-  - spendb\\n# b2af669 — _data/research.yml (dead-link removal)\\n-  - scalability-llnl\\n```\\n\\nThe reviewed commit `0580274` is a merge authored from a `github.com` maintainer address on 2018-07-31, combining SSA's contribution branch (`patch-1`) with the then-current upstream branch; the last push was 2018-08-01 and the repository has been dormant since. No SSA-authored code, configuration, workflow, hostname, or secret exists anywhere in it. Of the eight branches, `patch-1` is SSA's contribution branch (YAML edits only) and the other six non-default branches are upstream feature branches inherited at fork time, authored 2015–2018 from non-SSA addresses.\\n\\nBecause the repository is a 2018 snapshot of a third-party (GitHub Inc.) codebase whose only surviving SSA-authored content is one YAML list line (`_data/governments.yml:701`, confirmed by blame), static-analysis, dependency, and secret-scan results it produces are upstream-attributable — see *Not filed* for the full disposition of all 33 scanner results. None represents an SSA vulnerability. The repository also is not deployed: `CNAME` names `government.github.com`, a GitHub-owned domain already bound to the upstream repository's own Pages deployment, and GitHub Pages will not bind the same custom domain to a second repository.\\n\\nFiled as Informational because dormant contribution forks under an agency GitHub organization create recurring false-positive load on organization-wide security scanning and expose the agency to supply-chain-alert fatigue for code it neither wrote nor operates.\\n\\nAdditional affected files (entire file): N/A — Informational\n  \nSeverity: 0.0 | NONE\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-104374\n2. 26.12.03 오전5:19\n3. The repository is SSA's 2018 fork of GitHub Inc.'s",
-      "cve_id": "CVE-2026-104374",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-104374",
-      "source": "cvefeed",
-      "published": "2026-12-03T05:19:08+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-104373 - Gulp Information Disclosure via Hardcoded Internal File Path",
-      "summary": "CVE ID :CVE-2026-104373\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The gulp build script hardcodes the internal SSA SMB/UNC share used as the development deployment target:\\n\\n```js\\nvar devDest = '//ba/esefdata/EDIMA/DCE/Apps/DCE-Dashboard/DCE-UI'\\n```\\n\\nThis discloses an internal SSA file-server hostname (`ba`), an SMB share name (`esefdata`), and the internal directory hierarchy (`EDIMA/DCE/Apps/DCE-Dashboard/DCE-UI`). The repository was otherwise sanitised before publication — `src/components/Header.js` and `README.md` contain literal `[SERVER_NAME]` and `[EMAIL_ADDRESS]` placeholders — but the sanitisation pass missed `gulpfile.js`. The `cleanDevDest` (line 21) and `copyBuild` (line 28) tasks in the same file operate directly on this path.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-104373\n  \nPublished : Dec. 2, 2026, 8:19 p.m. | 17 minutes ago\n  \nDescription :The gulp build script hardcodes the internal SSA SMB/UNC share used as the development deployment target:\\n\\n```js\\nvar devDest = '//ba/esefdata/EDIMA/DCE/Apps/DCE-Dashboard/DCE-UI'\\n```\\n\\nThis discloses an internal SSA file-server hostname (`ba`), an SMB share name (`esefdata`), and the internal directory hierarchy (`EDIMA/DCE/Apps/DCE-Dashboard/DCE-UI`). The repository was otherwise sanitised before publication — `src/components/Header.js` and `README.md` contain literal `[SERVER_NAME]` and `[EMAIL_ADDRESS]` placeholders — but the sanitisation pass missed `gulpfile.js`. The `cleanDevDest` (line 21) and `copyBuild` (line 28) tasks in the same file operate directly on this path.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-104373\n2. 26.12.03 오전5:19\n3. The gulp build script hardcodes the internal SSA S",
-      "cve_id": "CVE-2026-104373",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-104373",
-      "source": "cvefeed",
-      "published": "2026-12-03T05:19:08+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.\r",
-      "description": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw, far more often than before.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. SSH Bots Are Guessing Passwords for AI Agents' Acc\n2. SANS_ISC\n3. People who&#;x26;#;39;ve set up an AI agent on a L",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33570",
-      "source": "sans_isc",
-      "published": "2026-12-03T05:15:39+09:00",
       "lang": "en"
     }
   ],
