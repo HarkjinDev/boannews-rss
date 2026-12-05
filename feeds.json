@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T03:31:07.625868+09:00",
+  "fetched_at": "2026-12-06T04:01:09.423448+09:00",
   "security_news": [
+    {
+      "title": "FBI “자율형 AI 해킹이 핵심 인프라 겨냥”…ARTEX 삭제 후 콘솔 7,596개...",
+      "summary": "12월 PSA는 대상 분야에 법집행기관을 추가하고 침해 지표와 보안 강화 권고를 갱신했다. FBI는 “ARTEX는 SI... 미국 사이버보안·인프라보안국(CISA)은 한발 더 나아가 이번 주 초 연방 민간 기관과 주·지방·부족·준주...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. FBI, 자율형 AI 해킹이 핵심 인프라 겨냥 경고\n2. ARTEX 악성코드, 7,596개 콘솔 삭제 공격\n3. CISA, 연방 및 주 정부 기관 보안 강화 권고",
+      "link": "https://www.wikitree.co.kr/articles/1180709",
+      "source": "naver",
+      "published": "2026-12-06T03:40:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "한국부동산원, 한국감사인대회서 우수기관상·최우수상 수상",
       "summary": "당시에는 규범준수 경영시스템(ISO37301)과 부패방지 경영시스템(ISO37001) 통합 인증 취득, 전사적 위험관리 체계 구축, 정보시스템 취약점 점검 과정의 모의해킹 기법 도입 등이 평가됐다. 소극행정도 부패…청렴 가치 확산...",
@@ -4915,21 +4927,6 @@
       "link": "https://isc.sans.edu/diary/rss/33562",
       "source": "sans_isc",
       "published": "2026-12-03T04:03:55+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141547 - PDM: A project pdm.toml can still set cache_dir, which brings back project-controlled plugin code at pdm startup",
-      "summary": "CVE ID :CVE-2026-141547\n  \nPublished : Dec. 2, 2026, 6:58 p.m. | 30 minutes ago\n  \nDescription :PDM is a Python package and dependency manager. From 2.27.0 until 2.29.8, a repository-controlled pdm.toml can override the global_only setting cache_dir because src/pdm/project/config.py enforces the restriction on writes but not when project configuration is read. In src/pdm/project/core.py, Project.config gives the project value precedence and project_plugins_dir is computed beneath the resulting cache directory. During Core.__init__ in src/pdm/core.py, load_plugins calls site.addsitedir on that directory's site-packages, processing executable .pth import lines before argument parsing. A malicious checkout can therefore execute Python code as the invoking user when PDM runs, including for pdm --version, if the prepared plugin directory matches the checkout path and Python version and PDM_CACHE_DIR is not set. This bypasses the earlier relocation of project plugins out of the checkout for CVE-2026-47781. This issue is fixed in version 2.29.8.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141547\n  \nPublished : Dec. 2, 2026, 6:58 p.m. | 30 minutes ago\n  \nDescription :PDM is a Python package and dependency manager. From 2.27.0 until 2.29.8, a repository-controlled pdm.toml can override the global_only setting cache_dir because src/pdm/project/config.py enforces the restriction on writes but not when project configuration is read. In src/pdm/project/core.py, Project.config gives the project value precedence and project_plugins_dir is computed beneath the resulting cache directory. During Core.__init__ in src/pdm/core.py, load_plugins calls site.addsitedir on that directory's site-packages, processing executable .pth import lines before argument parsing. A malicious checkout can therefore execute Python code as the invoking user when PDM runs, including for pdm --version, if the prepared plugin directory matches the checkout path and Python version and PDM_CACHE_DIR is not set. This bypasses the earlier relocation of project plugins out of the checkout for CVE-2026-47781. This issue is fixed in version 2.29.8.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141547\n2. 26.12.03 오전3:58\n3. PDM is a Python package and dependency manager. Fr",
-      "cve_id": "CVE-2026-141547",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141547",
-      "source": "cvefeed",
-      "published": "2026-12-03T03:58:22+09:00",
       "lang": "en"
     }
   ],
