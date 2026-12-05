@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T03:01:12.155151+09:00",
+  "fetched_at": "2026-12-06T03:31:07.625868+09:00",
   "security_news": [
     {
       "title": "한국부동산원, 한국감사인대회서 우수기관상·최우수상 수상",
@@ -4930,36 +4930,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-141547",
       "source": "cvefeed",
       "published": "2026-12-03T03:58:22+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-142457 - Io.netty/netty-codec-http: netty: unbounded per-connection queue growth in websocketserverextensionhandler leads to denial of service",
-      "summary": "CVE ID :CVE-2026-142457\n  \nPublished : Dec. 2, 2026, 6:28 p.m. | 1 hour, 1 minute ago\n  \nDescription :Netty's WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtensions). An entry is added for every inbound HttpRequest and removed only when the application writes an HttpResponse. The queue has no size limit. A remote, unauthenticated client can use HTTP/1.1 pipelining to send requests faster than the application responds, so the queue grows without bound for the life of the connection.\n\nThe queue grows on the plain HTTP port for any well-formed HTTP request, not only WebSocket upgrade requests. No WebSocket upgrade has to succeed and no authentication is needed. The handler removes itself from the pipeline only after a successful 101 Switching Protocols response, so a client that never completes an upgrade keeps the handler and its queue alive. Requests that offer a valid permessage-deflate extension cost roughly 100 bytes of heap each.\n\nThe impact is denial of service. Memory is reclaimed only when the connection closes, so a client that keeps connections open and keeps pipelining can exhaust the JVM heap and cause an OutOfMemoryError. Spreading the traffic across many connections multiplies the effect. Because the requests are syntactically valid HTTP, upstream filters are unlikely to distinguish them from legitimate pipelining.\n\nAffected are users of netty-codec-http that use WebSocketServerExtensionHandler or its subclasses, including WebSocketServerCompressionHandler, which is the standard way to enable permessage-deflate. The affected versions are 4.1.88.Final through 4.1.137.Final and 4.2.0.Final through 4.2.17.Final. The issue is fixed in 4.1.138.Final and 4.2.18.Final.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-142457\n  \nPublished : Dec. 2, 2026, 6:28 p.m. | 1 hour, 1 minute ago\n  \nDescription :Netty's WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtensions). An entry is added for every inbound HttpRequest and removed only when the application writes an HttpResponse. The queue has no size limit. A remote, unauthenticated client can use HTTP/1.1 pipelining to send requests faster than the application responds, so the queue grows without bound for the life of the connection.\n\nThe queue grows on the plain HTTP port for any well-formed HTTP request, not only WebSocket upgrade requests. No WebSocket upgrade has to succeed and no authentication is needed. The handler removes itself from the pipeline only after a successful 101 Switching Protocols response, so a client that never completes an upgrade keeps the handler and its queue alive. Requests that offer a valid permessage-deflate extension cost roughly 100 bytes of heap each.\n\nThe impact is denial of service. Memory is reclaimed only when the connection closes, so a client that keeps connections open and keeps pipelining can exhaust the JVM heap and cause an OutOfMemoryError. Spreading the traffic across many connections multiplies the effect. Because the requests are syntactically valid HTTP, upstream filters are unlikely to distinguish them from legitimate pipelining.\n\nAffected are users of netty-codec-http that use WebSocketServerExtensionHandler or its subclasses, including WebSocketServerCompressionHandler, which is the standard way to enable permessage-deflate. The affected versions are 4.1.88.Final through 4.1.137.Final and 4.2.0.Final through 4.2.17.Final. The issue is fixed in 4.1.138.Final and 4.2.18.Final.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-142457\n2. 26.12.03 오전3:28\n3. Netty's WebSocketServerExtensionHandler keeps a pe",
-      "cve_id": "CVE-2026-142457",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142457",
-      "source": "cvefeed",
-      "published": "2026-12-03T03:28:00+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-92146 - CKAN MCP Server: SSRF guard bypass - isBlockedIp misses NAT64/6to4/IPv4-compatible IPv6 ranges (CVE-2026-61612 chain incomplete)",
-      "summary": "CVE ID :CVE-2026-92146\n  \nPublished : Dec. 2, 2026, 6:19 p.m. | 42 minutes ago\n  \nDescription :CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.119, there is one missing normalization-and-classification pass in isBlockedIp. The affected ranges (64:ff9b::/96, 64:ff9b:1::/48, 2002::/16, ::/96) are not independently fixable — they are the same gap seen from different prefixes, and any patch that classifies a parsed address correctly closes all of them at once, while any patch that appends one prefix to the string-matching chain leaves the rest (and the non-canonical spellings of each) open. Because isBlockedIp() is the single shared decision point for BOTH the literal-URL guard (validateServerUrl) and the connection-time DNS-resolution guard (createSsrfSafeLookup / assertHostnameResolvesSafe), the gap applied to both halves: an attacker could pass the address as an IPv6 literal, or as a hostname whose AAAA record resolves to one. This issue has been patched in version 0.4.119.\n  \nSeverity: 6.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-92146\n  \nPublished : Dec. 2, 2026, 6:19 p.m. | 42 minutes ago\n  \nDescription :CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.119, there is one missing normalization-and-classification pass in isBlockedIp. The affected ranges (64:ff9b::/96, 64:ff9b:1::/48, 2002::/16, ::/96) are not independently fixable — they are the same gap seen from different prefixes, and any patch that classifies a parsed address correctly closes all of them at once, while any patch that appends one prefix to the string-matching chain leaves the rest (and the non-canonical spellings of each) open. Because isBlockedIp() is the single shared decision point for BOTH the literal-URL guard (validateServerUrl) and the connection-time DNS-resolution guard (createSsrfSafeLookup / assertHostnameResolvesSafe), the gap applied to both halves: an attacker could pass the address as an IPv6 literal, or as a hostname whose AAAA record resolves to one. This issue has been patched in version 0.4.119.\n  \nSeverity: 6.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-92146\n2. 26.12.03 오전3:19\n3. CKAN MCP Server is a tool for querying CKAN open d",
-      "cve_id": "CVE-2026-92146",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-92146",
-      "source": "cvefeed",
-      "published": "2026-12-03T03:19:06+09:00",
       "lang": "en"
     }
   ],
