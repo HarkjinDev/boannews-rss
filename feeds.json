@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-05T20:01:28.853292+09:00",
+  "fetched_at": "2026-12-05T20:31:18.040513+09:00",
   "security_news": [
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 캐나다 사이버보안센터, Veeam 취약점 10건 악용 경고\n2. CVE-2026-58072, 임의 파일 쓰기 가능 취약점 악용\n3. 8월 패치된 9.3.0.35057 버전, 즉시 업데이트 필요",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "thehackernews",
+      "published": "2026-12-05T20:04:59+09:00",
+      "lang": "en"
+    },
     {
       "title": "웅진씽크빅 새벽 해킹…보호자 이름부터 자녀 생년월일까지 유출",
       "summary": "웅진씽크빅이 외부 해킹 공격을 받아 고객과 교사, 직원의 개인정보 212건이 유출됐다. 고객 정보에는 보호자 이름과 아이디뿐 아니라 자녀 이름과 생년월일, 진단 이력도 포함됐다. 웅진씽크빅은 5일 홈페이지 공지를...",
@@ -3840,21 +3852,54 @@
       "source": "naver",
       "published": "2026-12-02T20:52:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "티오더도 해킹…고객 방문 매장·이용시간 유출",
-      "summary": "/사진=강민혁 기자 테이블 주문 서비스 업체 티오더가 외부 해킹 공격을 받아 고객 개인정보가 유출됐다.... 티오더는 같은 날 해킹 사실을 인지했으며 현재 구체적인 침해 원인을 조사하고 있다. 유출 대상에는 티오더...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 티오더, 고객 방문 매장·이용시간 정보 해킹 유출\n2. 외부 해킹 공격으로 개인정보 일부 침해 발생\n3. 티오더, 침해 원인 조사 및 대응 진행 중",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2123263",
-      "source": "naver",
-      "published": "2026-12-02T20:14:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-132045 - undici vulnerable to Denial of Service via quadratic Cache-Control and Vary header parsing",
+      "summary": "CVE ID :CVE-2026-132045\n  \nPublished : Dec. 5, 2026, 10:20 a.m. | 43 minutes ago\n  \nDescription :undici is an HTTP client for Node.js. In versions 7.29.0 through 7.30.3 and 8.9.0 through 8.14.0, when the RFC 9111 cache interceptor is in use, undici parses the server's Cache-Control and Vary response headers with an optional-whitespace trimming helper whose regular expression backtracks quadratically. A malicious or compromised origin that returns a header value with a long run of internal whitespace forces the client to spend quadratic CPU time parsing a single, size-bounded response, synchronously blocking the Node.js event loop for around 100 to 200 milliseconds at the default maximum header size, and for several seconds when applications raise that limit, with concurrent responses serialized. The default fetch and request paths are not affected because they trim response headers with a linear scanner, so only applications that use the cache interceptor are affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, do not use the cache interceptor.\n  \nSeverity: 3.7 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-132045\n  \nPublished : Dec. 5, 2026, 10:20 a.m. | 43 minutes ago\n  \nDescription :undici is an HTTP client for Node.js. In versions 7.29.0 through 7.30.3 and 8.9.0 through 8.14.0, when the RFC 9111 cache interceptor is in use, undici parses the server's Cache-Control and Vary response headers with an optional-whitespace trimming helper whose regular expression backtracks quadratically. A malicious or compromised origin that returns a header value with a long run of internal whitespace forces the client to spend quadratic CPU time parsing a single, size-bounded response, synchronously blocking the Node.js event loop for around 100 to 200 milliseconds at the default maximum header size, and for several seconds when applications raise that limit, with concurrent responses serialized. The default fetch and request paths are not affected because they trim response headers with a linear scanner, so only applications that use the cache interceptor are affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, do not use the cache interceptor.\n  \nSeverity: 3.7 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-132045\n2. 26.12.05 오후7:20\n3. undici is an HTTP client for Node.js. In versions ",
+      "cve_id": "CVE-2026-132045",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132045",
+      "source": "cvefeed",
+      "published": "2026-12-05T19:20:06+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-48963 - Apache Solr: Rule-Based Authorization 'READ' permission gives unexpected access",
+      "summary": "CVE ID :CVE-2026-48963\n  \nPublished : Dec. 5, 2026, 10:17 a.m. | 45 minutes ago\n  \nDescription :Solr's RuleBasedAuthorizationPlugin associates the wrong permission with several endpoints in versions 6.0.0 through 9.10.1 (as well as 10.0.0). Because of this mis-association, in two specific cases \"read\"-permissioned users were able to access endpoints that performed write operations and should've been governed by other \"higher\" permissions.\n\nDeployments may be impacted by this vulnerability if and only if:\n\n\n  *  They use Solr's RuleBasedAuthorizationPlugin.\n  *  The configured permission list relies on the \"read\" predefined permission.\n  *  Roles exist with the \"read\" permission but without other higher permissions like \"update\" or \"collection-admin-edit\"\n\nAdministrators can resolve this issue by upgrading to a Solr version outside of the affected range.  Though it may not be feasible in many setups, mitigation is also possible without requiring an upgrade by reworking the permission-list to guard \"read\" access more selectively - giving it to a more selective fully-trusted set of users.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-48963\n  \nPublished : Dec. 5, 2026, 10:17 a.m. | 45 minutes ago\n  \nDescription :Solr's RuleBasedAuthorizationPlugin associates the wrong permission with several endpoints in versions 6.0.0 through 9.10.1 (as well as 10.0.0). Because of this mis-association, in two specific cases \"read\"-permissioned users were able to access endpoints that performed write operations and should've been governed by other \"higher\" permissions.\n\nDeployments may be impacted by this vulnerability if and only if:\n\n\n  *  They use Solr's RuleBasedAuthorizationPlugin.\n  *  The configured permission list relies on the \"read\" predefined permission.\n  *  Roles exist with the \"read\" permission but without other higher permissions like \"update\" or \"collection-admin-edit\"\n\nAdministrators can resolve this issue by upgrading to a Solr version outside of the affected range.  Though it may not be feasible in many setups, mitigation is also possible without requiring an upgrade by reworking the permission-list to guard \"read\" access more selectively - giving it to a more selective fully-trusted set of users.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-48963\n2. 26.12.05 오후7:17\n3. Solr's RuleBasedAuthorizationPlugin associates the",
+      "cve_id": "CVE-2026-48963",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-48963",
+      "source": "cvefeed",
+      "published": "2026-12-05T19:17:36+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-145539 - Rpm-ostree: rpm-ostree: incorrect authorization check for local file override package installs",
+      "summary": "CVE ID :CVE-2026-145539\n  \nPublished : Dec. 5, 2026, 10:17 a.m. | 45 minutes ago\n  \nDescription :A vulnerability was found in rpm-ostree where the component checks an incorrect internal name when determining which authorization is required to install locally supplied packages in file-override mode. As a result, the dedicated authorization for installing locally supplied packages is never requested for them. On systems where custom polkit rules grant repository-based package installation while withholding locally supplied package installation, a user holding only the weaker grant can supply an RPM file of their choosing and have it imported and applied to the next system deployment without the additional authorization that should be required. In shipped configurations the weaker grant is limited to administrator accounts, so the issue can only be exploited by an administrator there; exploitation by a non-administrative user requires a modified polkit rule granting the weaker action to such an account. Default configurations are not affected because all of the relevant operations require the same administrator authorization.\n  \nSeverity: 4.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-145539\n  \nPublished : Dec. 5, 2026, 10:17 a.m. | 45 minutes ago\n  \nDescription :A vulnerability was found in rpm-ostree where the component checks an incorrect internal name when determining which authorization is required to install locally supplied packages in file-override mode. As a result, the dedicated authorization for installing locally supplied packages is never requested for them. On systems where custom polkit rules grant repository-based package installation while withholding locally supplied package installation, a user holding only the weaker grant can supply an RPM file of their choosing and have it imported and applied to the next system deployment without the additional authorization that should be required. In shipped configurations the weaker grant is limited to administrator accounts, so the issue can only be exploited by an administrator there; exploitation by a non-administrative user requires a modified polkit rule granting the weaker action to such an account. Default configurations are not affected because all of the relevant operations require the same administrator authorization.\n  \nSeverity: 4.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145539\n2. 26.12.05 오후7:17\n3. A vulnerability was found in rpm-ostree where the ",
+      "cve_id": "CVE-2026-145539",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145539",
+      "source": "cvefeed",
+      "published": "2026-12-05T19:17:36+09:00",
+      "lang": "en"
+    },
     {
       "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
       "summary": "Information published.",
