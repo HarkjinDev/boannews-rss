@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T20:31:20.416712+09:00",
+  "fetched_at": "2026-12-06T21:01:11.675015+09:00",
   "security_news": [
     {
       "title": "공소청 복지망 침해로 1만3927명 정보 유출... 검사 사칭 피싱 주의",
@@ -2892,18 +2892,6 @@
       "source": "thehackernews",
       "published": "2026-12-03T21:03:32+09:00",
       "lang": "en"
-    },
-    {
-      "title": "비트코인, 해킹당할 수 있나?",
-      "summary": "○ 미국 정부는 무엇을 발견했나 미국 백악관 국가사이버국장실과 국가안보국(NSA), 사이버보안 및 인프라보안국(CISA)은 2일(현지시간) 공동성명을 통해 미국 AI 기업들이 현재 사용되는 일부 암호체계의 보안에 영향을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 미국 정부, 일부 암호체계 보안 영향 발견\n2. NSA, AI 기업 암호화 취약점 경고\n3. 잠재적 비트코인 해킹 가능성 제기",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16292680",
-      "source": "naver",
-      "published": "2026-12-03T20:32:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -3685,36 +3673,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-137846",
       "source": "cvefeed",
       "published": "2026-12-03T22:17:05+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "description": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-87887\n2. CISA\n3. CISA has added one new vulnerability to its Known ",
-      "cve_id": "CVE-2026-87887",
-      "cvss": "",
-      "severity": "",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "cisa",
-      "published": "2026-12-03T21:00:00+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-109112 - Apache Camel: Camel-Telegram webhook accepts unauthenticated updates on a predictable default path",
-      "summary": "CVE ID :CVE-2026-109112\n  \nPublished : Dec. 3, 2026, 11:56 a.m. | 5 minutes ago\n  \nDescription :Missing Authentication for Critical Function vulnerability in Apache Camel Telegram component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.\n\n\n\nWhen the Telegram bot token was configured on the camel-telegram component, the webhook consumer accepted updates on a predictable default path without verifying that they came from Telegram, so a party able to reach the path could post crafted updates that the route processed as genuine. The fixed releases verify the Telegram Bot API secret token on webhook updates.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.2. Users on the 4.18.x LTS release stream should upgrade to 4.18.6. When Camel registers the webhook at startup (webhookAutoRegister=true, the default), nothing else is needed. When the webhook is registered in another way, register it again with the secret token (see the webhookSecretToken option), otherwise the upgraded consumer rejects the updates.\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-109112\n  \nPublished : Dec. 3, 2026, 11:56 a.m. | 5 minutes ago\n  \nDescription :Missing Authentication for Critical Function vulnerability in Apache Camel Telegram component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2, from 4.23.0 before 4.24.0.\n\n\n\nWhen the Telegram bot token was configured on the camel-telegram component, the webhook consumer accepted updates on a predictable default path without verifying that they came from Telegram, so a party able to reach the path could post crafted updates that the route processed as genuine. The fixed releases verify the Telegram Bot API secret token on webhook updates.\n\n\n\nUpgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.2. Users on the 4.18.x LTS release stream should upgrade to 4.18.6. When Camel registers the webhook at startup (webhookAutoRegister=true, the default), nothing else is needed. When the webhook is registered in another way, register it again with the secret token (see the webhookSecretToken option), otherwise the upgraded consumer rejects the updates.\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-109112\n2. 26.12.03 오후8:56\n3. Missing Authentication for Critical Function vulne",
-      "cve_id": "CVE-2026-109112",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-109112",
-      "source": "cvefeed",
-      "published": "2026-12-03T20:56:21+09:00",
       "lang": "en"
     }
   ],
