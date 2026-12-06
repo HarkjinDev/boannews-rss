@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-07T00:31:47.080094+09:00",
+  "fetched_at": "2026-12-07T01:01:25.878069+09:00",
   "security_news": [
+    {
+      "title": "[단독] 한전 ‘150만명 정보유출’ 관련자 줄줄이 승진",
+      "summary": "해킹 경로조차 파악하지 못한 상황에서 책임 규명보다 승진 인사가 앞섰다는 지적이 나온다. 한전은 사고와... 한전은 해킹 시점, 수법, 공격 주체를 아직 밝혀내지 못했다. 개보위는 유출 경위와 함께 한전이 개인정보...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 한전, 150만명 정보 유출에도 책임자 미선정\n2. 해킹 시점, 수법, 주체 파악 못해 추가 피해 우려\n3. 개보위, 한전의 개인정보 보호 조치 미흡 지적",
+      "link": "https://n.news.naver.com/mnews/article/005/0001889562?sid=101",
+      "source": "naver",
+      "published": "2026-12-07T00:56:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[사설] 비트코인 덮친 암호 쇼크… 새 ‘자물쇠’ 체계 서둘러야",
       "summary": "최근 공공 영역에서도 해킹·정보유출이 잇따르는 상황을 감안할 때, 일단 정부부터 경각심을 가져야 한다. 올해 양자내성암호 사업 예산이 45억 원에 그치는 등 소극적 연구개발(R&D)투자도 문제다. 기업과 학계의 의견을...",
@@ -2860,6 +2872,51 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-107470 - Out-of-bounds write in WINC1500 Wi-Fi offload driver via firmware-reported socket IDs on accept",
+      "summary": "CVE ID :CVE-2026-107470\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept handler handle_socket_msg_accept() indexed this array with socket IDs reported by the WINC1500 firmware without any bounds check. In the accept handler, a negative (error) socket ID also fell through into the indexing path because the error branch did not return.\n\nThe firmware assigns the socket ID of each inbound TCP connection from its own pool of 7 TCP sockets, independent of the 2-entry Zephyr table. When an application runs a TCP server over the WINC1500 offloaded interface, a remote network peer that opens connections can cause the firmware to report an accepted socket ID of 2 or higher. handle_socket_msg_accept() then memcpy()s a full struct socket_data past the end of socket_data[], and later receive callbacks and winc1500_recv()/winc1500_put() read and write further out-of-bounds state for that ID.\n\nThe out-of-bounds writes corrupt adjacent driver state, including w1500_data.iface and the scan_cb function pointer, as well as following static data, and the driver later calls through function pointers loaded from the corrupted memory. The written contents are mostly copies of the listening socket's state rather than attacker-chosen bytes, so the practical impact is memory corruption leading to a crash (remote denial of service), with integrity impact possible. A malicious or compromised WINC1500 module could also trigger the same out-of-bounds accesses with arbitrary socket IDs.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-107470\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept handler handle_socket_msg_accept() indexed this array with socket IDs reported by the WINC1500 firmware without any bounds check. In the accept handler, a negative (error) socket ID also fell through into the indexing path because the error branch did not return.\n\nThe firmware assigns the socket ID of each inbound TCP connection from its own pool of 7 TCP sockets, independent of the 2-entry Zephyr table. When an application runs a TCP server over the WINC1500 offloaded interface, a remote network peer that opens connections can cause the firmware to report an accepted socket ID of 2 or higher. handle_socket_msg_accept() then memcpy()s a full struct socket_data past the end of socket_data[], and later receive callbacks and winc1500_recv()/winc1500_put() read and write further out-of-bounds state for that ID.\n\nThe out-of-bounds writes corrupt adjacent driver state, including w1500_data.iface and the scan_cb function pointer, as well as following static data, and the driver later calls through function pointers loaded from the corrupted memory. The written contents are mostly copies of the listening socket's state rather than attacker-chosen bytes, so the practical impact is memory corruption leading to a crash (remote denial of service), with integrity impact possible. A malicious or compromised WINC1500 module could also trigger the same out-of-bounds accesses with arbitrary socket IDs.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-107470\n2. 26.12.07 오전12:16\n3. The WINC1500 Wi-Fi offload driver (drivers/wifi/wi",
+      "cve_id": "CVE-2026-107470",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-107470",
+      "source": "cvefeed",
+      "published": "2026-12-07T00:16:32+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-107469 - LwM2M client write handlers skip access checks for payload-supplied paths, allowing servers to write the Security object",
+      "summary": "CVE ID :CVE-2026-107469\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP request URI: the per-server access control list (CONFIG_LWM2M_ACCESS_CONTROL_ENABLE) and the LwM2M rule that a non-bootstrap server must not operate on the Security object (Object 0). The JSON, SenML JSON and SenML CBOR write handlers (do_write_op_json(), do_write_op_senml_json() and do_write_op_item()), however, take each record's target path from the payload (bn/n fields), overwrite msg->path with it, and create or write that path without re-checking access.\n\nA registered device-management server can therefore send a write (for example PUT to an object it may access, or a composite iPATCH whose request path is empty) carrying records that address /0/... or any object denied to it by the access control list. The only remaining gate, lwm2m_engine_validate_write_access(), checks static resource permissions, and Security object resources such as Server URI, Security Mode, keys and the Bootstrap-Server flag are writable, so the write succeeds.\n\nThis lets a device-management server overwrite the bootstrap and server credentials and URIs held in the Security object, persistently redirecting the device to an attacker-chosen server or breaking its connectivity, and lets one server bypass access control lists protecting objects belonging to another server in multi-server deployments. No memory corruption is involved.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-107469\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP request URI: the per-server access control list (CONFIG_LWM2M_ACCESS_CONTROL_ENABLE) and the LwM2M rule that a non-bootstrap server must not operate on the Security object (Object 0). The JSON, SenML JSON and SenML CBOR write handlers (do_write_op_json(), do_write_op_senml_json() and do_write_op_item()), however, take each record's target path from the payload (bn/n fields), overwrite msg->path with it, and create or write that path without re-checking access.\n\nA registered device-management server can therefore send a write (for example PUT to an object it may access, or a composite iPATCH whose request path is empty) carrying records that address /0/... or any object denied to it by the access control list. The only remaining gate, lwm2m_engine_validate_write_access(), checks static resource permissions, and Security object resources such as Server URI, Security Mode, keys and the Bootstrap-Server flag are writable, so the write succeeds.\n\nThis lets a device-management server overwrite the bootstrap and server credentials and URIs held in the Security object, persistently redirecting the device to an attacker-chosen server or breaking its connectivity, and lets one server bypass access control lists protecting objects belonging to another server in multi-server deployments. No memory corruption is involved.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-107469\n2. 26.12.07 오전12:16\n3. The LwM2M client in subsys/net/lib/lwm2m enforces ",
+      "cve_id": "CVE-2026-107469",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-107469",
+      "source": "cvefeed",
+      "published": "2026-12-07T00:16:30+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-107468 - Predictable TCP initial sequence numbers in Zephyr TCP stack due to undersized RFC 6528 hash buffer",
+      "summary": "CVE ID :CVE-2026-107468\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / tcpv6_init_isn()) asked psa_hash_compute() for a SHA-256 digest into a 16-byte buffer and ignored the return status. SHA-256 needs 32 bytes, so the call always failed with PSA_ERROR_BUFFER_TOO_SMALL. With the built-in Mbed TLS / TF-PSA-Crypto driver, the output buffer is filled with '!' on failure, so the keyed hash term was the constant 0x21212121. With other PSA drivers the term was uninitialized stack contents. In both cases the ISN no longer depends on the secret key or on the connection four-tuple.\n\nAs a result, the ISN of every TCP connection (active and passive opens) was a constant plus a coarse uptime-derived counter (k_ticks_to_ns_floor32(k_uptime_ticks()) >> 6). This affects any build with CONFIG_NET_TCP and CONFIG_NET_TCP_ISN_RFC6528. That option is enabled by default whenever PSA_WANT_ALG_SHA_256 is selected, for example by the TLS ciphersuites, tls_credentials, mcumgr, updatehub, or the IPv6 privacy options. An off-path network attacker can learn the current counter phase by observing a single SYN-ACK from the device, then predict the sequence numbers of other connections.\n\nWith predictable ISNs, an off-path attacker can blind-spoof TCP connections from trusted source addresses, inject data into unencrypted TCP sessions, or reset established connections with in-window RST segments. This is the attack class RFC 6528 is meant to prevent. Sessions protected end to end (for example by TLS) are exposed only to connection resets. The fix sizes the buffer with PSA_HASH_LENGTH(), checks the PSA status, and falls back to sys_rand32_get() when the hash cannot be computed.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-107468\n  \nPublished : Dec. 6, 2026, 3:16 p.m. | 31 minutes ago\n  \nDescription :The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / tcpv6_init_isn()) asked psa_hash_compute() for a SHA-256 digest into a 16-byte buffer and ignored the return status. SHA-256 needs 32 bytes, so the call always failed with PSA_ERROR_BUFFER_TOO_SMALL. With the built-in Mbed TLS / TF-PSA-Crypto driver, the output buffer is filled with '!' on failure, so the keyed hash term was the constant 0x21212121. With other PSA drivers the term was uninitialized stack contents. In both cases the ISN no longer depends on the secret key or on the connection four-tuple.\n\nAs a result, the ISN of every TCP connection (active and passive opens) was a constant plus a coarse uptime-derived counter (k_ticks_to_ns_floor32(k_uptime_ticks()) >> 6). This affects any build with CONFIG_NET_TCP and CONFIG_NET_TCP_ISN_RFC6528. That option is enabled by default whenever PSA_WANT_ALG_SHA_256 is selected, for example by the TLS ciphersuites, tls_credentials, mcumgr, updatehub, or the IPv6 privacy options. An off-path network attacker can learn the current counter phase by observing a single SYN-ACK from the device, then predict the sequence numbers of other connections.\n\nWith predictable ISNs, an off-path attacker can blind-spoof TCP connections from trusted source addresses, inject data into unencrypted TCP sessions, or reset established connections with in-window RST segments. This is the attack class RFC 6528 is meant to prevent. Sessions protected end to end (for example by TLS) are exposed only to connection resets. The fix sizes the buffer with PSA_HASH_LENGTH(), checks the PSA status, and falls back to sys_rand32_get() when the hash cannot be computed.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-107468\n2. 26.12.07 오전12:16\n3. The RFC 6528 initial sequence number (ISN) generat",
+      "cve_id": "CVE-2026-107468",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-107468",
+      "source": "cvefeed",
+      "published": "2026-12-07T00:16:27+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
       "summary": "Information published.",
       "description": "Information published.",
@@ -3517,21 +3574,6 @@
       "link": "https://isc.sans.edu/diary/rss/33568",
       "source": "sans_isc",
       "published": "2026-12-04T01:26:17+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-      "description": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-69515\n2. MSRC\n3. Improper input validation in Azure Portal allows a",
-      "cve_id": "CVE-2026-69515",
-      "cvss": "",
-      "severity": "",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-      "source": "msrc",
-      "published": "2026-12-04T01:00:00+09:00",
       "lang": "en"
     }
   ],
