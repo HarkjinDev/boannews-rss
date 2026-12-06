@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T19:01:15.081269+09:00",
+  "fetched_at": "2026-12-06T19:31:13.506484+09:00",
   "security_news": [
+    {
+      "title": "[2026 고려대학교 캠퍼스타운 스타트업 CEO] 산업기술 및 개인정보보호...",
+      "summary": "이미 시장에 나온 훌륭한 AI 모델들을 철저한 보안 경계라는 안전망 내부로 들여와, 데이터 유출 없이 최고... 업무·데이터·보안 규정을 진단한 뒤 맞춤형 환경에 구축하며, 산출물과 학습 결과는 온전히 고객과 국가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 고려대 캠퍼스타운 스타트업, AI 보안 솔루션 개발\n2. 기업 내 AI 활용 데이터 유출 방지 및 보안 강화\n3. 맞춤형 보안 환경 구축으로 업무 효율 및 국가 기밀 보호",
+      "link": "https://magazine.hankyung.com/job-joy/article/202612062533d",
+      "source": "naver",
+      "published": "2026-12-06T19:20:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "총구 겨누고 AI로 흔들고… 국제규범 삼킨 ‘힘의 시대’[밀리터리 월드...",
       "summary": "이면에는 '총구와 사이버 창끝'의 우위를 점하려는 군사적 계산이 깔려 있다. 지난달 중국 선전... ■미 정보기관 해킹과 中 이중성…한국의 과제 더욱 심각한 문제는 북한의 불법 사이버 활동과 핵·미사일 고도화를...",
@@ -2892,30 +2904,6 @@
       "source": "naver",
       "published": "2026-12-03T19:34:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "李대통령 \"내란 진상·책임 규명 제대로 이뤄지는지 되돌아봐야\"",
-      "summary": "이날 회의에서는 인공지능(AI) 기술을 악용한 해킹과 개인정보 유출 피해에 대응하기 위한 범정부 차원의 사이버 안보 체계 구축도 주요 의제로 다뤄졌다. 이 대통령은 \"사이버 보안을 국가의 핵심 안보 영역으로 확고하게...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI 악용 해킹, 개인정보 유출 피해 대응책 논의\n2. 국가 핵심 안보 영역으로서 사이버 보안 강화 강조\n3. 범정부 차원의 사이버 안보 체계 구축 추진",
-      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749945",
-      "source": "naver",
-      "published": "2026-12-03T19:12:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "‘1월 22일 세계 대공황설’ 그 후…정말 기존 암호체계가 뚫렸을까",
-      "summary": "개인정보위도 AI를 활용한 해킹의 확산을 유출 사고 급증의 배경으로 지목했다. 사고 원인을 분석한 결과 공공부문에서는 개인정보 취급자의 과실이, 민간부문에서는 접근통제 미흡과 인증 우회 등 시스템의 보안...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI 해킹 확산, 개인정보 유출 사고 급증 원인 지목.\n2. 공공 부문선 개인정보 취급자 과실, 민간선 접근통제 미흡.\n3. 인증 우회 등 시스템 보안 취약점 다수 발견.",
-      "link": "https://n.news.naver.com/mnews/article/033/0000053807?sid=103",
-      "source": "naver",
-      "published": "2026-12-03T19:04:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -3727,21 +3715,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-109112",
       "source": "cvefeed",
       "published": "2026-12-03T20:56:21+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-143382 - seg6: fix transport header for inner IPv4 with IP options",
-      "summary": "CVE ID :CVE-2026-143382\n  \nPublished : Dec. 3, 2026, 10:18 a.m. | 15 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nseg6: fix transport header for inner IPv4 with IP options\n\nThe End.DT4, End.DT46 (its IPv4 path only) and End.DX4 behaviors set the\ntransport header of the decapsulated IPv4 packet at a fixed 20 bytes, the\nsize of an IPv4 header without options. They do not validate the header\nlength either. With options, the transport header points at the first\noption byte. The effects include:\n- ping -R sends an echo request with a 60-byte IPv4 header to a local\n  address through an End.DT4 or an End.DX4 SID. Since icmp_rcv()\n  computes the ICMP checksum from the first option byte, the request\n  fails the check and is counted in IcmpInCsumErrors.\n- A UDP datagram can reach a port that an iptables rule drops. The rule\n  checks the UDP header after the full IPv4 header, while the socket\n  lookup reads it at the fixed 20-byte offset.\n- With an inbound AH state, ah_input() reads the AH header at the fixed\n  20-byte offset, but copies the IPv4 header over it with the length in\n  the IHL field. A packet shorter than that length can make ah_input()\n  write past the end of the data, into skb_shared_info when the skb has\n  no tailroom.\n\nValidate the inner IPv4 header length with the new helper\nseg6_validate_iphdr_len() and set the transport header at that length. A\npacket that is not IPv4, whose header length field is below 5, or whose\nheader is truncated, is dropped with a drop reason. The fix is limited to\nthe header length, which the transport header relies on. Other checks done\non IPv4 input, such as the header checksum, the total length and the IP\noptions, are not addressed here.\n\nFound by code inspection while reviewing commit 44930446dde4 (\"ipv6: seg6:\nclear IPv4 control block on IPIP decapsulation\"), as a pre-existing issue\nthat Sashiko also reported on v2 of that patch. Without this patch, a\nbpftrace probe on ah_input() shows the reporter's reproducer packet\nwritten into skb_shared_info. With it, that packet is dropped before\nah_input(), ping -R no longer fails the ICMP checksum, the UDP datagram\nreaches its real port, and the SRv6 selftests still pass. These effects\nreproduce on an unmodified kernel, without error injection.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-143382\n  \nPublished : Dec. 3, 2026, 10:18 a.m. | 15 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nseg6: fix transport header for inner IPv4 with IP options\n\nThe End.DT4, End.DT46 (its IPv4 path only) and End.DX4 behaviors set the\ntransport header of the decapsulated IPv4 packet at a fixed 20 bytes, the\nsize of an IPv4 header without options. They do not validate the header\nlength either. With options, the transport header points at the first\noption byte. The effects include:\n- ping -R sends an echo request with a 60-byte IPv4 header to a local\n  address through an End.DT4 or an End.DX4 SID. Since icmp_rcv()\n  computes the ICMP checksum from the first option byte, the request\n  fails the check and is counted in IcmpInCsumErrors.\n- A UDP datagram can reach a port that an iptables rule drops. The rule\n  checks the UDP header after the full IPv4 header, while the socket\n  lookup reads it at the fixed 20-byte offset.\n- With an inbound AH state, ah_input() reads the AH header at the fixed\n  20-byte offset, but copies the IPv4 header over it with the length in\n  the IHL field. A packet shorter than that length can make ah_input()\n  write past the end of the data, into skb_shared_info when the skb has\n  no tailroom.\n\nValidate the inner IPv4 header length with the new helper\nseg6_validate_iphdr_len() and set the transport header at that length. A\npacket that is not IPv4, whose header length field is below 5, or whose\nheader is truncated, is dropped with a drop reason. The fix is limited to\nthe header length, which the transport header relies on. Other checks done\non IPv4 input, such as the header checksum, the total length and the IP\noptions, are not addressed here.\n\nFound by code inspection while reviewing commit 44930446dde4 (\"ipv6: seg6:\nclear IPv4 control block on IPIP decapsulation\"), as a pre-existing issue\nthat Sashiko also reported on v2 of that patch. Without this patch, a\nbpftrace probe on ah_input() shows the reporter's reproducer packet\nwritten into skb_shared_info. With it, that packet is dropped before\nah_input(), ping -R no longer fails the ICMP checksum, the UDP datagram\nreaches its real port, and the SRv6 selftests still pass. These effects\nreproduce on an unmodified kernel, without error injection.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-143382\n2. 26.12.03 오후7:18\n3. In the Linux kernel, the following vulnerability h",
-      "cve_id": "CVE-2026-143382",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-143382",
-      "source": "cvefeed",
-      "published": "2026-12-03T19:18:31+09:00",
       "lang": "en"
     }
   ],
