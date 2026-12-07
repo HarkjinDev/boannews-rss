@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:01:05.349278+09:00",
+  "fetched_at": "2026-12-08T02:31:11.399606+09:00",
   "security_news": [
     {
       "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
@@ -4020,18 +4020,6 @@
       "source": "bleepingcomputer",
       "published": "2026-12-05T04:18:19+09:00",
       "lang": "en"
-    },
-    {
-      "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
-      "summary": "전사 시스템 보안 관제를 강화했으며, 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 신고를... 서상현 골프존카운티 대표는 \"고객님께 큰 불편과 걱정을 끼쳐드린 점 다시 한번 깊이 사과드린다\"며 \"보안...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 골프존카운티, 예약정보 유출 위험으로 조사 중\n2. 개인정보 유출 신고, KISA와 함께 정밀 조사 진행\n3. 보안 관제 강화, 고객 불편 사과 및 재발 방지 노력",
-      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028494",
-      "source": "naver",
-      "published": "2026-12-05T02:02:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4738,81 +4726,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-144417",
       "source": "cvefeed",
       "published": "2026-12-05T03:17:30+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-144412 - GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-      "summary": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-144412\n  \nPublished : Dec. 4, 2026, 5:30 p.m. | 18 minutes ago\n  \nDescription :GotaTun is a userspace WireGuard implementation in Rust. Prior to 0.10.0, an unauthenticated sender can deliver a UDP datagram larger than the default 4096-byte PacketBufPool to a Windows Device using the built-in non-windows-gro transport. In gotatun/src/device/mod.rs, Connection::set_up passes that pool to BufferedUdpReceive, and gotatun/src/udp/socket/windows.rs propagates the resulting WSAEMSGSIZE receive error. The producer task exits, the channel closes after queued packets drain, and DeviceState::handle_incoming returns successfully without recording a fatal error or restarting reception, stopping inbound handshakes and data for all peers. Source inspection indicates that reception remains stopped until the application rebuilds the connection, although recovery by rebuilding was not tested. This issue is fixed in version 0.10.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-144412\n2. 26.12.05 오전2:30\n3. GotaTun is a userspace WireGuard implementation in",
-      "cve_id": "CVE-2026-144412",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144412",
-      "source": "cvefeed",
-      "published": "2026-12-05T02:30:10+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
-      "description": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-114938\n2. SANS_ISC\n3. About two weeks ago, the \"Java4Shell\" vulnerabilit",
-      "cve_id": "CVE-2026-114938",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33576",
-      "source": "sans_isc",
-      "published": "2026-12-05T02:26:31+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-77456 - OpenID4VP: Presentation holder-binding / nonce replay protection can be bypassed (SD-JWT VC: KB-JWT optional · mDOC: DeviceAuth never verified)",
-      "summary": "CVE ID :CVE-2026-77456\n  \nPublished : 2026年12月4日 17:19 | 1 小時, 20 分 ago\n  \nDescription :OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-77456\n  \nPublished : 2026年12月4日 17:19 | 1 小時, 20 分 ago\n  \nDescription :OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-77456\n2. 26.12.05 오전2:19\n3. OpenID4VP is an open-source credential parsing lib",
-      "cve_id": "CVE-2026-77456",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-77456",
-      "source": "cvefeed",
-      "published": "2026-12-05T02:19:59+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-41188 - Calico app-policy discloses sensitive HTTP request data",
-      "summary": "CVE ID :CVE-2026-41188\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :Calico's Dikastes application layer policy (ALP) server writes sensitive HTTP request data to its log at Debug level. When Dikastes is started with the --debug flag, every HTTP request evaluated through Envoy's ext_authz filter causes the request headers to be written verbatim to the container's standard output. This includes Authorization, Cookie and custom authentication headers such as X-Api-Key, and the full request path including the query string. If Envoy is configured to forward request bodies to the authorization server, the request body (up to the configured size limit) is logged as well. These logs can be read by any principal with access to pods/log in the namespace, from the node's container log files, and through any downstream log-collection pipeline. An attacker with read access to those log sinks can harvest live application credentials without further interaction with the workload. Dikastes is not deployed by a default Calico installation and does not log at Debug level by default. It is strongly advised to avoid running with --debug flag in production.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-41188\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :Calico's Dikastes application layer policy (ALP) server writes sensitive HTTP request data to its log at Debug level. When Dikastes is started with the --debug flag, every HTTP request evaluated through Envoy's ext_authz filter causes the request headers to be written verbatim to the container's standard output. This includes Authorization, Cookie and custom authentication headers such as X-Api-Key, and the full request path including the query string. If Envoy is configured to forward request bodies to the authorization server, the request body (up to the configured size limit) is logged as well. These logs can be read by any principal with access to pods/log in the namespace, from the node's container log files, and through any downstream log-collection pipeline. An attacker with read access to those log sinks can harvest live application credentials without further interaction with the workload. Dikastes is not deployed by a default Calico installation and does not log at Debug level by default. It is strongly advised to avoid running with --debug flag in production.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-41188\n2. 26.12.05 오전2:19\n3. Calico's Dikastes application layer policy (ALP) s",
-      "cve_id": "CVE-2026-41188",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-41188",
-      "source": "cvefeed",
-      "published": "2026-12-05T02:19:57+09:00",
-      "lang": "it"
-    },
-    {
-      "title": "CVE-2026-16789 - Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses",
-      "summary": "CVE ID :CVE-2026-16789\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-16789\n  \nPublished : Dec. 4, 2026, 5:19 p.m. | 29 minutes ago\n  \nDescription :In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-16789\n2. 26.12.05 오전2:19\n3. In Calico deployments that use the Kubernetes API ",
-      "cve_id": "CVE-2026-16789",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-16789",
-      "source": "cvefeed",
-      "published": "2026-12-05T02:19:56+09:00",
       "lang": "en"
     }
   ],
