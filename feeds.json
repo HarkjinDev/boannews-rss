@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-08T05:32:24.579840+09:00",
+  "fetched_at": "2026-12-08T06:02:35.984697+09:00",
   "security_news": [
+    {
+      "title": "[출근길 브리핑-12월 8일] LG엔솔 사이버 공격에 생산 중단·한준호 '학...",
+      "summary": "◆LG엔솔 사이버 공격에 생산 중단…LG그룹, 긴급 보안점검 '비상' LG그룹의 시스템통합(SI) 업체인 LG CNS는... LG CNS는 한국인터넷진흥원(KISA) 등에 해당 사이버 공격을 신고했으며, 개인정보와 고객 정보 유출은 확인되지...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [출근길 브리핑-12월 8일] LG엔솔 사이버 공격에 생산 중단·한준호 '학...\n2. ◆LG엔솔 사이버 공격에 생산 중단…LG그룹, 긴급 보안점검 '비상' LG그룹의 시스템통합\n3. LG CNS는 한국인터넷진흥원(KISA) 등에 해당 사이버 공격을 신고했으며, 개인정보와 ",
+      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905858",
+      "source": "naver",
+      "published": "2026-12-08T06:00:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "LG엔솔 멈춘 사이버공격…전력·교통 국가기반시설도 '경고등'",
+      "summary": "겨냥한 해킹 위협이 부각되고 있다. 이런 가운데 올해 국내 공공부문에서도 보안장비가 탐지한... 11월 25일에는 인터넷우체국이 해킹 공격을 받아 73만여 명의 개인정보가 유출된 것으로 확인됐다. 11월 초에는 행정기관...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. LG엔솔 대상 사이버공격 멈췄으나, 전력·교통도 위협\n2. 인터넷우체국 해킹으로 73만 명 개인정보 유출 발생\n3. 행정기관도 공격받아 국가 기반시설 보안 강화 필요",
+      "link": "https://n.news.naver.com/mnews/article/421/0009331716?sid=105",
+      "source": "naver",
+      "published": "2026-12-08T05:30:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "금융지주 해킹 과징금 50억→최대 2.4조…전금법 개정안, 국회 넘을까",
       "summary": "롯데카드에서 300만 명의 정보가 유출됐음에도 현행법상 최대 50억 원까지 과징금을 부과할 수 없었던 만큼 제재 수준을 높여 금융회사의 보안 투자를 유도해야 한다는 것이다. 상한 상향에 따른 영향이 회사별로 다른...",
@@ -4020,18 +4044,6 @@
       "source": "naver",
       "published": "2026-12-05T06:08:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"< NYT>",
-      "summary": "미 사이버보안·인프라보안국(CISA)은 이번 주 발표한 보안 경보에서 AI 기반 해킹 도구로 \"기존 사이버 공격 방식보다 전산망 침투 속도와 규모가 확대되고 있다\"고 지적했다. 최근 미국 대학입학자격시험(SAT)...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. \"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"< NYT> 미 사이버보\n2. 최근 미국 대학입학자격시험(SAT)...",
-      "link": "https://n.news.naver.com/mnews/article/001/0016481866?sid=104",
-      "source": "naver",
-      "published": "2026-12-05T05:58:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4048,6 +4060,21 @@
       "link": "https://isc.sans.edu/diary/rss/33582",
       "source": "sans_isc",
       "published": "2026-12-08T05:05:35+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-64853 - Versity Gateway: CopyObject/UploadPartCopy object-key path traversal: a low-privileged user reads arbitrary files on the gateway host (POSIX/ScoutFS backend)",
+      "summary": "CVE ID :CVE-2026-64853\n  \nPublished : Dec. 7, 2026, 7:45 p.m. | 33 minutes ago\n  \nDescription :Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem path. A principal with source-bucket read and destination-bucket write permissions can cause a file readable by the gateway process to be copied from outside the gateway root into a destination object and retrieve its contents. The described copy is limited by CopyObjectThreshold; S3-proxy and Azure backends are not affected. This issue is fixed in version 1.7.0.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-64853\n  \nPublished : Dec. 7, 2026, 7:45 p.m. | 33 minutes ago\n  \nDescription :Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem path. A principal with source-bucket read and destination-bucket write permissions can cause a file readable by the gateway process to be copied from outside the gateway root into a destination object and retrieve its contents. The described copy is limited by CopyObjectThreshold; S3-proxy and Azure backends are not affected. This issue is fixed in version 1.7.0.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-64853\n2. 26.12.08 오전4:45\n3. Versity Gateway is an S3 object storage server for",
+      "cve_id": "CVE-2026-64853",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-64853",
+      "source": "cvefeed",
+      "published": "2026-12-08T04:45:23+09:00",
       "lang": "en"
     },
     {
@@ -4093,6 +4120,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-133543",
       "source": "cvefeed",
       "published": "2026-12-07T21:36:40+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "description": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability\n\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145693\n2. CISA\n3. CISA has added one new vulnerability to its Known ",
+      "cve_id": "CVE-2026-145693",
+      "cvss": "",
+      "severity": "",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "cisa",
+      "published": "2026-12-07T21:00:00+09:00",
       "lang": "en"
     },
     {
