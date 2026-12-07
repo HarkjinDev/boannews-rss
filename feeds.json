@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T07:33:00.570132+09:00",
+  "fetched_at": "2026-12-08T08:02:23.393780+09:00",
   "security_news": [
+    {
+      "title": "\"美 국무부 결제망 2주 전 해킹 피해…해외 정보망 노출 우려\"",
+      "summary": "한 관계자는 \"국무부는 해킹 사건 이후 '보안 HTTP 인터넷 파일 전송 시스템'(SHIFTS)으로 불리는 중앙 금융... 이어 \"국무부는 현재 시스템 취약점을 수정하기 위한 보안 패치를 적용하고 있다\"며 \"시스템은 이날까지도 가동...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. \"美 국무부 결제망 2주 전 해킹 피해…해외 정보망 노출 우려\" 한 관계자는 \"국무부는 해\n2. 이어 \"국무부는 현재 시스템 취약점을 수정하기 위한 보안 패치를 적용하고 있다\"며 \"시스템",
+      "link": "https://n.news.naver.com/mnews/article/008/0005452024?sid=104",
+      "source": "naver",
+      "published": "2026-12-08T07:57:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[핀테크핫이슈] AI 금융거래 실증 나선다…증안펀드 가동 초읽기",
       "summary": "본격화됐으며 해킹 피해는 금융 유관기관으로까지 확산되고 있다. [사진: 챗GPT] 4대 시중은행의 차기 행장... 금융권의 해킹 피해는 유관기관으로까지 확산되고 있다. 한국거래소에서 악성코드 감염으로 138명의...",
@@ -4224,18 +4236,6 @@
       "source": "naver",
       "published": "2026-12-05T09:02:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "알뜰폰, 결제도 피해, 프리텔레콤·큰사람커넥트·효성에프엠에스 개인...",
-      "summary": "알뜰폰 사업자와 전자결제 전문기업에서 외부 해킹 및 비정상 접근에 따른 고객 개인정보 유출 사고가 연이어 발생해 이용자들의 각별한 주의가 요구된다. 5일 IT·통신업계에 따르면 프리텔레콤과 이야기모바일 개발...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 알뜰폰 프리텔레콤, 큰사람커넥트, 효성에프엠에스 고객정보 유출.\n2. 외부 해킹 및 비정상 접근으로 개인정보 노출.\n3. 이용자 각별한 주의 및 보안 강화 요구.",
-      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42054",
-      "source": "naver",
-      "published": "2026-12-05T07:34:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4312,6 +4312,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-146818",
       "source": "cvefeed",
       "published": "2026-12-08T06:17:47+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-146815 - MISP Contact users feature allows organisation administrators to bypass organisation scope and target foreign-organisation users",
+      "summary": "CVE ID :CVE-2026-146815\n  \nPublished : Dec. 7, 2026, 8:33 p.m. | 42 minutes ago\n  \nDescription :MISP's administrative 'Contact users' email feature is implemented in UsersController::admin_email (app/Controller/UsersController.php). It lets an administrator compose a message and choose recipients by individual users (mode 0), by all in-scope users (mode 1) or by organisation (mode 2). For an organisation administrator the recipient query is normally restricted to the enabled users of the administrator's own organisation, excluding site-admin roles.\n\nIn the vulnerable code the organisation restriction for an organisation administrator was built from the session organisation, but in recipient mode 2 the query condition on 'org_id' was overwritten with the attacker-supplied organisation identifier (orgNameList) rather than being combined with the administrator's own-organisation scope. The scope was therefore replaced instead of narrowed. Preview requests (GET) performed no organisation validation at all, so an organisation administrator could enumerate the users (email addresses and organisation names) of an arbitrary foreign organisation. Send requests (POST/PUT) applied only a loose check that compared the supplied organisation against the organisations present in the administrator's own scoped result set, which did not reliably prevent a foreign organisation from being targeted. Separately, the password-replacement branch ran whenever the posted 'action' value was not equal to the string '0', so an omitted or unexpected action could cause recipient passwords to be replaced.\n\nThe result is a broken access control (incorrect authorisation) that allows an organisation administrator to reach users outside their own organisation: cross-organisation disclosure of user email addresses and, depending on the request, unintended password changes for users in other organisations. The feature is reachable only by authenticated users holding an organisation administrator role.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-146815\n  \nPublished : Dec. 7, 2026, 8:33 p.m. | 42 minutes ago\n  \nDescription :MISP's administrative 'Contact users' email feature is implemented in UsersController::admin_email (app/Controller/UsersController.php). It lets an administrator compose a message and choose recipients by individual users (mode 0), by all in-scope users (mode 1) or by organisation (mode 2). For an organisation administrator the recipient query is normally restricted to the enabled users of the administrator's own organisation, excluding site-admin roles.\n\nIn the vulnerable code the organisation restriction for an organisation administrator was built from the session organisation, but in recipient mode 2 the query condition on 'org_id' was overwritten with the attacker-supplied organisation identifier (orgNameList) rather than being combined with the administrator's own-organisation scope. The scope was therefore replaced instead of narrowed. Preview requests (GET) performed no organisation validation at all, so an organisation administrator could enumerate the users (email addresses and organisation names) of an arbitrary foreign organisation. Send requests (POST/PUT) applied only a loose check that compared the supplied organisation against the organisations present in the administrator's own scoped result set, which did not reliably prevent a foreign organisation from being targeted. Separately, the password-replacement branch ran whenever the posted 'action' value was not equal to the string '0', so an omitted or unexpected action could cause recipient passwords to be replaced.\n\nThe result is a broken access control (incorrect authorisation) that allows an organisation administrator to reach users outside their own organisation: cross-organisation disclosure of user email addresses and, depending on the request, unintended password changes for users in other organisations. The feature is reachable only by authenticated users holding an organisation administrator role.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-146815\n2. 26.12.08 오전5:33\n3. MISP's administrative 'Contact users' email featur",
+      "cve_id": "CVE-2026-146815",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146815",
+      "source": "cvefeed",
+      "published": "2026-12-08T05:33:05+09:00",
       "lang": "en"
     },
     {
