@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T03:31:05.495988+09:00",
+  "fetched_at": "2026-12-08T04:01:17.511214+09:00",
   "security_news": [
     {
       "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
@@ -4023,6 +4023,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-84991 - whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "summary": "CVE ID :CVE-2026-84991\n  \nPublished : Dec. 7, 2026, 5:18 p.m. | 21 minutes ago\n  \nDescription :whatsapp-api-js is a TypeScript server agnostic Whatsapp's Official API framework. Prior to 6.2.2, the node:http and vercel webhook middlewares buffer an entire HTTP POST body before verifying the x-hub-signature-256 signature. The parseBody() function in src/middleware/node-http.ts accumulates request chunks without a size limit before verifyRequestSignature() in src/index.ts checks the signature. An unauthenticated remote attacker who can reach the webhook can send an oversized body that exhausts server memory and makes the server unavailable without valid credentials or a valid signature. This issue is fixed in version 6.2.2.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-84991\n  \nPublished : Dec. 7, 2026, 5:18 p.m. | 21 minutes ago\n  \nDescription :whatsapp-api-js is a TypeScript server agnostic Whatsapp's Official API framework. Prior to 6.2.2, the node:http and vercel webhook middlewares buffer an entire HTTP POST body before verifying the x-hub-signature-256 signature. The parseBody() function in src/middleware/node-http.ts accumulates request chunks without a size limit before verifyRequestSignature() in src/index.ts checks the signature. An unauthenticated remote attacker who can reach the webhook can send an oversized body that exhausts server memory and makes the server unavailable without valid credentials or a valid signature. This issue is fixed in version 6.2.2.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-84991\n2. 26.12.08 오전2:18\n3. whatsapp-api-js is a TypeScript server agnostic Wh",
+      "cve_id": "CVE-2026-84991",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-84991",
+      "source": "cvefeed",
+      "published": "2026-12-08T02:18:17+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-138025 - Eclipse Amlen LDAP Injection Vulnerability",
       "summary": "CVE ID :CVE-2026-138025\n  \nPublished : Dec. 7, 2026, 1:01 p.m. | 38 minutes ago\n  \nDescription :In Eclipse Amlen versions before 1.1.1, when external LDAP authentication is enabled, the LDAP escaping helpers `ism_admin_ldapHexExtraLen()` and `ism_admin_ldapSearchFilterExtra()` return -1 for any input containing a control character (below 0x20). Callers only escape the value when the returned length is greater than zero, so escaping was silently skipped and the unescaped value was placed into the LDAP bind DN or search filter. A remote client using MQTT 3.1 can supply such a username, because for that protocol version only embedded NULs are rejected. This allows LDAP DN/filter injection, which can be used to probe the directory structure and, in some directory layouts, redirect the bind to a different entry. The issue only affects deployments that have configured external LDAP authentication, and a valid credential for the redirected entry is still required to authenticate.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
