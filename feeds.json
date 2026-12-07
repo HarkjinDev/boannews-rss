@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-08T00:32:41.727071+09:00",
+  "fetched_at": "2026-12-08T01:03:36.528529+09:00",
   "security_news": [
+    {
+      "title": "초유의 글로벌 생산망 ‘올스톱’… LG엔솔 사이버 공격에 뚫린 K-제조업...",
+      "summary": "하루 매출 손실 최대 1120억… 원재료 폐기 등 타격 불가피 현재까지 핵심 기술이나 고객 정보 유출, 공장 제어권 상실 등 직접적인 해킹 피해는 확인되지 않았다. 그러나 가동 중단에 따른 유·무형 손실은 막대할 것으로...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. LG엔솔, K-제조업체 사이버 공격으로 생산망 마비\n2. 하루 매출 최대 1120억 손실, 원재료 폐기 불가피\n3. 핵심 기술·고객 정보 유출은 확인 안 돼",
+      "link": "https://news-s.kr/view.html?id=L261208004141fcf6",
+      "source": "naver",
+      "published": "2026-12-08T00:46:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환...",
+      "summary": "캐나다 사이버보안센터는 12월 4일 공개된 공격 관측 보고를 근거로 실제 악용 동향을 보안 권고에 반영했다. 취약점 번호는 CVE-2026-136858이며 심각도는 CVSS 3.1 기준 9.1점이다. 기업이 자체 서버에 설치해 운영하는...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환...\n2. 캐나다 사이버보안센터는 12월 4일 공개된 공격 관측 보고를 근거로 실제 악용 동향을 보안\n3. 취약점 번호는 CVE-2026-136858이며 심각도는 CVSS 3.1 기준 9.1점이다.",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+      "source": "naver",
+      "published": "2026-12-08T00:38:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "잇단 해킹에 공공부문 보안체계 재점검 시급",
       "summary": "주민의 생명과 안전을 지켜야 할 국립대병원마저 해킹 공격에 뚫렸다. 화순전남대병원이 랜섬웨어 공격을... 해킹을 완벽하게 막기는 어렵더라도 피해를 최소화할 수 있는 방어체계는 반드시 갖춰야 한다. 지역민의...",
@@ -4789,21 +4813,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-16789",
       "source": "cvefeed",
       "published": "2026-12-05T02:19:56+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-144938 - add-and-commit commits a nested git repository as a gitlink chosen by an outside contributor",
-      "summary": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-144938\n  \nPublished : Dec. 4, 2026, 3:36 p.m. | 18 minutes ago\n  \nDescription :Improper Check for Unusual or Exceptional Conditions (CWE-754) in add-and-commit, in src/main.ts, from 5.0.0 before 11.0.0. A contributor who controls a directory under the add pathspec can commit a gitlink of their choosing. The add input takes the arguments for git add, and the default value is .. git add records a directory that has its own nested .git directory as a gitlink. The index entry has mode 160000 and names the commit at the nested repository's HEAD. git stores none of the files inside that directory, writes a warning and the remediation hints to stderr, and exits 0. add() in src/main.ts, at lines 220 to 258 in 10.0.0, calls simple-git's add() with a callback that reaches log(). simple-git builds that task with straightThroughStringTask, whose parser takes one argument, so callTaskParser passes stdout and stderr and the parser returns stdout alone. isTaskError is exitCode && stdErr.length, so a zero exit code raises no error, whatever stderr contains. log() in src/util.ts prints the data and reports the error, and both arguments are empty, so the job log shows no warning. add() never reads the staged entries back, so the commit keeps the gitlink, whose path and commit name the contributor sets. The value reaches the action in a workflow that checks out pull request content and then runs the action over a pathspec that covers that content.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-144938\n2. 26.12.05 오전12:36\n3. Improper Check for Unusual or Exceptional Conditio",
-      "cve_id": "CVE-2026-144938",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-144938",
-      "source": "cvefeed",
-      "published": "2026-12-05T00:36:57+09:00",
       "lang": "en"
     }
   ],
