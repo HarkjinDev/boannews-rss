@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-08T12:33:06.746943+09:00",
+  "fetched_at": "2026-12-08T13:02:21.860767+09:00",
   "security_news": [
+    {
+      "title": "LG엔솔 해킹…매출 차질 최대 3000억대, 기술탈취 노렸나",
+      "summary": "정상화 사이버 공격으로 글로벌 생산시설의 가동을 중단한 LG에너지솔루션의 잠재적 매출 차질 규모가... 지난 6일 랜섬웨어로 추정되는 사이버 공격을 받은 뒤 6개국 생산시설의 가동을 일제히 중단한 지 49시간 만이다....",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. LG엔솔 해킹…매출 차질 최대 3000억대, 기술탈취 노렸나 정상화 사이버 공격으로 글로벌\n2. 지난 6일 랜섬웨어로 추정되는 사이버 공격을 받은 뒤 6개국 생산시설의 가동을 일제히 중단",
+      "link": "https://n.news.naver.com/mnews/article/586/0000143853?sid=101",
+      "source": "naver",
+      "published": "2026-12-08T12:46:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "국내 병·의원 136곳 해킹 침입 확인 … 경찰, 랜섬웨어 조직 국제공조...",
       "summary": "뉴데일리 김동우 기자 = 국내 중소형 병·의원을 대상으로 한 랜섬웨어 공격이 확산하면서 경찰이 미국 연방수사국(FBI) 등 외국 수사기관과 공조 수사에 나섰다. 경찰은 병·의원 등 136곳에 해커가 침입해 공격을 준비...",
@@ -4608,21 +4620,24 @@
       "source": "naver",
       "published": "2026-12-05T13:53:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[분석] 람보르기니도 고객정보 뚫렸다…명품 고객 노린 '코인 피싱'",
-      "summary": "지난해 구찌와 발렌시아가, 알렉산더 매퀸 등을 거느린 케링그룹이 해킹 피해를 인정했다. 해커 조직 샤이니헌터스는 고객 이메일 주소 740만개 분량의 데이터를 빼냈다고 주장했다. 샤넬도 고객관리(CRM) 시스템을 노린...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [분석] 람보르기니도 고객정보 뚫렸다…명품 고객 노린 '코인 피싱' 지난해 구찌와 발렌시아\n2. 해커 조직 샤이니헌터스는 고객 이메일 주소 740만개 분량의 데이터를 빼냈다고 주장했다.\n3. 샤넬도 고객관리(CRM) 시스템을 노린...",
-      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=305178",
-      "source": "naver",
-      "published": "2026-12-05T12:44:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-142372 - OAuth2 sign-in falls back to matching an account by its upsert identity when a user lookup returns nothing in AshAuthentication",
+      "summary": "CVE ID :CVE-2026-142372\n  \nPublished : Dec. 8, 2026, 2:24 a.m. | 21 minutes ago\n  \nDescription :Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user.\n\nAshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 decides which account an OAuth2 or OIDC sign-in belongs to before the register action's upsert runs. When one of its lookups returns no record, it lets the upsert proceed, and the upsert matches an existing account by the action's upsert_identity (usually the email) without the resolver's email_verified and on_untrusted_email_match checks. This happens for a known sub whose identity points at a user that can no longer be read, for example after a soft delete. It also happens for every lookup when the user resource's primary read requires pagination, because read_one/3 takes the page that Ash.read/2 returns to mean no match. An unverified email is enough, and the attacker receives a session token for the matched account.\n\nThis issue affects ash_authentication: from 4.14.0 before 4.15.3 and from 5.0.0-rc.10 before 5.0.0-rc.20.\n  \nSeverity: 9.1 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-142372\n  \nPublished : Dec. 8, 2026, 2:24 a.m. | 21 minutes ago\n  \nDescription :Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user.\n\nAshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 decides which account an OAuth2 or OIDC sign-in belongs to before the register action's upsert runs. When one of its lookups returns no record, it lets the upsert proceed, and the upsert matches an existing account by the action's upsert_identity (usually the email) without the resolver's email_verified and on_untrusted_email_match checks. This happens for a known sub whose identity points at a user that can no longer be read, for example after a soft delete. It also happens for every lookup when the user resource's primary read requires pagination, because read_one/3 takes the page that Ash.read/2 returns to mean no match. An unverified email is enough, and the attacker receives a session token for the matched account.\n\nThis issue affects ash_authentication: from 4.14.0 before 4.15.3 and from 5.0.0-rc.10 before 5.0.0-rc.20.\n  \nSeverity: 9.1 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-142372\n2. 26.12.08 오전11:24\n3. Authentication Bypass by Primary Weakness vulnerab",
+      "cve_id": "CVE-2026-142372",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-142372",
+      "source": "cvefeed",
+      "published": "2026-12-08T11:24:04+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-120177 - Arbitrary Code Execution via npm Dependency Confusion inSAP Cloud SDK OData Generator",
       "summary": "CVE ID :CVE-2026-120177\n  \nPublished : Dec. 8, 2026, 1:49 a.m. | 26 minutes ago\n  \nDescription :SAP's public Cloud SK documentation instructs developers to run commands referencing pm package names that are not registered under SAP's organization. Any third party who claims those names can have their code automatically downloaded and executed on a developer's machine. Since these names are not registered under the SAP organization on pm, bare-name invocations resolve from the public pm registry. An actor controlling such a package could serve and silently execute arbitrary code on any developer or Al coding agent that follows the documented steps verbatim, resulting in a high impact on confidentiality, integrity and availability\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
