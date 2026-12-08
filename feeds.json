@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T02:31:05.919580+09:00",
+  "fetched_at": "2026-12-09T03:02:46.011120+09:00",
   "security_news": [
     {
       "title": "[사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협",
@@ -5715,6 +5715,81 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-85282 - Enclave: Sandbox Escape: callTool().then() leaks unwrapped host Promise",
+      "summary": "CVE ID :CVE-2026-85282\n  \nPublished : Dec. 8, 2026, 5:17 p.m. | 25 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed script could reach the host Function constructor and execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0.\n  \nSeverity: 10.0 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-85282\n  \nPublished : Dec. 8, 2026, 5:17 p.m. | 25 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed script could reach the host Function constructor and execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0.\n  \nSeverity: 10.0 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-85282\n2. 26.12.09 오전2:17\n3. Enclave is a secure JavaScript sandbox designed fo",
+      "cve_id": "CVE-2026-85282",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85282",
+      "source": "cvefeed",
+      "published": "2026-12-09T02:17:42+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-147545 - XWiki Commons HTML sanitizer does not protect against DOM clobbering",
+      "summary": "CVE ID :CVE-2026-147545\n  \nPublished : Dec. 8, 2026, 5:17 p.m. | 25 minutes ago\n  \nDescription :XWiki Commons is a set of generic libraries and components used by XWiki Platform and other XWiki projects.\n\nImpact\n\nThe sanitizer in xwiki-commons-xml currently doesn't protect against DOM clobbering attacks. This can disrupt the execution of JavaScript code and lead to vulnerabilities. The worst impact we're currently aware of can be a disruption of the availability of the wiki, denying access to the navigation and disabling many buttons in the UI by creating an image with the name getElementById either in the page content or a comment.\n\nPatches\n\nThe vulnerability has been patched in XWiki 17.10.10, 18.4.2 and 18.6.0RC1 by disallowing the name attribute on all elements except a and map.\n\nWorkarounds\n\nThe name attribute can be completely forbidden by setting xml.htmlElementSanitizer.forbidAttributes = name in xwiki.properties. This breaks legacy anchors and image maps, but these should be rarely used features.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-147545\n  \nPublished : Dec. 8, 2026, 5:17 p.m. | 25 minutes ago\n  \nDescription :XWiki Commons is a set of generic libraries and components used by XWiki Platform and other XWiki projects.\n\nImpact\n\nThe sanitizer in xwiki-commons-xml currently doesn't protect against DOM clobbering attacks. This can disrupt the execution of JavaScript code and lead to vulnerabilities. The worst impact we're currently aware of can be a disruption of the availability of the wiki, denying access to the navigation and disabling many buttons in the UI by creating an image with the name getElementById either in the page content or a comment.\n\nPatches\n\nThe vulnerability has been patched in XWiki 17.10.10, 18.4.2 and 18.6.0RC1 by disallowing the name attribute on all elements except a and map.\n\nWorkarounds\n\nThe name attribute can be completely forbidden by setting xml.htmlElementSanitizer.forbidAttributes = name in xwiki.properties. This breaks legacy anchors and image maps, but these should be rarely used features.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-147545\n2. 26.12.09 오전2:17\n3. XWiki Commons is a set of generic libraries and co",
+      "cve_id": "CVE-2026-147545",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147545",
+      "source": "cvefeed",
+      "published": "2026-12-09T02:17:39+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability",
+      "summary": "Improper access control in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+      "description": "Improper access control in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-125144\n2. MSRC\n3. Improper access control in Windows Isolation Sessi",
+      "cve_id": "CVE-2026-125144",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144",
+      "source": "msrc",
+      "published": "2026-12-09T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "ADV990001 Latest Servicing Stack Updates",
+      "summary": "Advisory updated to announce new versions of Servicing Stack Updates are available.  Please see the FAQ for details.",
+      "description": "Advisory updated to announce new versions of Servicing Stack Updates are available.  Please see the FAQ for details.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. ADV990001 Latest Servicing Stack Updates\n2. MSRC\n3. Advisory updated to announce new versions of Servi",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/ADV990001",
+      "source": "msrc",
+      "published": "2026-12-09T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-137219 Microsoft Authentication Library (MSAL) for Node.js Information Disclosure Vulnerability",
+      "summary": "Origin validation error in Microsoft Authentication Library (MSAL) for Node.js allows an unauthorized attacker to disclose information over a network.",
+      "description": "Origin validation error in Microsoft Authentication Library (MSAL) for Node.js allows an unauthorized attacker to disclose information over a network.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-137219\n2. MSRC\n3. Origin validation error in Microsoft Authenticatio",
+      "cve_id": "CVE-2026-137219",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137219",
+      "source": "msrc",
+      "published": "2026-12-09T01:00:00+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-144411 - Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
       "summary": "CVE ID :CVE-2026-144411\n  \nPublished : Dec. 8, 2026, 3:50 p.m. | 12 minutes ago\n  \nDescription :Hermes Agent is an open-source autonomous AI agent built by Nous Research for running tool-using workflows across CLI, desktop, and messaging interfaces. From repository release 2026.8.13 until 2026.9.7, an allowed messaging sender could add a goal quality gate using /goal gate add without an administrator entry or approval. When allow_admin_from was unset, the default configuration gave all allowed users slash-command access. The goal loop persisted the supplied command and run_gate in hermes_cli/goals.py executed it with shell=True as a child of the gateway process, without consulting TERMINAL_ENV. The command could execute again on subsequent goal turns and ran with the gateway process user's privileges, environment, and filesystem access, bypassing a sandboxed terminal backend. The attacker had to be an allowed sender; local CLI, TUI, and Desktop users were not affected. This issue is fixed in repository release 2026.9.7.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
