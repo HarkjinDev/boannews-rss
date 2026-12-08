@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-09T03:02:46.011120+09:00",
+  "fetched_at": "2026-12-09T03:33:35.010370+09:00",
   "security_news": [
+    {
+      "title": "삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함",
+      "summary": "다만 이번 공지에는 실제 해킹 공격에 악용된 사례가 있는지, 어떤 갤럭시 스마트폰과 웨어러블 기기가 영향을 받는지, 보안 패치가 언제 배포되는지는 담기지 않았다. 통상 반도체 부문의 보안 취약점...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 삼성 엑시노스 칩셋서 보안 취약점 9건 발견…차세대 '2600'도 6건 포함 다만 이번 공\n2. 통상 반도체 부문의 보안 취약점...",
+      "link": "https://www.g-enews.com/view.php?ud=202612081942568491fbbec65dfb_1",
+      "source": "naver",
+      "published": "2026-12-09T03:16:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "\"해외여행 사진, 돌아와서 올리세요\"…실시간 인증샷의 함정",
+      "summary": "최근 기업을 대상으로 한 해킹과 개인정보 유출 사고가 잇따르고 있다. 8일 NHN페이코는 지난 5일 발생한 보안 침해사고로 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다고 밝혔다. 앞서...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. \"해외여행 사진, 돌아와서 올리세요\"…실시간 인증샷의 함정 최근 기업을 대상으로 한 해킹과\n2. 8일 NHN페이코는 지난 5일 발생한 보안 침해사고로 개인회원 약 570만명과 가맹점회원 ",
+      "link": "https://www.ajunews.com/view/20261208164012413",
+      "source": "naver",
+      "published": "2026-12-09T03:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[사설] 사이버 공격에 산업계 초비상…일상이 된 AI 해킹 위협",
       "summary": "산업계에 해킹 공포가 확산하고 있다. LG에너지솔루션은 랜섬웨어로 추정되는 공격을 감지한 뒤 피해확산을... 해킹 추적 사이트 랜섬웨어닷라이브에 따르면 올해 랜섬웨어 피해를 본 국내 기업·기관 10곳 중 3곳은...",
@@ -5715,6 +5739,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-63340 - eProsima Fast DDS: Remote DoS via Unchecked sampleSize in RTPS DATA_FRAG",
+      "summary": "CVE ID :CVE-2026-63340\n  \nPublished : Dec. 8, 2026, 5:24 p.m. | 16 minutes ago\n  \nDescription :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). In affected Fast DDS deployments, an unauthenticated peer can send an RTPS DATA_FRAG message containing a large sampleSize after discovery when DDS Security discovery protection is not configured. MessageReceiver.cpp accepts the size, StatefulReader reserves a cache, and BaseReader can derive the allocation size from the CDR payload without a deployment-level bound when fixed payload sizing is not used. A large value may be valid for legitimate traffic, but the resulting allocation can exhaust memory or terminate the process depending on runtime limits and deployment behavior. The default PREALLOCATED_WITH_REALLOC_MEMORY_MODE is relevant to the reported path; fixed-size PREALLOCATED deployments were not observed to be affected in the supplied reproduction. DDS Security with discovery_protection_kind set to SIGN or ENCRYPT discards the malicious discovery traffic in the reported scenario.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-63340\n  \nPublished : Dec. 8, 2026, 5:24 p.m. | 16 minutes ago\n  \nDescription :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). In affected Fast DDS deployments, an unauthenticated peer can send an RTPS DATA_FRAG message containing a large sampleSize after discovery when DDS Security discovery protection is not configured. MessageReceiver.cpp accepts the size, StatefulReader reserves a cache, and BaseReader can derive the allocation size from the CDR payload without a deployment-level bound when fixed payload sizing is not used. A large value may be valid for legitimate traffic, but the resulting allocation can exhaust memory or terminate the process depending on runtime limits and deployment behavior. The default PREALLOCATED_WITH_REALLOC_MEMORY_MODE is relevant to the reported path; fixed-size PREALLOCATED deployments were not observed to be affected in the supplied reproduction. DDS Security with discovery_protection_kind set to SIGN or ENCRYPT discards the malicious discovery traffic in the reported scenario.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-63340\n2. 26.12.09 오전2:24\n3. eProsima Fast DDS is a C++ implementation of the D",
+      "cve_id": "CVE-2026-63340",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-63340",
+      "source": "cvefeed",
+      "published": "2026-12-09T02:24:12+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-85282 - Enclave: Sandbox Escape: callTool().then() leaks unwrapped host Promise",
       "summary": "CVE ID :CVE-2026-85282\n  \nPublished : Dec. 8, 2026, 5:17 p.m. | 25 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed script could reach the host Function constructor and execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0.\n  \nSeverity: 10.0 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
