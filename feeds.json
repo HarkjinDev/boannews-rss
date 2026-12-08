@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T05:33:24.244180+09:00",
+  "fetched_at": "2026-12-09T06:01:54.925956+09:00",
   "security_news": [
     {
       "title": "AI 공장 돌리면서 보안은 ‘뒷전’… 10대 주요 제조기업 중 9곳 투자 미...",
@@ -5748,45 +5748,24 @@
       "source": "naver",
       "published": "2026-12-06T06:02:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "4대 시중銀 중 유일…정진완 우리은행장 1년 연임 배경은",
-      "summary": "성과와 해킹 사고 여부 등이 복합적으로 작용했다는 분석이 나온다. 한편으로는 현 정부의 금융사 CEO... 재연임 가능성도 나왔지만 최근 AI 해킹 사태에서 은행권 중 가장 많은 고객 2만5727명의 개인정보가 유출되는...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 우리은행 정진완 행장, 1년 연임 결정\n2. AI 해킹으로 2만5727명 개인정보 유출\n3. 금융사 CEO 재연임 가능성 언급",
-      "link": "https://n.news.naver.com/mnews/article/003/0014365620?sid=101",
-      "source": "naver",
-      "published": "2026-12-06T06:00:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[산업 직썰] 한전 개인정보 152만명 유출에 '공기업 긴장'…국가 기반시...",
-      "summary": "한전은 2차 피해를 막기 위해 유출 고객에게 명의도용 방지 서비스와 신용조회 차단, 피싱·해킹 피해보상... 한국토지주택공사(LH)는 앞서 금융권 해킹 사고 이후 공격이 의심되는 인터넷프로토콜(IP) 주소를 차단하고...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 한전, 152만 명 개인정보 유출 발생\n2. 명의 도용 방지, 신용 조회 차단 등 2차 피해 방지\n3. LH, 공격 의심 IP 차단으로 사전 방지 강화",
-      "link": "https://www.ziksir.com/news/articleView.html?idxno=155642",
-      "source": "naver",
-      "published": "2026-12-06T06:00:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. Mixpanel discloses new security breach impacting c",
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-06T05:33:30+09:00",
-      "lang": "en"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-136252 - RabbitMQ MQTT 5: Receive Maximum zero disables delivery credit",
+      "summary": "CVE ID :CVE-2026-136252\n  \nPublished : Dec. 8, 2026, 7:42 p.m. | 38 minutes ago\n  \nDescription :RabbitMQ is a messaging and streaming broker. From 3.13.0 until 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5, RabbitMQ accepts an MQTT 5.0 Receive Maximum CONNECT property with value zero even though the protocol requires the server to reject that value. deps/rabbitmq_mqtt/src/rabbit_mqtt_packet.erl passes the value to deps/rabbitmq_mqtt/src/rabbit_mqtt_processor.erl, where it becomes simple_prefetch value zero, which classic queues interpret as unlimited prefetch rather than zero delivery credit. An authenticated subscriber with permission to consume a topic can advertise Receive Maximum zero, subscribe at QoS 1, and receive messages without sending PUBACK, causing the MQTT processor's packet identifiers and queue acknowledgement state to grow beyond the configured MQTT prefetch bound. Repeating this flow with sustained publishing can exhaust broker memory and cause a denial of service. The verified behavior affects classic subscription queues, while quorum queues can stop delivery for zero credit. This issue is fixed in 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-136252\n  \nPublished : Dec. 8, 2026, 7:42 p.m. | 38 minutes ago\n  \nDescription :RabbitMQ is a messaging and streaming broker. From 3.13.0 until 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5, RabbitMQ accepts an MQTT 5.0 Receive Maximum CONNECT property with value zero even though the protocol requires the server to reject that value. deps/rabbitmq_mqtt/src/rabbit_mqtt_packet.erl passes the value to deps/rabbitmq_mqtt/src/rabbit_mqtt_processor.erl, where it becomes simple_prefetch value zero, which classic queues interpret as unlimited prefetch rather than zero delivery credit. An authenticated subscriber with permission to consume a topic can advertise Receive Maximum zero, subscribe at QoS 1, and receive messages without sending PUBACK, causing the MQTT processor's packet identifiers and queue acknowledgement state to grow beyond the configured MQTT prefetch bound. Repeating this flow with sustained publishing can exhaust broker memory and cause a denial of service. The verified behavior affects classic subscription queues, while quorum queues can stop delivery for zero credit. This issue is fixed in 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-136252\n2. 26.12.09 오전4:42\n3. RabbitMQ is a messaging and streaming broker. From",
+      "cve_id": "CVE-2026-136252",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136252",
+      "source": "cvefeed",
+      "published": "2026-12-09T04:42:18+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-63340 - eProsima Fast DDS: Remote DoS via Unchecked sampleSize in RTPS DATA_FRAG",
       "summary": "CVE ID :CVE-2026-63340\n  \nPublished : Dec. 8, 2026, 5:24 p.m. | 16 minutes ago\n  \nDescription :eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). In affected Fast DDS deployments, an unauthenticated peer can send an RTPS DATA_FRAG message containing a large sampleSize after discovery when DDS Security discovery protection is not configured. MessageReceiver.cpp accepts the size, StatefulReader reserves a cache, and BaseReader can derive the allocation size from the CDR payload without a deployment-level bound when fixed payload sizing is not used. A large value may be valid for legitimate traffic, but the resulting allocation can exhaust memory or terminate the process depending on runtime limits and deployment behavior. The default PREALLOCATED_WITH_REALLOC_MEMORY_MODE is relevant to the reported path; fixed-size PREALLOCATED deployments were not observed to be affected in the supplied reproduction. DDS Security with discovery_protection_kind set to SIGN or ENCRYPT discards the malicious discovery traffic in the reported scenario.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
