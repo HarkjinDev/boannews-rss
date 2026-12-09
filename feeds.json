@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T02:33:01.145694+09:00",
+  "fetched_at": "2026-12-10T03:03:55.016079+09:00",
   "security_news": [
     {
       "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
@@ -6003,6 +6003,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-62981 - Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "summary": "CVE ID :CVE-2026-62981\n  \nPublished : Dec. 9, 2026, 5:21 p.m. | 19 minutes ago\n  \nDescription :Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-62981\n  \nPublished : Dec. 9, 2026, 5:21 p.m. | 19 minutes ago\n  \nDescription :Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-62981\n2. 26.12.10 오전2:21\n3. Bracex is a Bash style brace expander for Python. ",
+      "cve_id": "CVE-2026-62981",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-62981",
+      "source": "cvefeed",
+      "published": "2026-12-10T02:21:28+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-141135 - NGINX ngx_http_core_module vulnerability",
       "summary": "CVE ID :CVE-2026-141135\n  \nPublished : Dec. 9, 2026, 3:39 p.m. | 10 minutes ago\n  \nDescription :This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.\n\nImpact:\nA remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
