@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-10T00:34:37.896447+09:00",
+  "fetched_at": "2026-12-10T01:02:43.212473+09:00",
   "security_news": [
+    {
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. IIS2Bleed(CVE-2026-145705) 취약점으로 ASP.NET 키 탈취 가능\n2. IIS/ASP.NET 설정 악용, 서버 메모리 읽고 RCE 가능\n3. 원격 인증 없이 공격 가능, 민감 데이터 유출 위험",
+      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-10T00:52:58+09:00",
+      "lang": "en"
+    },
     {
       "title": "10월 해킹에 12월 먹통까지…글로벌 200개 항공사 묶인 '아마데우스 리...",
       "summary": "지난 10월 아마데우스 해킹으로 양대 국적사의 고객 예약 정보가 유출된 사실이 드러난 지 두 달도 채 지나지... 더욱이 아마데우스는 불과 두 달 전 대규모 해킹 사고로 홍역을 치른 바 있다. 대한항공과 아시아나항공은...",
@@ -5988,21 +6000,54 @@
       "source": "naver",
       "published": "2026-12-07T14:54:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[비즈 인사이트] 금융·가상자산 이어 산업시설까지 뚫리나…해킹 공포...",
-      "summary": "생산시설마저 해킹 공포에 노출됐다. LG에너지솔루션이 랜섬웨어로 추정되는 외부 사이버 공격을 받아 전... 과거 기업에 대한 해킹이 고객정보나 기술자료 탈취에 집중됐다면 최근에는 생산설비와 공장 운영 시스템을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [비즈 인사이트] 금융·가상자산 이어 산업시설까지 뚫리나…해킹 공포...\n2. 생산시설마저 해킹 공포에 노출됐다.\n3. LG에너지솔루션이 랜섬웨어로 추정되는 외부 사이버 공격을 받아 전...",
-      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9295",
-      "source": "naver",
-      "published": "2026-12-07T14:52:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-148247 - Client-submitted file URLs can make the model provider read files with the application's credentials",
+      "summary": "CVE ID :CVE-2026-148247\n  \nPublished : Dec. 9, 2026, 3:36 p.m. | 9 minutes ago\n  \nDescription :A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history with sanitize_messages, can include a file URL that the model provider resolves with the application's credentials, such as a Gemini Files API URL. The provider then reads a file stored under the application's account. By default (allow_uploaded_files=False), sanitization drops UploadedFile references for this reason, but it kept the same kind of reference when it was written as an https file URL. CVE-2026-54249 fixed this for UploadedFile references only.\n\nsanitize_messages checked file URL parts (ImageUrl, DocumentUrl, AudioUrl, VideoUrl) only by scheme, allowing http and https by default. Whether a model downloads such a URL itself or passes it to its provider as a file reference is decided separately by each model. Where the model passes it on, the provider resolves it with the application's credentials. Affected references include Gemini Files API URLs, which GoogleModel on the Gemini API sends as a file reference, and any file URL with GoogleModel on Google Cloud (Vertex AI) or with GoogleInteractionsModel, which send every URL to Google as a file reference, including Cloud Storage URLs on storage.googleapis.com.\n\nPydantic AI Harness's AskUser (0.65.0 and later) lets the client answer with notes that hold files. It refused file URLs in those notes in only one form of a Gemini Files API URL, so other forms of the same reference, and Cloud Storage URLs, reached the model.\n\nThe assumed attacker is a user of the application who can submit message history, such as any signed-in user of a chat application built on a UI adapter. They must know the reference. A file ID the provider generates is random, but a name or path the application chose, such as a Cloud Storage object path or a Files API file name set at upload, can follow a predictable scheme; a reference can also be taken from another user's conversation.\n\nAn application is affected if it receives client-submitted message history through a UI adapter or through sanitize_messages with its defaults, and uses one of the models above. With pydantic-ai-harness, an application is also affected if a client answers AskUser questions and the agent uses one of those models.\n\nThe fix makes sanitize_messages refuse, in client-submitted history, every file URL that some model passes on for its provider to resolve with the application's credentials: a Gemini Files API URL in any form, including a bare files/ name, a Cloud Storage URL on storage.googleapis.com, and a URL without a scheme. It keeps them only when the application opts in with allow_uploaded_files (on v1, preserve_file_data), as it already did for UploadedFile. Non-HTTP schemes such as gs:// and s3:// stay governed by allowed_file_url_schemes. The answer notes of Pydantic AI Harness's AskUser refuse the same references.\n\nUpgrade pydantic-ai-slim or pydantic-ai to 2.80.0 or later, or on the 1.x line to 1.107.12 or later, and pydantic-ai-harness to 0.80.0 or later. Until then, drop file URL parts that name a provider-owned file from client-submitted messages before running the agent, for example every URL starting with https://generativelanguage.googleapis.com/, and do not use GoogleInteractionsModel with client-submitted file URLs.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-148247\n  \nPublished : Dec. 9, 2026, 3:36 p.m. | 9 minutes ago\n  \nDescription :A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history with sanitize_messages, can include a file URL that the model provider resolves with the application's credentials, such as a Gemini Files API URL. The provider then reads a file stored under the application's account. By default (allow_uploaded_files=False), sanitization drops UploadedFile references for this reason, but it kept the same kind of reference when it was written as an https file URL. CVE-2026-54249 fixed this for UploadedFile references only.\n\nsanitize_messages checked file URL parts (ImageUrl, DocumentUrl, AudioUrl, VideoUrl) only by scheme, allowing http and https by default. Whether a model downloads such a URL itself or passes it to its provider as a file reference is decided separately by each model. Where the model passes it on, the provider resolves it with the application's credentials. Affected references include Gemini Files API URLs, which GoogleModel on the Gemini API sends as a file reference, and any file URL with GoogleModel on Google Cloud (Vertex AI) or with GoogleInteractionsModel, which send every URL to Google as a file reference, including Cloud Storage URLs on storage.googleapis.com.\n\nPydantic AI Harness's AskUser (0.65.0 and later) lets the client answer with notes that hold files. It refused file URLs in those notes in only one form of a Gemini Files API URL, so other forms of the same reference, and Cloud Storage URLs, reached the model.\n\nThe assumed attacker is a user of the application who can submit message history, such as any signed-in user of a chat application built on a UI adapter. They must know the reference. A file ID the provider generates is random, but a name or path the application chose, such as a Cloud Storage object path or a Files API file name set at upload, can follow a predictable scheme; a reference can also be taken from another user's conversation.\n\nAn application is affected if it receives client-submitted message history through a UI adapter or through sanitize_messages with its defaults, and uses one of the models above. With pydantic-ai-harness, an application is also affected if a client answers AskUser questions and the agent uses one of those models.\n\nThe fix makes sanitize_messages refuse, in client-submitted history, every file URL that some model passes on for its provider to resolve with the application's credentials: a Gemini Files API URL in any form, including a bare files/ name, a Cloud Storage URL on storage.googleapis.com, and a URL without a scheme. It keeps them only when the application opts in with allow_uploaded_files (on v1, preserve_file_data), as it already did for UploadedFile. Non-HTTP schemes such as gs:// and s3:// stay governed by allowed_file_url_schemes. The answer notes of Pydantic AI Harness's AskUser refuse the same references.\n\nUpgrade pydantic-ai-slim or pydantic-ai to 2.80.0 or later, or on the 1.x line to 1.107.12 or later, and pydantic-ai-harness to 0.80.0 or later. Until then, drop file URL parts that name a provider-owned file from client-submitted messages before running the agent, for example every URL starting with https://generativelanguage.googleapis.com/, and do not use GoogleInteractionsModel with client-submitted file URLs.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-148247\n2. 26.12.10 오전12:36\n3. A client that can submit message history to a Pyda",
+      "cve_id": "CVE-2026-148247",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148247",
+      "source": "cvefeed",
+      "published": "2026-12-10T00:36:54+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
+      "description": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. NemesIIS - patch your Microsoft IIS servers immedi\n2. SANS_ISC\n3. EDIT: since the full RCE exploit is out, and this ",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33592",
+      "source": "sans_isc",
+      "published": "2026-12-10T00:34:03+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-147805 - Amelia before 2.4.11 Unauthenticated Event Overbooking via Negative Persons Value",
+      "summary": "CVE ID :CVE-2026-147805\n  \nPublished : Dec. 9, 2026, 3:30 p.m. | 16 minutes ago\n  \nDescription :Amelia Booking for Appointments and Events Calendar plugin for WordPress, Lite before 2.4.11 and Pro before 9.9, contains an improper quantity validation vulnerability in the public booking endpoint that allows unauthenticated attackers to overbook events beyond their configured capacity. Attackers can send a POST request to admin-ajax.php with action=wpamelia_api and call=/bookings containing a negative bookings[].persons value, which CustomerBookingFactory accepts as an unbounded IntegerValue and EventReservationService subtracts from the event occupancy count, causing the plugin to advertise and accept more seats than the event's maximum capacity.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-147805\n  \nPublished : Dec. 9, 2026, 3:30 p.m. | 16 minutes ago\n  \nDescription :Amelia Booking for Appointments and Events Calendar plugin for WordPress, Lite before 2.4.11 and Pro before 9.9, contains an improper quantity validation vulnerability in the public booking endpoint that allows unauthenticated attackers to overbook events beyond their configured capacity. Attackers can send a POST request to admin-ajax.php with action=wpamelia_api and call=/bookings containing a negative bookings[].persons value, which CustomerBookingFactory accepts as an unbounded IntegerValue and EventReservationService subtracts from the event occupancy count, causing the plugin to advertise and accept more seats than the event's maximum capacity.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-147805\n2. 26.12.10 오전12:30\n3. Amelia Booking for Appointments and Events Calenda",
+      "cve_id": "CVE-2026-147805",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147805",
+      "source": "cvefeed",
+      "published": "2026-12-10T00:30:18+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-133718 - DJI Mini 4 Pro: Time-of-check to time-of-use vulnerability in firmware decryption",
       "summary": "CVE ID :CVE-2026-133718\n  \nPublished : Dec. 9, 2026, 12:54 p.m. | 46 minutes ago\n  \nDescription :A time-of-check to time-of-use race condition (CWE-367) in the firmware header verification of the FW Verify trusted application of the main controller in DJI Mini 4 Pro firmware allows a local attacker with root privileges to decrypt firmware and trusted application images that are protected by keys available to the device.\n\n\n\nThe trusted application verifies the signature of an IMAH header in place in normal-world shared memory and then re-reads the crypto fields it uses from that same caller-writable buffer, so substituting a target image's fields after a genuine carrier image's signature has been accepted makes the trusted application unwrap the target's own key and return the decrypted payload in the caller's output buffer.\n\n\n\nThe root key itself is not disclosed, and this finding does not include the separate AMT trusted application execution chain.\n\n\n\nExploitation requires local root on the main controller, access to the trusted application interface, a genuinely signed carrier image, and winning the race between the signature check and the later reads, which can be retried until it succeeds. Confirmed on a physical device.\n\n\n\nNOTE: This vulnerability only affects products that are no longer supported by the maintainer. DJI has classified the DJI Mini 4 Pro as end-of-life. This concerns the security-update status of the model and does not describe the availability of repair or other support services.\n  \nSeverity: 5.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
