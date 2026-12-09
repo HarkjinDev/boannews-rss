@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-10T03:03:55.016079+09:00",
+  "fetched_at": "2026-12-10T03:33:32.827837+09:00",
   "security_news": [
+    {
+      "title": "키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격...",
+      "summary": "SCMP도 키미가 안전장치를 우회하거나 수정하지 않은 상태에서 모든 사이버보안 과제를 수행했다고 전했다.... 연구소가 인용한 영국 국가사이버보안센터는 바로 그런 기본 통제에 투자하라고 권고한다.폐쇄형...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격...\n2. SCMP도 키미가 안전장치를 우회하거나 수정하지 않은 상태에서 모든 사이버보안 과제를 수행\n3. 연구소가 인용한 영국 국가사이버보안센터는 바로 그런 기본 통제에 투자하라고 권고한다.폐쇄형",
+      "link": "https://www.wikitree.co.kr/articles/1181910",
+      "source": "naver",
+      "published": "2026-12-10T03:08:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "SAP 기업 핵심 업무시스템서 보안 취약점 7건…ERP 운영기업 긴급 점검",
       "summary": "글로벌 기업용 소프트웨어 SAP의 주요 제품에서 권한 검증 누락과 메모리 손상, 정보 노출 등 보안 취약점이 발견됐다. 국내 대기업과 제조기업 등 SAP 기반 업무시스템을 운영하는 조직의 보안 점검이 요구된다.한국인터넷진흥원(KISA)은 9일 SAP 제품에서 발견된 보안 취약점 7건에 대한 업데이트를 권고했다.주요 취약점 가운데 SAP HANA의 네트워크 프로토콜 처리 과정에서 발생하는 CVE-2026-120172는 위험도(CVSS) 9.1점으로 분류됐다. SAP 웹 디스패처(Web Dispatcher)의 메모리 손상 취약점 CVE",
@@ -5988,21 +6000,24 @@
       "source": "thehackernews",
       "published": "2026-12-07T15:16:21+09:00",
       "lang": "en"
-    },
-    {
-      "title": "LG엔솔 공장 세운 ‘해킹 공포’⋯ 요란해진 K-산업 ‘셧다운 사이렌’",
-      "summary": "전반에 해킹 사이렌 소리가 요란하다. 특히 이번 사이버 공격이 정보 유출이나 전산망 장애를 넘어 글로벌... 최근 기업들은 정보보호최고책임자(CISO)를 중심으로 정기적인 취약점 진단과 모의해킹, 임직원 악성 메일...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. LG엔솔 등 K-산업에 사이버 공격 경고\n2. 정보 유출 넘어선 글로벌 공급망 위협\n3. CISO 중심 취약점 진단 및 모의해킹 강화",
-      "link": "https://www.viva100.com/article/20261207500790",
-      "source": "naver",
-      "published": "2026-12-07T15:16:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? \r",
+      "description": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? \r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Threat Hunting With Cloudflare's GraphQL Analytics\n2. SANS_ISC\n3. How can you know if you are being targeted with at",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33594",
+      "source": "sans_isc",
+      "published": "2026-12-10T03:12:08+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-62981 - Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
       "summary": "CVE ID :CVE-2026-62981\n  \nPublished : Dec. 9, 2026, 5:21 p.m. | 19 minutes ago\n  \nDescription :Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
