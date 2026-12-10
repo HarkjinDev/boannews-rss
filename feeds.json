@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T04:33:53.200011+09:00",
+  "fetched_at": "2026-12-11T05:02:05.745607+09:00",
   "security_news": [
     {
       "title": "美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
@@ -7186,21 +7186,6 @@
       "link": "https://isc.sans.edu/diary/rss/33582",
       "source": "sans_isc",
       "published": "2026-12-08T05:05:35+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-64853 - Versity Gateway: CopyObject/UploadPartCopy object-key path traversal: a low-privileged user reads arbitrary files on the gateway host (POSIX/ScoutFS backend)",
-      "summary": "CVE ID :CVE-2026-64853\n  \nPublished : Dec. 7, 2026, 7:45 p.m. | 33 minutes ago\n  \nDescription :Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem path. A principal with source-bucket read and destination-bucket write permissions can cause a file readable by the gateway process to be copied from outside the gateway root into a destination object and retrieve its contents. The described copy is limited by CopyObjectThreshold; S3-proxy and Azure backends are not affected. This issue is fixed in version 1.7.0.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-64853\n  \nPublished : Dec. 7, 2026, 7:45 p.m. | 33 minutes ago\n  \nDescription :Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem path. A principal with source-bucket read and destination-bucket write permissions can cause a file readable by the gateway process to be copied from outside the gateway root into a destination object and retrieve its contents. The described copy is limited by CopyObjectThreshold; S3-proxy and Azure backends are not affected. This issue is fixed in version 1.7.0.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-64853\n2. 26.12.08 오전4:45\n3. Versity Gateway is an S3 object storage server for",
-      "cve_id": "CVE-2026-64853",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-64853",
-      "source": "cvefeed",
-      "published": "2026-12-08T04:45:23+09:00",
       "lang": "en"
     }
   ],
