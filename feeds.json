@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T00:03:00.248427+09:00",
+  "fetched_at": "2026-12-11T00:32:50.789381+09:00",
   "security_news": [
     {
       "title": "[공모주 HOT] 엔키화이트햇 상장 D-DAY…사이버보안 기술 경쟁력 주목",
@@ -6003,6 +6003,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-145928 - fbdev: smscufx: allocate the size advertised in smem_len",
+      "summary": "CVE ID :CVE-2026-145928\n  \nPublished : Dec. 10, 2026, 2:33 p.m. | 22 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nfbdev: smscufx: allocate the size advertised in smem_len\n\nufx_realloc_framebuffer() allocates line_length * yres bytes but records\nPAGE_ALIGN(line_length * yres) in info->fix.smem_len.  ufx_ops_set_par()\nclears the framebuffer by writing smem_len bytes, so the write runs past\nthe end of the vmalloc() allocation whenever the mode size is not page\naligned:\n\n  BUG: KASAN: vmalloc-out-of-bounds in ufx_ops_set_par\n  Write of size 2 at addr ffffc90005518600\n  Call Trace:\n   ufx_ops_set_par\n   ufx_usb_probe\n   usb_probe_interface\n\nThis runs from the probe path, before any client can open the device: with\nthe fallback mode of 800x600 at 16 bpp the framebuffer is 960000 bytes and\nPAGE_ALIGN() adds 2560 bytes that were never allocated.\n\nAllocate the page aligned size that is published in smem_len instead, so\nthe buffer covers every byte the driver and the framebuffer core can reach\nthrough smem_start and smem_len.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-145928\n  \nPublished : Dec. 10, 2026, 2:33 p.m. | 22 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nfbdev: smscufx: allocate the size advertised in smem_len\n\nufx_realloc_framebuffer() allocates line_length * yres bytes but records\nPAGE_ALIGN(line_length * yres) in info->fix.smem_len.  ufx_ops_set_par()\nclears the framebuffer by writing smem_len bytes, so the write runs past\nthe end of the vmalloc() allocation whenever the mode size is not page\naligned:\n\n  BUG: KASAN: vmalloc-out-of-bounds in ufx_ops_set_par\n  Write of size 2 at addr ffffc90005518600\n  Call Trace:\n   ufx_ops_set_par\n   ufx_usb_probe\n   usb_probe_interface\n\nThis runs from the probe path, before any client can open the device: with\nthe fallback mode of 800x600 at 16 bpp the framebuffer is 960000 bytes and\nPAGE_ALIGN() adds 2560 bytes that were never allocated.\n\nAllocate the page aligned size that is published in smem_len instead, so\nthe buffer covers every byte the driver and the framebuffer core can reach\nthrough smem_start and smem_len.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145928\n2. 26.12.10 오후11:33\n3. In the Linux kernel, the following vulnerability h",
+      "cve_id": "CVE-2026-145928",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145928",
+      "source": "cvefeed",
+      "published": "2026-12-10T23:33:14+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-140280 - Apache Airflow FAB provider: FAB auth manager: password change does not revoke outstanding API JWTs",
       "summary": "CVE ID :CVE-2026-140280\n  \nPublished : Dec. 10, 2026, 11:39 a.m. | 14 minutes ago\n  \nDescription :In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past its size cap, their existing UI sessions were not invalidated either. An attacker who had already obtained a user's token or session cookie could keep using it, and renew the token through the token endpoint, with that user's permissions after the password was changed or reset. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
