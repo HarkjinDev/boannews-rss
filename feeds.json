@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-11T04:03:25.478124+09:00",
+  "fetched_at": "2026-12-11T04:33:53.200011+09:00",
   "security_news": [
+    {
+      "title": "美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
+      "summary": "실제 정보 유출이 없더라도 사이버전을 지휘하는 미군 심장부가 해킹 공격에 뚫렸다는 점에서 이번 사건이... 지난달에는 공군이 사용하는 대규모 클라우드 컴퓨팅 플랫폼 '클라우드 원'이 해킹을 당해 접근 제한 조치가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입 실제 정보 유출이 없더라도 사이버전\n2. 지난달에는 공군이 사용하는 대규모 클라우드 컴퓨팅 플랫폼 '클라우드 원'이 해킹을 당해 접",
+      "link": "https://n.news.naver.com/mnews/article/001/0016492952?sid=104",
+      "source": "naver",
+      "published": "2026-12-11T04:27:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "\"美 사이버사령부 내부망 2개, 외국 적대세력에 해킹당해\"",
       "summary": "미 국방부는 또한 군의 소프트웨어 개발·배포 기반 시설을 겨냥한 별도의 사이버보안 위협에도 대응하고 있다고 NBC는 전했다. 전직 미국 당국자와 사이버보안 전문가는 미 국방부가 최근 소프트웨어 개발 작업을 즉각...",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-08T12:02:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "데이터 암호화하고 유출 협박까지…랜섬웨어 '나이트스파이어' 주의보",
-      "summary": "의료기관, 사이버 위협정보 분석·공유(C-TAS) 회원사에 배포했다. 경찰은 랜섬웨어는 초기 침투를 차단하는 것이 가장 효과적인 대응 방법으로, △의료정보시스템 망분리 △가상 사설망(VPN)·원격 접속 등 외부접근 통제...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 데이터 암호화하고 유출 협박까지…랜섬웨어 '나이트스파이어' 주의보 의료기관, 사이버 위협정\n2. 경찰은 랜섬웨어는 초기 침투를 차단하는 것이 가장 효과적인 대응 방법으로, △의료정보시스템",
-      "link": "https://n.news.naver.com/mnews/article/018/0006421992?sid=102",
-      "source": "naver",
-      "published": "2026-12-08T12:02:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-67532 - FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "summary": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-67532\n2. 26.12.11 오전3:30\n3. FrontMCP is a TypeScript-first framework for the M",
+      "cve_id": "CVE-2026-67532",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-67532",
+      "source": "cvefeed",
+      "published": "2026-12-11T03:30:02+09:00",
+      "lang": "en"
+    },
     {
       "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
       "summary": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanning sources. Interestingly, many of the sources we are seeing have no prior reports in our data. Attackers may be using \"fresh\" infrastructure for some of the scans. Others, however, are long-compromised routers and other devices that have added this exploit to their repertoire.\r",
