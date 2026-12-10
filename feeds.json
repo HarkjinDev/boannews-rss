@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-10T21:02:29.418390+09:00",
+  "fetched_at": "2026-12-10T21:32:28.483679+09:00",
   "security_news": [
+    {
+      "title": "알뜰폰 연쇄 해킹···티플러스, 1234명 성명·생년월일·주소 유출",
+      "summary": "반면 최초 비인가 접근이 발생한 구체적인 시각과 지속 시간, 악용된 보안 취약점 유형과 침해 대상 시스템의 세부 명칭은 공지문에 기재되지 않았다. KISA와 개인정보보호위원회 각각의 구체적인 신고 일시, 유출 대상자...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 알뜰폰 티플러스, 1234명 개인정보 유출 사고 발생\n2. 성명, 생년월일, 주소 등 개인정보가 유출된 것으로 추정\n3. KISA, 개인정보보호위원회에 신고 및 조사 중",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028782",
+      "source": "naver",
+      "published": "2026-12-10T21:04:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "LG그룹 3개사 연쇄 해킹, 민관합동조사단 가동",
       "summary": "LG CNS는 기업의 정보시스템 구축·운영과 클라우드 전환, 정보보안 등을 담당하는 LG그룹의 핵심 IT... 정보시스템의 보안 취약점 등이 주요 조사 쟁점이 될 것으로 보인다. 계열사 간 네트워크 분리와 접근권한 관리...",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-08T11:42:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "LG에너지솔루션, 국내·미·유럽 핵심 거점 복구 완료…9일 오전 전면 재...",
-      "summary": "자체 조사 결과 악성코드 활성화 전 시스템을 선제 차단해 기술·정보 탈취나 제어권 상실 등 직접적인 해킹 피해는 없는 것으로 파악됐다. 회사 측은 공장별 재고 상황이 다르고 향후 가동률 상향으로 생산 차질분을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. LG에너지솔루션, 국내·미·유럽 핵심 거점 복구 완료…9일 오전 전면 재...\n2. 자체 조사 결과 악성코드 활성화 전 시스템을 선제 차단해 기술·정보 탈취나 제어권 상실 등\n3. 회사 측은 공장별 재고 상황이 다르고 향후 가동률 상향으로 생산 차질분을...",
-      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126410",
-      "source": "naver",
-      "published": "2026-12-08T11:30:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-140280 - Apache Airflow FAB provider: FAB auth manager: password change does not revoke outstanding API JWTs",
+      "summary": "CVE ID :CVE-2026-140280\n  \nPublished : Dec. 10, 2026, 11:39 a.m. | 14 minutes ago\n  \nDescription :In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past its size cap, their existing UI sessions were not invalidated either. An attacker who had already obtained a user's token or session cookie could keep using it, and renew the token through the token endpoint, with that user's permissions after the password was changed or reset. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-140280\n  \nPublished : Dec. 10, 2026, 11:39 a.m. | 14 minutes ago\n  \nDescription :In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past its size cap, their existing UI sessions were not invalidated either. An attacker who had already obtained a user's token or session cookie could keep using it, and renew the token through the token endpoint, with that user's permissions after the password was changed or reset. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-140280\n2. 26.12.10 오후8:39\n3. In the Apache Airflow FAB auth manager (apache-air",
+      "cve_id": "CVE-2026-140280",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-140280",
+      "source": "cvefeed",
+      "published": "2026-12-10T20:39:30+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-149279 - Io.quarkiverse.mcp/quarkus-mcp-server-core: quarkus mcp server: regular expression denial of service in resource template uri matching",
       "summary": "CVE ID :CVE-2026-149279\n  \nPublished : Dec. 10, 2026, 10:17 a.m. | 41 minutes ago\n  \nDescription :The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding literals are spliced in verbatim. When a client sends a resources/read request, the requested URI is matched against each template in turn.\n\nFor a template whose variables are separated by a literal other than /, such as file:///{a}-{b}-{c}-{d}-{e}, the resulting pattern allows every variable to end at any occurrence of the separator. A long URI that ultimately does not match forces the regex engine to try all of those splits, which grows polynomially with the length of the URI. A few hundred characters are enough to occupy a thread for seconds, so a single resources/read request can stall the server, and repeated requests can keep event-loop threads blocked indefinitely (denial of service).\n\nThe vulnerable code has been present since resource templates were introduced and ships in every release from 1.0.0.Alpha3 onwards. Exposure requires that the application declare at least one resource template with two or more variables separated by a literal other than / (the separator must also be able to occur inside a variable value), and that the attacker can reach the MCP server over a network transport (streamable HTTP or SSE) without prior authentication. Applications exposing the server only over stdio, or behind authentication, are not directly exposed.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -6391,6 +6406,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-133718",
       "source": "cvefeed",
       "published": "2026-12-09T21:54:57+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability\nCVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability \nCVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability \nCVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability \nCVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability \nCVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability \n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "description": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability\nCVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability \nCVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability \nCVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability \nCVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability \nCVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability \n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-23871\n2. CISA\n3. CISA has added six new vulnerabilities to its Know",
+      "cve_id": "CVE-2026-23871",
+      "cvss": "",
+      "severity": "",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "source": "cisa",
+      "published": "2026-12-09T21:00:00+09:00",
       "lang": "en"
     },
     {
