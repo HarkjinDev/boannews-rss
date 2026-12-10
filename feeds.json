@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-10T18:32:28.804323+09:00",
+  "fetched_at": "2026-12-10T19:03:45.495393+09:00",
   "security_news": [
+    {
+      "title": "정부, LG엔솔·CNS·전자 해킹사고 민관 합동조사 착수",
+      "summary": "정부가 LG에너지솔루션의 가동 중단을 불러온 사이버 공격(해킹)에 대한 민관 합동조사에 착수했다.... 앞서 LG에너지솔루션은 지난 6일 새벽 랜섬웨어로 추정되는 사이버 공격을 받아 전 세계 생산시설 가동을...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 정부, LG엔솔·CNS·전자 해킹사고 민관 합동조사 착수 정부가 LG에너지솔루션의 가동 중\n2. 앞서 LG에너지솔루션은 지난 6일 새벽 랜섬웨어로 추정되는 사이버 공격을 받아 전 세계 생",
+      "link": "https://n.news.naver.com/mnews/article/008/0005453835?sid=105",
+      "source": "naver",
+      "published": "2026-12-10T18:54:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Cisco warns of new Secure Email Gateway zero-day e",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-10T18:44:22+09:00",
+      "lang": "en"
+    },
     {
       "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
       "summary": "대법원 판례 검색 서비스가 해킹 당해 공개되지 않은 판례 속 개인정보가 유출됐다. 법원행정처는 \"7일 사법정보공개포털 내 판례 검색 시스템 점검 과정에서 비공개 대상 판례 데이터가 정상적이지 않은 우회 경로로...",
@@ -5976,33 +6000,24 @@
       "source": "naver",
       "published": "2026-12-08T11:14:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"우리만 뚫렸나\"… 대규모 정보유출 사태에 국민은행 '면피성 발언' 논...",
-      "summary": "실제 국민은행 측은 지난달 25일 \"은행권 해킹 사고 문제는 저희만 터진 것도 아니고, 다른 은행들도 발생했었다\"고 말했다. 업계에서는 이재근 KB금융지주 회장이 ‘리딩뱅크’를 넘어 ‘리딩 플랫폼’으로의 전환을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. \"우리만 뚫렸나\"… 대규모 정보유출 사태에 국민은행 '면피성 발언' 논...\n2. 실제 국민은행 측은 지난달 25일 \"은행권 해킹 사고 문제는 저희만 터진 것도 아니고, 다\n3. 업계에서는 이재근 KB금융지주 회장이 ‘리딩뱅크’를 넘어 ‘리딩 플랫폼’으로의 전환을...",
-      "link": "https://www.kgnews.co.kr/news/article.html?no=922880",
-      "source": "naver",
-      "published": "2026-12-08T10:58:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "삼성SDS, AI 보안 사업 기대에 주가 반등…증권가 목표가 '상향' [주가동...",
-      "summary": "이효진 연구원은 \"AI 활용이 확대될수록 해킹과 정보 유출 위험도 커지는 만큼 기업들의 보안 투자 확대가 새로운 성장 기회가 될 수 있다\"고 분석했다. 실제 사업 성과도 나타나고 있다. 지난해 3분기 삼성SDS의...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 삼성SDS, AI 보안 사업 기대에 주가 반등…증권가 목표가 '상향' [주가동...\n2. 이효진 연구원은 \"AI 활용이 확대될수록 해킹과 정보 유출 위험도 커지는 만큼 기업들의 보\n3. 실제 사업 성과도 나타나고 있다.",
-      "link": "https://n.news.naver.com/mnews/article/123/0002395673?sid=101",
-      "source": "naver",
-      "published": "2026-12-08T10:56:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-145926 - xen-netback: reset the hash configuration when the control ring goes away",
+      "summary": "CVE ID :CVE-2026-145926\n  \nPublished : Dec. 10, 2026, 9:17 a.m. | 27 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: reset the hash configuration when the control ring goes away\n\nThe hash configuration (algorithm, hash types, key and mapping size) is\nset up by the frontend through the control ring, but it is kept when the\ncontrol ring is disconnected. xenvif_disconnect_ctrl() only flushes the\nhash cache, and only if a control ring was connected.\n\nWhether to provide a control ring is up to the frontend on every\nconnection: connect_ctrl_ring() simply skips it when the frontend has\nnot published \"ctrl-ring-ref\". If the frontend connects again without a\ncontrol ring and with more than one queue, xenvif_select_queue() keeps\nhashing packets with the old algorithm and hash types and populates the\nhash cache. Nothing flushes the cache when that connection goes away,\nbecause there is no control ring. When the frontend later connects with\na control ring again, xenvif_init_hash() finds a non-empty cache and\nhits BUG_ON(vif->hash.cache.count).\n\nThe configuration has outlived the control ring since the control\nprotocol was added. Commit c0fcded2e687 (\"xen-netback: only\ndeinitialized hash if it was initialized\") made the flush conditional on\na connected control ring, and commit a2288d4e3559 (\"xen-netback: don't\npopulate the hash cache on XenBus disconnect\") added the BUG_ON() that\nnow fires. With the stale algorithm, the backend also keeps passing hash\nvalues to a frontend that has not enabled hashing on the new connection.\n\nReset the hash configuration in xenvif_deinit_hash(), right after the\ncache has been flushed. In xenvif_disconnect_ctrl(), unbind the control\ninterrupt before calling xenvif_deinit_hash(), so that no control\nrequest still being handled can set the configuration again. A\nconnection without a control ring then no longer hashes packets into\nthe cache, and the cache is empty when the next control ring is\nconnected.\n\nThis is XSA-547.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-145926\n  \nPublished : Dec. 10, 2026, 9:17 a.m. | 27 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: reset the hash configuration when the control ring goes away\n\nThe hash configuration (algorithm, hash types, key and mapping size) is\nset up by the frontend through the control ring, but it is kept when the\ncontrol ring is disconnected. xenvif_disconnect_ctrl() only flushes the\nhash cache, and only if a control ring was connected.\n\nWhether to provide a control ring is up to the frontend on every\nconnection: connect_ctrl_ring() simply skips it when the frontend has\nnot published \"ctrl-ring-ref\". If the frontend connects again without a\ncontrol ring and with more than one queue, xenvif_select_queue() keeps\nhashing packets with the old algorithm and hash types and populates the\nhash cache. Nothing flushes the cache when that connection goes away,\nbecause there is no control ring. When the frontend later connects with\na control ring again, xenvif_init_hash() finds a non-empty cache and\nhits BUG_ON(vif->hash.cache.count).\n\nThe configuration has outlived the control ring since the control\nprotocol was added. Commit c0fcded2e687 (\"xen-netback: only\ndeinitialized hash if it was initialized\") made the flush conditional on\na connected control ring, and commit a2288d4e3559 (\"xen-netback: don't\npopulate the hash cache on XenBus disconnect\") added the BUG_ON() that\nnow fires. With the stale algorithm, the backend also keeps passing hash\nvalues to a frontend that has not enabled hashing on the new connection.\n\nReset the hash configuration in xenvif_deinit_hash(), right after the\ncache has been flushed. In xenvif_disconnect_ctrl(), unbind the control\ninterrupt before calling xenvif_deinit_hash(), so that no control\nrequest still being handled can set the configuration again. A\nconnection without a control ring then no longer hashes packets into\nthe cache, and the cache is empty when the next control ring is\nconnected.\n\nThis is XSA-547.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-145926\n2. 26.12.10 오후6:17\n3. In the Linux kernel, the following vulnerability h",
+      "cve_id": "CVE-2026-145926",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-145926",
+      "source": "cvefeed",
+      "published": "2026-12-10T18:17:36+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-147428 - Io.netty/netty-handler-ssl-ocsp: netty ocsp client hangs the tls connection indefinitely on a malformed ocsp response (null passed to promise.setfailure)",
       "summary": "CVE ID :CVE-2026-147428\n  \nPublished : Dec. 10, 2026, 7 a.m. | 16 minutes ago\n  \nDescription :`OcspClient` in `io.netty:netty-handler-ssl-ocsp` mishandles a malformed OCSP response. If the outer `OCSPResp` envelope parses successfully but the inner `BasicOCSPResponse` is corrupt, `getResponseObject()` throws an `OCSPException`. The error handler then calls `responsePromise.setFailure(future.cause())`. The underlying HTTP future completed successfully, so `future.cause()` is `null`, and `DefaultPromise.setFailure(null)` throws a `NullPointerException`. Netty's listener notification logic catches and logs this exception, so the outer `Promise` is never completed. The bug is a regression introduced by a listener refactor that previously propagated the caught exception correctly.  Because the promise never completes, `OcspServerCertificateValidator` never finishes its validation. `ocspQueryInProgress` stays `true`, its `read()` override suppresses all further reads, the `SslHandshakeCompletionEvent` is never propagated, and the handler is never removed from the pipeline. No timeout covers the outer promise. The TLS connection hangs until an external mechanism, such as TCP keep-alive or an application idle timeout, closes it.  An attacker who can answer the plaintext HTTP OCSP request, for example an on-path attacker or a malicious responder, can return such a malformed response and stall every TLS connection that performs OCSP validation. The impact is denial of service only. There is no confidentiality or integrity impact.  Affected are users of `netty-handler-ssl-ocsp` whose Netty-based TLS clients install `OcspServerCertificateValidator` in the pipeline, which uses `OcspClient` to query the responder.  ---\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
