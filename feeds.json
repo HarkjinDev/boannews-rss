@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T05:02:05.745607+09:00",
+  "fetched_at": "2026-12-11T05:32:46.611707+09:00",
   "security_news": [
     {
       "title": "美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
@@ -6004,6 +6004,36 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-73113 - STMicroelectronics STM32Cube USB Host Library before 3.5.6 Heap Overflow via USBH_MSC_BOT_Process",
+      "summary": "CVE ID :CVE-2026-73113\n  \nPublished : Dec. 10, 2026, 7:04 p.m. | 24 minutes ago\n  \nDescription :STMicroelectronics STM32Cube USB Host Library (stm32-mw-usb-host) prior to 3.5.6 contains a heap-based buffer overflow vulnerability in USBH_MSC_BOT_Process() in Class/MSC/Src/usbh_msc_bot.c that allows physically present attackers to corrupt host memory by connecting a malicious high-speed USB mass storage device. The Bulk-Only Transport data-in states request bulk IN transfers sized to the device-declared endpoint wMaxPacketSize without limiting them to the command's data transfer length, so a device advertising a 512-byte endpoint overflows the 64-byte hbot.data buffer during the INQUIRY command the host issues automatically at enumeration, overwriting adjacent handle state including the BOT data pointer.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-73113\n  \nPublished : Dec. 10, 2026, 7:04 p.m. | 24 minutes ago\n  \nDescription :STMicroelectronics STM32Cube USB Host Library (stm32-mw-usb-host) prior to 3.5.6 contains a heap-based buffer overflow vulnerability in USBH_MSC_BOT_Process() in Class/MSC/Src/usbh_msc_bot.c that allows physically present attackers to corrupt host memory by connecting a malicious high-speed USB mass storage device. The Bulk-Only Transport data-in states request bulk IN transfers sized to the device-declared endpoint wMaxPacketSize without limiting them to the command's data transfer length, so a device advertising a 512-byte endpoint overflows the 64-byte hbot.data buffer during the INQUIRY command the host issues automatically at enumeration, overwriting adjacent handle state including the BOT data pointer.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-73113\n2. 26.12.11 오전4:04\n3. STMicroelectronics STM32Cube USB Host Library (stm",
+      "cve_id": "CVE-2026-73113",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-73113",
+      "source": "cvefeed",
+      "published": "2026-12-11T04:04:48+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-86048 - Dango: Permissionless theft of vault and depositor funds via closed-session index-price manipulation on live commodity perps",
+      "summary": "CVE ID :CVE-2026-86048\n  \nPublished : Dec. 10, 2026, 6:40 p.m. | 48 minutes ago\n  \nDescription :Dango is a decentralized perpetual futures exchange. From 0.20.0 until 0.28.0, process_index_price_for_pair selected the EWMA branch during non-Regular or stale sessions, and compute_impact_price used permissionless resting order-book liquidity. During recurring commodity-market closures, an unauthenticated participant could open positions against the market-making vault, repeatedly place recoverable resting orders within a price band that was itself centered on the manipulated index_price, and compound the index away from the last oracle price. compute_user_equity and compute_available_margin marked positions using index_price. Because the same index determined available margin, the participant could withdraw fabricated profit as real settlement USDC before the market reopened. Subsequent oracle normalization and liquidation could not recover the withdrawn funds and instead allocated the deficit to vault liquidity providers, existing counterparties through automatic deleveraging, and insurance. Exploitation requires sufficient closed-session duration, order-book conditions, and counterparty capacity, but requires no privileged key or oracle compromise. This issue is fixed in version 0.28.0.\n  \nSeverity: 9.5 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-86048\n  \nPublished : Dec. 10, 2026, 6:40 p.m. | 48 minutes ago\n  \nDescription :Dango is a decentralized perpetual futures exchange. From 0.20.0 until 0.28.0, process_index_price_for_pair selected the EWMA branch during non-Regular or stale sessions, and compute_impact_price used permissionless resting order-book liquidity. During recurring commodity-market closures, an unauthenticated participant could open positions against the market-making vault, repeatedly place recoverable resting orders within a price band that was itself centered on the manipulated index_price, and compound the index away from the last oracle price. compute_user_equity and compute_available_margin marked positions using index_price. Because the same index determined available margin, the participant could withdraw fabricated profit as real settlement USDC before the market reopened. Subsequent oracle normalization and liquidation could not recover the withdrawn funds and instead allocated the deficit to vault liquidity providers, existing counterparties through automatic deleveraging, and insurance. Exploitation requires sufficient closed-session duration, order-book conditions, and counterparty capacity, but requires no privileged key or oracle compromise. This issue is fixed in version 0.28.0.\n  \nSeverity: 9.5 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-86048\n2. 26.12.11 오전3:40\n3. Dango is a decentralized perpetual futures exchang",
+      "cve_id": "CVE-2026-86048",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-86048",
+      "source": "cvefeed",
+      "published": "2026-12-11T03:40:49+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-67532 - FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
       "summary": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -7171,21 +7201,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-146815",
       "source": "cvefeed",
       "published": "2026-12-08T05:33:05+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.  \r",
-      "description": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.  \r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. One Does Not Simply Panic About Agentic AI, (Mon, \n2. SANS_ISC\n3. If you&#;x26;#;39;ve been reading any cybersecurit",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33582",
-      "source": "sans_isc",
-      "published": "2026-12-08T05:05:35+09:00",
       "lang": "en"
     }
   ],
