@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T19:03:54.896298+09:00",
+  "fetched_at": "2026-12-11T19:32:50.702321+09:00",
   "security_news": [
     {
       "title": "취약점 공개 하루 만에 AI 해킹…\"패치 빨리한 기업, 과징금 깎아줘야\"",
@@ -36,6 +36,18 @@
       "source": "naver",
       "published": "2026-12-11T18:36:00+09:00",
       "lang": "ko"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 마이크로소프트 SharePoint 0-day 취약점, Plume Castle이 2개월간 악\n2. Plume Castle, SharePoint 서버 침투 후 악성코드 설치 및 정보 탈취\n3. Google GTIG, Plume Castle 배후 중국 사이버 스파이 활동 규명",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "thehackernews",
+      "published": "2026-12-11T18:19:37+09:00",
+      "lang": "en"
     },
     {
       "title": "'NHN커머스 운영' 기아샵도 개인정보 유출…\"외부 불법 접근\"",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-08T22:32:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "해킹 먼저 알리면 책임 덜어준다…美, 기업 면책 추진",
-      "summary": "각서는 사이버 보안 취약점이나 사고를 발견한 개인과 기업이 복구·예방을 위해 정부에 자발적으로 알린... 정부 관계자는 이번 조치가 민간과 정부 간 위협 정보 공유를 활성화하고, 2015년 제정된 사이버보안...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 해킹 먼저 알리면 책임 덜어준다…美, 기업 면책 추진 각서는 사이버 보안 취약점이나 사고를\n2. 정부 관계자는 이번 조치가 민간과 정부 간 위협 정보 공유를 활성화하고, 2015년 제정된",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2123746",
-      "source": "naver",
-      "published": "2026-12-08T22:32:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -7201,21 +7201,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-19095",
       "source": "cvefeed",
       "published": "2026-12-08T20:59:58+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-133354 - Openshift4/ose-operator-lifecycle-manager-rhel9: olmv0 role aggregation allows namespace-scoped users to escalate privileges through operator custom resources",
-      "summary": "CVE ID :CVE-2026-133354\n  \nPublished : Dec. 8, 2026, 10:22 a.m. | 23 minutes ago\n  \nDescription :A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). When a ClusterServiceVersion lists a custom resource definition under customresourcedefinitions.owned, OLM generates a ClusterRole granting `admin`, `edit`, and `view` verbs on that CRD type. It labels the role to match Kubernetes’ aggregation rules for the built-in `admin` and `edit` ClusterRoles.\nKubernetes’ RBAC aggregation controller folds the CRD’s permissions into those cluster-scoped `edit` and `admin` ClusterRoles.\n\nAs a result, a tenant who already holds namespace-scoped `edit` or `admin` in one of those namespaces can therefore inherit the aggregated permissions, including rights over the operator’s custom resources.\n\nA namespace tenant could therefore leverage those aggregated permissions to provision Custom Resources (that could otherwise not reach) and, in specific operators scenarios, use those a privileges as a escalation mechanism to `cluster-admin`.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-133354\n  \nPublished : Dec. 8, 2026, 10:22 a.m. | 23 minutes ago\n  \nDescription :A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). When a ClusterServiceVersion lists a custom resource definition under customresourcedefinitions.owned, OLM generates a ClusterRole granting `admin`, `edit`, and `view` verbs on that CRD type. It labels the role to match Kubernetes’ aggregation rules for the built-in `admin` and `edit` ClusterRoles.\nKubernetes’ RBAC aggregation controller folds the CRD’s permissions into those cluster-scoped `edit` and `admin` ClusterRoles.\n\nAs a result, a tenant who already holds namespace-scoped `edit` or `admin` in one of those namespaces can therefore inherit the aggregated permissions, including rights over the operator’s custom resources.\n\nA namespace tenant could therefore leverage those aggregated permissions to provision Custom Resources (that could otherwise not reach) and, in specific operators scenarios, use those a privileges as a escalation mechanism to `cluster-admin`.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-133354\n2. 26.12.08 오후7:22\n3. A privilege escalation flaw was found in OpenShift",
-      "cve_id": "CVE-2026-133354",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-133354",
-      "source": "cvefeed",
-      "published": "2026-12-08T19:22:33+09:00",
       "lang": "en"
     }
   ],
