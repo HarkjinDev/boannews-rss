@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-11T23:32:45.131228+09:00",
+  "fetched_at": "2026-12-12T00:04:11.353814+09:00",
   "security_news": [
+    {
+      "title": "해외여행 다녀왔는데 여권 정보 유출?…6개국 출입국 시스템 해킹 의혹",
+      "summary": "세계 6개국의 출입국 관리 시스템이 해킹돼 해외 방문객과 비자 신청자 수백만 명의 여권 등 개인정보가... 즈비어는 이번 해킹 과정에서 인공지능(AI)을 사용하지 않았으며, 발견된 보안 취약점은 모두 해결됐다고...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 해외여행 다녀왔는데 여권 정보 유출?…6개국 출입국 시스템 해킹 의혹 세계 6개국의 출입국\n2. 즈비어는 이번 해킹 과정에서 인공지능(AI)을 사용하지 않았으며, 발견된 보안 취약점은 모",
+      "link": "https://www.radiokorea.com/news/article.php?uid=512319",
+      "source": "naver",
+      "published": "2026-12-11T23:46:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "에어프레미아, 분석 서비스 '믹스패널' 불법 접근에 개인정보 유출",
       "summary": "에어프레미아는 서비스 연동 인증 정보를 교체하고 서비스 제공사가 알린 외부 위협 정보를 보안 장비에... 전담 문의처는 에어프레미아 정보보안실()이며, 개인정보침해 신고센터(118, privacy.kisa.or.kr)와 개인정보...",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-09T05:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "무심코 클릭, 그러다 된통 당했다…대해킹 자초한 세 가지 관성",
-      "summary": "보안기업 티오리의 임준오 AI 및 사이버보안 총괄은 “보안 점검을 나가보면 AI 에이전트에 알아서 앱을... 현행법상 자본금 1억원 이상 기업에는 사이버 보안을 담당하는 CISO를 두는 것이 의무다. 특히 업종별 매출...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 무심코 클릭, 그러다 된통 당했다…대해킹 자초한 세 가지 관성 보안기업 티오리의 임준오 A\n2. 현행법상 자본금 1억원 이상 기업에는 사이버 보안을 담당하는 CISO를 두는 것이 의무다.\n3. 특히 업종별 매출...",
-      "link": "https://n.news.naver.com/mnews/article/025/0003571155?sid=105",
-      "source": "naver",
-      "published": "2026-12-09T05:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-110175 - Bluetooth host TX processor self-deadlock and assert when an HCI send fails",
+      "summary": "CVE ID :CVE-2026-110175\n  \nPublished : Dec. 11, 2026, 2:11 p.m. | 39 minutes ago\n  \nDescription :When send_buf() fails in the Bluetooth host's bt_conn_tx_processor() (subsys/bluetooth/host/conn.c), the TX processor calls bt_conn_disconnect() inline. For a connected link this calls bt_hci_cmd_send_sync() for HCI Disconnect, which queues the command and waits for it to complete. With CONFIG_BT_TX_PROCESSOR_THREAD (the default on nearly all SoCs since v4.4.0), only the TX processor's own workqueue thread can transmit that command, and that thread is the one blocked waiting. The Bluetooth stack therefore stalls for the 10-second HCI_CMD_TIMEOUT, after which BT_ASSERT_MSG fires (CONFIG_BT_ASSERT is enabled by default) and the system halts with a fatal error.\n\nWith the integrated Zephyr link-layer controller, a remote peer can trigger the send failure. When a link terminates, the controller invalidates the connection handle in ISR context before the host processes the Disconnection Complete event. If the host is sending ACL data at that moment, ll_tx_mem_enqueue() rejects it with -EINVAL. An unauthenticated BLE peer within radio range can keep the victim busy sending (for example with ATT requests or notifications) and then end the link with LL_TERMINATE_IND or a supervision timeout, retrying until the timing lands in the window. Transport failures in external-controller drivers hit the same deadlock but are not attacker-controlled.\n\nThe impact is denial of service: all Bluetooth traffic stops for about 10 seconds, followed by a fatal error that halts or resets the device. Confidentiality and integrity are not affected. The fix defers the disconnect to the Bluetooth workqueue and holds back further transmission on the failed connection until the disconnect completes.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-110175\n  \nPublished : Dec. 11, 2026, 2:11 p.m. | 39 minutes ago\n  \nDescription :When send_buf() fails in the Bluetooth host's bt_conn_tx_processor() (subsys/bluetooth/host/conn.c), the TX processor calls bt_conn_disconnect() inline. For a connected link this calls bt_hci_cmd_send_sync() for HCI Disconnect, which queues the command and waits for it to complete. With CONFIG_BT_TX_PROCESSOR_THREAD (the default on nearly all SoCs since v4.4.0), only the TX processor's own workqueue thread can transmit that command, and that thread is the one blocked waiting. The Bluetooth stack therefore stalls for the 10-second HCI_CMD_TIMEOUT, after which BT_ASSERT_MSG fires (CONFIG_BT_ASSERT is enabled by default) and the system halts with a fatal error.\n\nWith the integrated Zephyr link-layer controller, a remote peer can trigger the send failure. When a link terminates, the controller invalidates the connection handle in ISR context before the host processes the Disconnection Complete event. If the host is sending ACL data at that moment, ll_tx_mem_enqueue() rejects it with -EINVAL. An unauthenticated BLE peer within radio range can keep the victim busy sending (for example with ATT requests or notifications) and then end the link with LL_TERMINATE_IND or a supervision timeout, retrying until the timing lands in the window. Transport failures in external-controller drivers hit the same deadlock but are not attacker-controlled.\n\nThe impact is denial of service: all Bluetooth traffic stops for about 10 seconds, followed by a fatal error that halts or resets the device. Confidentiality and integrity are not affected. The fix defers the disconnect to the Bluetooth workqueue and holds back further transmission on the failed connection until the disconnect completes.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-110175\n2. 26.12.11 오후11:11\n3. When send_buf() fails in the Bluetooth host's bt_c",
+      "cve_id": "CVE-2026-110175",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-110175",
+      "source": "cvefeed",
+      "published": "2026-12-11T23:11:54+09:00",
+      "lang": "en"
+    },
     {
       "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
       "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and by extension, how the diary you are reading came to exist at all.\r",
@@ -7127,66 +7142,6 @@
       "source": "cvefeed",
       "published": "2026-12-09T00:50:04+09:00",
       "lang": "en"
-    },
-    {
-      "title": "TeamViewer 제품 보안 업데이트 권고",
-      "summary": "1. TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "description": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
-      "source": "krcert_notice",
-      "published": "2026-12-09T00:00:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "MS 12월 보안 위협에 따른 정기 보안 업데이트 권고",
-      "summary": "1. 등급 : 긴급 (Critical) 11 종 , 중요 (Important) 3 종\n2. 발표일 : 2026.12.08.(화)\n3. 업데이트 내용 제품군 중요도 영향 Windows 11 긴급 권한 상승 Windows Ser",
-      "description": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 등급 : 긴급 (Critical) 11 종 , 중요 (Important) 3 종\n2. 발표일 : 2026.12.08.(화)\n3. 업데이트 내용 제품군 중요도 영향 Windows 11 긴급 권한 상승 Windows Ser",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
-      "source": "krcert_notice",
-      "published": "2026-12-09T00:00:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "Microsoft 제품 보안 업데이트 권고",
-      "summary": "1. Microsoft社는 자사 .NET Framework에서 발생하는 취약점을 해결한 보안 업\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "description": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. Microsoft社는 자사 .NET Framework에서 발생하는 취약점을 해결한 보안 업\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
-      "source": "krcert_notice",
-      "published": "2026-12-09T00:00:00+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "SAP 제품 보안 업데이트 권고",
-      "summary": "1. SAP社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 ~\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "description": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. SAP社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 ~\n2. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
-      "source": "krcert_notice",
-      "published": "2026-12-09T00:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "reputation": [
