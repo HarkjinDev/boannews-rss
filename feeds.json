@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T04:01:20.575233+09:00",
+  "fetched_at": "2026-12-12T04:31:14.549729+09:00",
   "security_news": [
     {
       "title": "북한 해커, ‘가짜 채용’ 미끼로 훔친 키보드 입력 기록 관리 서버 통...",
@@ -6046,6 +6046,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-129313",
       "source": "cvefeed",
       "published": "2026-12-12T03:22:28+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-96517 - Scap-security-guide: complianceascode/content: ansible remediation follows symlinks during recursive ownership changes in user home directories",
+      "summary": "CVE ID :CVE-2026-96517\n  \nPublished : Dec. 11, 2026, 5:20 p.m. | 43 minutes ago\n  \nDescription :A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-96517\n  \nPublished : Dec. 11, 2026, 5:20 p.m. | 43 minutes ago\n  \nDescription :A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-96517\n2. 26.12.12 오전2:20\n3. A flaw was found in scap-security-guide (Complianc",
+      "cve_id": "CVE-2026-96517",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-96517",
+      "source": "cvefeed",
+      "published": "2026-12-12T02:20:59+09:00",
       "lang": "en"
     },
     {
