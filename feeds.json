@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-12T04:31:14.549729+09:00",
+  "fetched_at": "2026-12-12T05:02:24.987247+09:00",
   "security_news": [
+    {
+      "title": "“은행보다 고객 단말기에 더 큰 해킹 구멍… AI 사기 가능”",
+      "summary": "플로리안 트라메르 취리히 연방 공대(ETH 취리히) 컴퓨터과학 교수 “금융 기업을 상대로 하는 해킹 공격 증가보다 최종 사용자(고객)를 겨냥한 공격이 급증하는 것이 더 큰 위험이다. 단말기 취약점을 파고들어 해킹한...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. “은행보다 고객 단말기에 더 큰 해킹 구멍… AI 사기 가능” 플로리안 트라메르 취리히 연\n2. 단말기 취약점을 파고들어 해킹한...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001211171?sid=101",
+      "source": "naver",
+      "published": "2026-12-12T04:31:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "북한 해커, ‘가짜 채용’ 미끼로 훔친 키보드 입력 기록 관리 서버 통...",
       "summary": "가짜 채용 면접과 코딩 과제로 구직자 컴퓨터에 악성 프로그램을 심어온 북한 연계 해킹 조직이 자신들의... 조상진 기자가 보도합니다.미국의 사이버보안업체 아피로는 10일 보고서에서 북한 연계 해킹 조직 워터플럼이...",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-09T06:16:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[2026 증권 10대 뉴스] 코스피 9000 찍고 급락...'롤러코스피'에 천당과 ...",
-      "summary": "잇단 해킹 사고까지 겹치며 천당과 지옥을 오갔다. 투자자 보호 문제도 연이어 불거졌다. 지난 5월 출시된... 은행 이어 증권·운용사도 뚫렸다…AI 해킹에 고객정보 유출 잇따라 은행권을 강타한 인공지능(AI) 활용...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI 해킹, 은행 이어 증권·운용사 고객 정보 유출\n2. 5월 출시 AI 기술 악용, 다수 증권사·운용사 뚫려\n3. 투자자 보호 문제 불거져, 코스피 9000선 급락",
-      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770032",
-      "source": "naver",
-      "published": "2026-12-09T06:10:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -7111,21 +7111,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-141637",
       "source": "cvefeed",
       "published": "2026-12-09T06:21:41+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-136252 - RabbitMQ MQTT 5: Receive Maximum zero disables delivery credit",
-      "summary": "CVE ID :CVE-2026-136252\n  \nPublished : Dec. 8, 2026, 7:42 p.m. | 38 minutes ago\n  \nDescription :RabbitMQ is a messaging and streaming broker. From 3.13.0 until 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5, RabbitMQ accepts an MQTT 5.0 Receive Maximum CONNECT property with value zero even though the protocol requires the server to reject that value. deps/rabbitmq_mqtt/src/rabbit_mqtt_packet.erl passes the value to deps/rabbitmq_mqtt/src/rabbit_mqtt_processor.erl, where it becomes simple_prefetch value zero, which classic queues interpret as unlimited prefetch rather than zero delivery credit. An authenticated subscriber with permission to consume a topic can advertise Receive Maximum zero, subscribe at QoS 1, and receive messages without sending PUBACK, causing the MQTT processor's packet identifiers and queue acknowledgement state to grow beyond the configured MQTT prefetch bound. Repeating this flow with sustained publishing can exhaust broker memory and cause a denial of service. The verified behavior affects classic subscription queues, while quorum queues can stop delivery for zero credit. This issue is fixed in 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-136252\n  \nPublished : Dec. 8, 2026, 7:42 p.m. | 38 minutes ago\n  \nDescription :RabbitMQ is a messaging and streaming broker. From 3.13.0 until 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5, RabbitMQ accepts an MQTT 5.0 Receive Maximum CONNECT property with value zero even though the protocol requires the server to reject that value. deps/rabbitmq_mqtt/src/rabbit_mqtt_packet.erl passes the value to deps/rabbitmq_mqtt/src/rabbit_mqtt_processor.erl, where it becomes simple_prefetch value zero, which classic queues interpret as unlimited prefetch rather than zero delivery credit. An authenticated subscriber with permission to consume a topic can advertise Receive Maximum zero, subscribe at QoS 1, and receive messages without sending PUBACK, causing the MQTT processor's packet identifiers and queue acknowledgement state to grow beyond the configured MQTT prefetch bound. Repeating this flow with sustained publishing can exhaust broker memory and cause a denial of service. The verified behavior affects classic subscription queues, while quorum queues can stop delivery for zero credit. This issue is fixed in 3.13.20, 4.0.25, 4.1.16, 4.2.10, and 4.3.5.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-136252\n2. 26.12.09 오전4:42\n3. RabbitMQ is a messaging and streaming broker. From",
-      "cve_id": "CVE-2026-136252",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136252",
-      "source": "cvefeed",
-      "published": "2026-12-09T04:42:18+09:00",
       "lang": "en"
     }
   ],
