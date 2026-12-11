@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T03:31:21.915664+09:00",
+  "fetched_at": "2026-12-12T04:01:20.575233+09:00",
   "security_news": [
     {
       "title": "북한 해커, ‘가짜 채용’ 미끼로 훔친 키보드 입력 기록 관리 서버 통...",
@@ -6003,6 +6003,51 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.\r",
+      "description": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. NemesIIS Exploits Using Cmd-X Headers For Command \n2. SANS_ISC\n3. We decided to move the Infocon back to \"Green\". As",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33616",
+      "source": "sans_isc",
+      "published": "2026-12-12T03:57:58+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-136498 - PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions",
+      "summary": "CVE ID :CVE-2026-136498\n  \nPublished : Dec. 11, 2026, 6:23 p.m. | 23 minutes ago\n  \nDescription :PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-136498\n  \nPublished : Dec. 11, 2026, 6:23 p.m. | 23 minutes ago\n  \nDescription :PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-136498\n2. 26.12.12 오전3:23\n3. PostgreSQL Anonymizer provides SECURITY DEFINER fu",
+      "cve_id": "CVE-2026-136498",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136498",
+      "source": "cvefeed",
+      "published": "2026-12-12T03:23:12+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-129313 - Enclave: Sidecar policy allowComposites: false can be bypassed in @enclave-vm/core",
+      "summary": "CVE ID :CVE-2026-129313\n  \nPublished : Dec. 11, 2026, 6:22 p.m. | 24 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve() in libs/core/src/sidecar/reference-resolver.ts did not check the policy and a composite handle is plain data of a known shape, a script could write an object with that shape and have the host expand it when the value was passed to a tool. At the levels that forbid composites, a script could therefore have several stored values joined into one tool argument, although the maxResolvedSize limit still applied. Applications that do not enable the sidecar are not affected. This issue is fixed in version 2.19.0.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-129313\n  \nPublished : Dec. 11, 2026, 6:22 p.m. | 24 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve() in libs/core/src/sidecar/reference-resolver.ts did not check the policy and a composite handle is plain data of a known shape, a script could write an object with that shape and have the host expand it when the value was passed to a tool. At the levels that forbid composites, a script could therefore have several stored values joined into one tool argument, although the maxResolvedSize limit still applied. Applications that do not enable the sidecar are not affected. This issue is fixed in version 2.19.0.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-129313\n2. 26.12.12 오전3:22\n3. Enclave is a secure JavaScript sandbox designed fo",
+      "cve_id": "CVE-2026-129313",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-129313",
+      "source": "cvefeed",
+      "published": "2026-12-12T03:22:28+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-149639 - Cross-Site Scripting in Vaadin Flow Through Forged Type Markers in JavaScript Invocation Parameters",
       "summary": "CVE ID :CVE-2026-149639\n  \nPublished : Dec. 11, 2026, 4:15 p.m. | 36 minutes ago\n  \nDescription :Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of Element.executeJs, callJsFunction or a JsFunction capture. An application that passes a JsonNode, a Map or a bean whose keys come from data, such as a stored profile, settings or a CMS document, therefore lets whoever wrote that data send specially crafted JSON structures that the browser interprets as Flow's own. On Vaadin 25.2 and 25.3 such a structure can run script, so data stored by one user runs in the session of another user who views it. On Vaadin 25.0 and 25.1 it cannot run script, but it can make the page call its own server callbacks or reference other page elements.\n\nPlain string and number parameters are not affected. Vaadin 24 and older are not affected.\n\nUsers of affected versions should apply the following mitigation or upgrade. Releases that have fixed this issue include:\n\nProduct version\nVaadin 25.0.0 - 25.0.13\nVaadin 25.1.0 - 25.1.13\nVaadin 25.2.0 - 25.2.14\nVaadin 25.3.0 - 25.3.8\nVaadin 25.4.0-alpha1 - 25.4.0-rc4 (prereleases)\n\nMitigation\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nUpgrade to 25.3.10\nUpgrade to 25.4.0-rc5\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
