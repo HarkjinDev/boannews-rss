@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T03:31:21.865177+09:00",
+  "fetched_at": "2026-12-13T04:01:20.402738+09:00",
   "security_news": [
     {
       "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
@@ -4716,18 +4716,6 @@
       "source": "naver",
       "published": "2026-12-10T04:05:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"과징금 과하다\" 개인정보위 상대 취소訴 1조원 육박",
-      "summary": "NHN페이코 등 최근 해킹사고가 잇따라 발생한 것을 감안하면 총액 1조원 돌파는 시간문제다. 현재... 업계에서는 개인정보 관리가 미흡했던 건 잘못이지만 기업 역시 고도화한 해킹공격의 피해자인 만큼 수천억 원에...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. \"과징금 과하다\" 개인정보위 상대 취소訴 1조원 육박 NHN페이코 등 최근 해킹사고가 잇따\n2. 업계에서는 개인정보 관리가 미흡했던 건 잘못이지만 기업 역시 고도화한 해킹공격의 피해자인 ",
-      "link": "https://n.news.naver.com/mnews/article/008/0005453240?sid=105",
-      "source": "naver",
-      "published": "2026-12-10T04:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5659,36 +5647,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-71484",
       "source": "cvefeed",
       "published": "2026-12-10T05:55:38+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-63348 - menuinst: Linux .desktop entry injection via unescaped newline in package-controlled fields leads to command execution",
-      "summary": "CVE ID :CVE-2026-63348\n  \nPublished : Dec. 9, 2026, 6:56 p.m. | 41 minutes ago\n  \nDescription :menuinst is a cross-platform menu item installation tool. Prior to 2.5.2, Linux menu-item generation concatenates the package-controlled name, description, and command fields from Menu/.json into a .desktop key-file without neutralizing newlines. In menuinst/platforms/linux.py, LinuxMenuItem._write_desktop_file() uses values from platforms/base.py::render(), while menuinst/_schema.py imposes no relevant single-line constraint. A newline in the description creates another Exec= key through Comment=, which is written after the legitimate Exec= entry. Freedesktop launchers using last-key-wins parsing can therefore execute an attacker-controlled command when a user launches the apparently legitimate shortcut. A newline in the command field is independently injectable because shlex.quote and UnixLex.quote_args protect shell arguments rather than line-based key-file syntax. User installs execute in the launching user's context, and all-users or root installs can place the poisoned shortcut system-wide in /usr/share/applications. The filename is slugified, so the demonstrated issue is content injection rather than path traversal or arbitrary-file write. Conda packages already permit install-time pre-link and post-link execution; the distinct impact is bypass of explicit anti-injection controls and stealthy, deferred, user-interactive execution. This issue is fixed in version 2.5.2.\n  \nSeverity: 8.4 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-63348\n  \nPublished : Dec. 9, 2026, 6:56 p.m. | 41 minutes ago\n  \nDescription :menuinst is a cross-platform menu item installation tool. Prior to 2.5.2, Linux menu-item generation concatenates the package-controlled name, description, and command fields from Menu/.json into a .desktop key-file without neutralizing newlines. In menuinst/platforms/linux.py, LinuxMenuItem._write_desktop_file() uses values from platforms/base.py::render(), while menuinst/_schema.py imposes no relevant single-line constraint. A newline in the description creates another Exec= key through Comment=, which is written after the legitimate Exec= entry. Freedesktop launchers using last-key-wins parsing can therefore execute an attacker-controlled command when a user launches the apparently legitimate shortcut. A newline in the command field is independently injectable because shlex.quote and UnixLex.quote_args protect shell arguments rather than line-based key-file syntax. User installs execute in the launching user's context, and all-users or root installs can place the poisoned shortcut system-wide in /usr/share/applications. The filename is slugified, so the demonstrated issue is content injection rather than path traversal or arbitrary-file write. Conda packages already permit install-time pre-link and post-link execution; the distinct impact is bypass of explicit anti-injection controls and stealthy, deferred, user-interactive execution. This issue is fixed in version 2.5.2.\n  \nSeverity: 8.4 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-63348\n2. 26.12.10 오전3:56\n3. menuinst is a cross-platform menu item installatio",
-      "cve_id": "CVE-2026-63348",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-63348",
-      "source": "cvefeed",
-      "published": "2026-12-10T03:56:28+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-65955 - Elida: Risk Ladder Enforcement Disabled at Startup Allows Unlimited Security Policy Bypass",
-      "summary": "CVE ID :CVE-2026-65955\n  \nPublished : Dec. 9, 2026, 6:33 p.m. | 1 hour, 4 minutes ago\n  \nDescription :Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled false in internal/policy/policy.go, so cumulative risk scores are not updated, FlaggedSession.CurrentAction never escalates, and ShouldBlockByRisk() returns false to internal/proxy/proxy.go. The packaged configs/elida.yaml enables policy enforcement and the standard preset, and internal/config/config.go loads the configured risk thresholds, but the startup omission prevents those settings from reaching the engine. Unauthenticated network clients can repeatedly submit policy-violating requests, including prompt-injection content, through the LLM proxy without triggering the configured cumulative throttle, block, or terminate actions, enabling sustained abuse of backend LLM services. Violations are still logged and recorded even though the cumulative risk score remains zero and the escalation mechanism does not enforce the configured policy. Updating the engine through the control API in internal/control/api.go can restore the settings at runtime, but that manual workaround must be repeated after every restart. This issue is fixed in version 0.14.2.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-65955\n  \nPublished : Dec. 9, 2026, 6:33 p.m. | 1 hour, 4 minutes ago\n  \nDescription :Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled false in internal/policy/policy.go, so cumulative risk scores are not updated, FlaggedSession.CurrentAction never escalates, and ShouldBlockByRisk() returns false to internal/proxy/proxy.go. The packaged configs/elida.yaml enables policy enforcement and the standard preset, and internal/config/config.go loads the configured risk thresholds, but the startup omission prevents those settings from reaching the engine. Unauthenticated network clients can repeatedly submit policy-violating requests, including prompt-injection content, through the LLM proxy without triggering the configured cumulative throttle, block, or terminate actions, enabling sustained abuse of backend LLM services. Violations are still logged and recorded even though the cumulative risk score remains zero and the escalation mechanism does not enforce the configured policy. Updating the engine through the control API in internal/control/api.go can restore the settings at runtime, but that manual workaround must be repeated after every restart. This issue is fixed in version 0.14.2.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-65955\n2. 26.12.10 오전3:33\n3. Elida is a session-aware reverse proxy for AI agen",
-      "cve_id": "CVE-2026-65955",
-      "cvss": "7.3",
-      "severity": "High",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-65955",
-      "source": "cvefeed",
-      "published": "2026-12-10T03:33:36+09:00",
       "lang": "en"
     }
   ],
