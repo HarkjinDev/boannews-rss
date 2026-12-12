@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-13T03:01:18.988289+09:00",
+  "fetched_at": "2026-12-13T03:31:21.865177+09:00",
   "security_news": [
+    {
+      "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
+      "summary": "유럽 저비용항공사 라이언에어(Ryanair)의 결제 위탁업체에서 승객 약 50만 명의 개인정보가 노출됐다. 라이언에어는 12월 11일 결제 처리업체 에이펙스(APEXX)가 침해를 받아 승객의 이름과 연락처, 항공편 예약번호가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 라이언에어 결제 위탁사 에이펙스, 50만 명 정보 노출\n2. 승객 이름, 연락처, 예약번호 등 개인정보 유출\n3. 라이언에어, 에이펙스와 협력하여 추가 피해 막아",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+      "source": "naver",
+      "published": "2026-12-13T03:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가...",
       "summary": "이번 사고는 외부 해킹이 확인된 것이 아니라 서비스 개발 및 운영 과정에서 개인정보 보호 처리가 누락되면서 발생한 노출 가능성 사고다. 특히 고유식별정보인 주민등록번호가 4년 넘게 외부에서 조회될 수 있는...",
@@ -4716,18 +4728,6 @@
       "source": "naver",
       "published": "2026-12-10T04:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격...",
-      "summary": "SCMP도 키미가 안전장치를 우회하거나 수정하지 않은 상태에서 모든 사이버보안 과제를 수행했다고 전했다.... 연구소가 인용한 영국 국가사이버보안센터는 바로 그런 기본 통제에 투자하라고 권고한다.폐쇄형...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 키미 K3.1 Pro, 모의 해킹서 미토스 5와 대등…오픈웨이트가 폐쇄형 공격...\n2. SCMP도 키미가 안전장치를 우회하거나 수정하지 않은 상태에서 모든 사이버보안 과제를 수행\n3. 연구소가 인용한 영국 국가사이버보안센터는 바로 그런 기본 통제에 투자하라고 권고한다.폐쇄형",
-      "link": "https://www.wikitree.co.kr/articles/1181910",
-      "source": "naver",
-      "published": "2026-12-10T03:08:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5689,51 +5689,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-65955",
       "source": "cvefeed",
       "published": "2026-12-10T03:33:36+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-146404 - Authorizer: Password reset token theft and full auth token redirect via unvalidated redirect_uri (6 endpoints)",
-      "summary": "CVE ID :CVE-2026-146404\n  \nPublished : Dec. 9, 2026, 6:28 p.m. | 1 hour, 9 minutes ago\n  \nDescription :Authorizer is an open-source, self-hostable authentication and authorization server. Prior to 2.0.1, six authentication endpoints accept an attacker-controlled redirect_uri without checking AllowedOrigins with validators.IsValidOrigin, even when an administrator configures a restrictive origin allowlist. The affected entry points are ForgotPassword in internal/graphql/forgot_password.go, MagicLinkLogin in internal/graphql/magic_link_login.go, Signup in internal/graphql/signup.go, InviteMembers in internal/graphql/invite_members.go, OAuthLoginHandler in internal/http_handlers/oauth_login.go, and VerifyEmailHandler in internal/http_handlers/verify_email.go. Password reset, magic link, email verification, and invitation tokens are delivered to attacker-chosen destinations; the OAuth login path stores the destination in state, and email verification also trusts the redirect destination stored in the token claim. The GetForgotPasswordURL function in internal/utils/common.go appends the reset token to the unchecked URL, while email verification can redirect with access_token, id_token, and refresh_token. An unauthenticated attacker can initiate public authentication flows and steal tokens after a victim follows the legitimate email link, enabling passwordless compromise, password reset account takeover, or full session theft. Tokens placed in URL query parameters can additionally leak through destination access logs, browser history, and referrer handling. Unlike the six affected entry points, the /app handler in internal/http_handlers/app.go already performs origin validation. This issue is fixed in version 2.0.1.\n  \nSeverity: 8.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-146404\n  \nPublished : Dec. 9, 2026, 6:28 p.m. | 1 hour, 9 minutes ago\n  \nDescription :Authorizer is an open-source, self-hostable authentication and authorization server. Prior to 2.0.1, six authentication endpoints accept an attacker-controlled redirect_uri without checking AllowedOrigins with validators.IsValidOrigin, even when an administrator configures a restrictive origin allowlist. The affected entry points are ForgotPassword in internal/graphql/forgot_password.go, MagicLinkLogin in internal/graphql/magic_link_login.go, Signup in internal/graphql/signup.go, InviteMembers in internal/graphql/invite_members.go, OAuthLoginHandler in internal/http_handlers/oauth_login.go, and VerifyEmailHandler in internal/http_handlers/verify_email.go. Password reset, magic link, email verification, and invitation tokens are delivered to attacker-chosen destinations; the OAuth login path stores the destination in state, and email verification also trusts the redirect destination stored in the token claim. The GetForgotPasswordURL function in internal/utils/common.go appends the reset token to the unchecked URL, while email verification can redirect with access_token, id_token, and refresh_token. An unauthenticated attacker can initiate public authentication flows and steal tokens after a victim follows the legitimate email link, enabling passwordless compromise, password reset account takeover, or full session theft. Tokens placed in URL query parameters can additionally leak through destination access logs, browser history, and referrer handling. Unlike the six affected entry points, the /app handler in internal/http_handlers/app.go already performs origin validation. This issue is fixed in version 2.0.1.\n  \nSeverity: 8.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-146404\n2. 26.12.10 오전3:28\n3. Authorizer is an open-source, self-hostable authen",
-      "cve_id": "CVE-2026-146404",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-146404",
-      "source": "cvefeed",
-      "published": "2026-12-10T03:28:29+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
-      "description": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. NemesIIS - patch your Microsoft IIS servers immedi\n2. SANS_ISC\n3. EDIT: since the full RCE exploit is out, and this ",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33592",
-      "source": "sans_isc",
-      "published": "2026-12-10T03:20:17+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? \r",
-      "description": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)? \r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. Threat Hunting With Cloudflare's GraphQL Analytics\n2. SANS_ISC\n3. How can you know if you are being targeted with at",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33594",
-      "source": "sans_isc",
-      "published": "2026-12-10T03:12:08+09:00",
       "lang": "en"
     }
   ],
