@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T00:31:12.586415+09:00",
+  "fetched_at": "2026-12-13T01:01:22.944348+09:00",
   "security_news": [
     {
       "title": "사이버보안 우려 속 英원자력청도 '사이버 사건'에 업무 차질",
@@ -4764,18 +4764,6 @@
       "source": "naver",
       "published": "2026-12-10T01:16:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. IIS2Bleed(CVE-2026-145705) 취약점으로 ASP.NET 키 탈취 가능\n2. IIS/ASP.NET 설정 악용, 서버 메모리 읽고 RCE 가능\n3. 원격 인증 없이 공격 가능, 민감 데이터 유출 위험",
-      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "source": "bleepingcomputer",
-      "published": "2026-12-10T00:52:58+09:00",
-      "lang": "en"
     }
   ],
   "vulnerability": [
@@ -5812,66 +5800,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-62981",
       "source": "cvefeed",
       "published": "2026-12-10T02:21:28+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
-      "summary": "Added Window software to the Security Updates table.  Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "description": "Added Window software to the Security Updates table.  Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-122215\n2. MSRC\n3. Added Window software to the Security Updates tabl",
-      "cve_id": "CVE-2026-122215",
-      "cvss": "",
-      "severity": "",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215",
-      "source": "msrc",
-      "published": "2026-12-10T01:00:00+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-141135 - NGINX ngx_http_core_module vulnerability",
-      "summary": "CVE ID :CVE-2026-141135\n  \nPublished : Dec. 9, 2026, 3:39 p.m. | 10 minutes ago\n  \nDescription :This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.\n\nImpact:\nA remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-141135\n  \nPublished : Dec. 9, 2026, 3:39 p.m. | 10 minutes ago\n  \nDescription :This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.\n\nImpact:\nA remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-141135\n2. 26.12.10 오전12:39\n3. This issue affects NGINX Plus and NGINX Open Sourc",
-      "cve_id": "CVE-2026-141135",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-141135",
-      "source": "cvefeed",
-      "published": "2026-12-10T00:39:24+09:00",
-      "lang": "ro"
-    },
-    {
-      "title": "CVE-2026-148247 - Client-submitted file URLs can make the model provider read files with the application's credentials",
-      "summary": "CVE ID :CVE-2026-148247\n  \nPublished : Dec. 9, 2026, 3:36 p.m. | 9 minutes ago\n  \nDescription :A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history with sanitize_messages, can include a file URL that the model provider resolves with the application's credentials, such as a Gemini Files API URL. The provider then reads a file stored under the application's account. By default (allow_uploaded_files=False), sanitization drops UploadedFile references for this reason, but it kept the same kind of reference when it was written as an https file URL. CVE-2026-54249 fixed this for UploadedFile references only.\n\nsanitize_messages checked file URL parts (ImageUrl, DocumentUrl, AudioUrl, VideoUrl) only by scheme, allowing http and https by default. Whether a model downloads such a URL itself or passes it to its provider as a file reference is decided separately by each model. Where the model passes it on, the provider resolves it with the application's credentials. Affected references include Gemini Files API URLs, which GoogleModel on the Gemini API sends as a file reference, and any file URL with GoogleModel on Google Cloud (Vertex AI) or with GoogleInteractionsModel, which send every URL to Google as a file reference, including Cloud Storage URLs on storage.googleapis.com.\n\nPydantic AI Harness's AskUser (0.65.0 and later) lets the client answer with notes that hold files. It refused file URLs in those notes in only one form of a Gemini Files API URL, so other forms of the same reference, and Cloud Storage URLs, reached the model.\n\nThe assumed attacker is a user of the application who can submit message history, such as any signed-in user of a chat application built on a UI adapter. They must know the reference. A file ID the provider generates is random, but a name or path the application chose, such as a Cloud Storage object path or a Files API file name set at upload, can follow a predictable scheme; a reference can also be taken from another user's conversation.\n\nAn application is affected if it receives client-submitted message history through a UI adapter or through sanitize_messages with its defaults, and uses one of the models above. With pydantic-ai-harness, an application is also affected if a client answers AskUser questions and the agent uses one of those models.\n\nThe fix makes sanitize_messages refuse, in client-submitted history, every file URL that some model passes on for its provider to resolve with the application's credentials: a Gemini Files API URL in any form, including a bare files/ name, a Cloud Storage URL on storage.googleapis.com, and a URL without a scheme. It keeps them only when the application opts in with allow_uploaded_files (on v1, preserve_file_data), as it already did for UploadedFile. Non-HTTP schemes such as gs:// and s3:// stay governed by allowed_file_url_schemes. The answer notes of Pydantic AI Harness's AskUser refuse the same references.\n\nUpgrade pydantic-ai-slim or pydantic-ai to 2.80.0 or later, or on the 1.x line to 1.107.12 or later, and pydantic-ai-harness to 0.80.0 or later. Until then, drop file URL parts that name a provider-owned file from client-submitted messages before running the agent, for example every URL starting with https://generativelanguage.googleapis.com/, and do not use GoogleInteractionsModel with client-submitted file URLs.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-148247\n  \nPublished : Dec. 9, 2026, 3:36 p.m. | 9 minutes ago\n  \nDescription :A client that can submit message history to a Pydantic AI UI adapter, or to an application that cleans client history with sanitize_messages, can include a file URL that the model provider resolves with the application's credentials, such as a Gemini Files API URL. The provider then reads a file stored under the application's account. By default (allow_uploaded_files=False), sanitization drops UploadedFile references for this reason, but it kept the same kind of reference when it was written as an https file URL. CVE-2026-54249 fixed this for UploadedFile references only.\n\nsanitize_messages checked file URL parts (ImageUrl, DocumentUrl, AudioUrl, VideoUrl) only by scheme, allowing http and https by default. Whether a model downloads such a URL itself or passes it to its provider as a file reference is decided separately by each model. Where the model passes it on, the provider resolves it with the application's credentials. Affected references include Gemini Files API URLs, which GoogleModel on the Gemini API sends as a file reference, and any file URL with GoogleModel on Google Cloud (Vertex AI) or with GoogleInteractionsModel, which send every URL to Google as a file reference, including Cloud Storage URLs on storage.googleapis.com.\n\nPydantic AI Harness's AskUser (0.65.0 and later) lets the client answer with notes that hold files. It refused file URLs in those notes in only one form of a Gemini Files API URL, so other forms of the same reference, and Cloud Storage URLs, reached the model.\n\nThe assumed attacker is a user of the application who can submit message history, such as any signed-in user of a chat application built on a UI adapter. They must know the reference. A file ID the provider generates is random, but a name or path the application chose, such as a Cloud Storage object path or a Files API file name set at upload, can follow a predictable scheme; a reference can also be taken from another user's conversation.\n\nAn application is affected if it receives client-submitted message history through a UI adapter or through sanitize_messages with its defaults, and uses one of the models above. With pydantic-ai-harness, an application is also affected if a client answers AskUser questions and the agent uses one of those models.\n\nThe fix makes sanitize_messages refuse, in client-submitted history, every file URL that some model passes on for its provider to resolve with the application's credentials: a Gemini Files API URL in any form, including a bare files/ name, a Cloud Storage URL on storage.googleapis.com, and a URL without a scheme. It keeps them only when the application opts in with allow_uploaded_files (on v1, preserve_file_data), as it already did for UploadedFile. Non-HTTP schemes such as gs:// and s3:// stay governed by allowed_file_url_schemes. The answer notes of Pydantic AI Harness's AskUser refuse the same references.\n\nUpgrade pydantic-ai-slim or pydantic-ai to 2.80.0 or later, or on the 1.x line to 1.107.12 or later, and pydantic-ai-harness to 0.80.0 or later. Until then, drop file URL parts that name a provider-owned file from client-submitted messages before running the agent, for example every URL starting with https://generativelanguage.googleapis.com/, and do not use GoogleInteractionsModel with client-submitted file URLs.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-148247\n2. 26.12.10 오전12:36\n3. A client that can submit message history to a Pyda",
-      "cve_id": "CVE-2026-148247",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148247",
-      "source": "cvefeed",
-      "published": "2026-12-10T00:36:54+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
-      "description": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. NemesIIS - patch your Microsoft IIS servers immedi\n2. SANS_ISC\n3. EDIT: since the full RCE exploit is out, and this ",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33592",
-      "source": "sans_isc",
-      "published": "2026-12-10T00:34:03+09:00",
       "lang": "en"
     }
   ],
