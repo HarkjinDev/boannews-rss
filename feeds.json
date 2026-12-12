@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-13T02:02:34.171935+09:00",
+  "fetched_at": "2026-12-13T02:32:23.934469+09:00",
   "security_news": [
+    {
+      "title": "명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가...",
+      "summary": "이번 사고는 외부 해킹이 확인된 것이 아니라 서비스 개발 및 운영 과정에서 개인정보 보호 처리가 누락되면서 발생한 노출 가능성 사고다. 특히 고유식별정보인 주민등록번호가 4년 넘게 외부에서 조회될 수 있는...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 명품 플랫폼 머스트잇, 주민등록번호 4년 6개월간 노출 가능\n2. 개인정보 보호 처리 누락으로 발생, 외부 해킹은 아님\n3. 고유식별정보인 주민등록번호 노출 가능성 우려",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210206",
+      "source": "naver",
+      "published": "2026-12-13T02:20:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+      "summary": "언론중재위원회가 해킹 공격을 받아 전자신청시스템에 저장된 개인정보가 유출됐을 가능성이 있는 것으로 확인됐다. 유출 가능성이 있는 정보에는 언론분쟁 조정 신청인과 신청대리인, 피신청인의 개인정보뿐 아니라...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근 언론중재위원회가 \n2. 유출 가능성이 있는 정보에는 언론분쟁 조정 신청인과 신청대리인, 피신청인의 개인정보뿐 아니",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+      "source": "naver",
+      "published": "2026-12-13T02:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "12월 12일 모닝 뉴스 헤드라인",
       "summary": "트럼프 대통령이 AI를 활용한 외국 세력의 해킹에 대응해 연방정부와 주정부의 사이버보안 점검과 전산... 이들은 북한 정권을 위해 8천800만 달러 이상의 수익을 올리거나 금융기관 해킹과 랜섬웨어 공격에 가담한 혐의를...",
@@ -5755,21 +5779,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-54170",
       "source": "cvefeed",
       "published": "2026-12-10T02:56:19+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-62981 - Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
-      "summary": "CVE ID :CVE-2026-62981\n  \nPublished : Dec. 9, 2026, 5:21 p.m. | 19 minutes ago\n  \nDescription :Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-62981\n  \nPublished : Dec. 9, 2026, 5:21 p.m. | 19 minutes ago\n  \nDescription :Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-62981\n2. 26.12.10 오전2:21\n3. Bracex is a Bash style brace expander for Python. ",
-      "cve_id": "CVE-2026-62981",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-62981",
-      "source": "cvefeed",
-      "published": "2026-12-10T02:21:28+09:00",
       "lang": "en"
     }
   ],
