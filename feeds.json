@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T04:01:28.816703+09:00",
+  "fetched_at": "2026-12-14T04:31:16.481858+09:00",
   "security_news": [
     {
       "title": "이브 온라인도 털렸다, 이용자 정보 다수 유출",
@@ -3720,18 +3720,6 @@
       "source": "naver",
       "published": "2026-12-11T05:30:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입",
-      "summary": "실제 정보 유출이 없더라도 사이버전을 지휘하는 미군 심장부가 해킹 공격에 뚫렸다는 점에서 이번 사건이... 지난달에는 공군이 사용하는 대규모 클라우드 컴퓨팅 플랫폼 '클라우드 원'이 해킹을 당해 접근 제한 조치가...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입 실제 정보 유출이 없더라도 사이버전\n2. 지난달에는 공군이 사용하는 대규모 클라우드 컴퓨팅 플랫폼 '클라우드 원'이 해킹을 당해 접",
-      "link": "https://n.news.naver.com/mnews/article/001/0016492952?sid=104",
-      "source": "naver",
-      "published": "2026-12-11T04:27:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4393,51 +4381,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-85991",
       "source": "cvefeed",
       "published": "2026-12-11T05:21:34+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-87007 - fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect",
-      "summary": "CVE ID :CVE-2026-87007\n  \nPublished : Dec. 10, 2026, 7:22 p.m. | 19 minutes ago\n  \nDescription :fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-followed redirects, script-driven navigations, and in-page requests to proceed without another destination check, so a caller can pivot a self-hosted deployment to private, loopback, or link-local services and receive their responses through the scrape, crawl, map, extract, batch, v2, or equivalent MCP interfaces. The non-JavaScript HTTP tier is not affected because it revalidates redirect hops. This issue is fixed in version 0.30.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-87007\n  \nPublished : Dec. 10, 2026, 7:22 p.m. | 19 minutes ago\n  \nDescription :fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering tiers in crates/crw-renderer/src/cdp.rs. The shared Page.navigate path then permits browser-followed redirects, script-driven navigations, and in-page requests to proceed without another destination check, so a caller can pivot a self-hosted deployment to private, loopback, or link-local services and receive their responses through the scrape, crawl, map, extract, batch, v2, or equivalent MCP interfaces. The non-JavaScript HTTP tier is not affected because it revalidates redirect hops. This issue is fixed in version 0.30.0.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-87007\n2. 26.12.11 오전4:22\n3. fastCRW is a fast, lightweight Rust web scraper, c",
-      "cve_id": "CVE-2026-87007",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-87007",
-      "source": "cvefeed",
-      "published": "2026-12-11T04:22:04+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-86053 - Gardens v2: Threshold Snapshot Griefing via Monotonic totalPointsActivated Capture",
-      "summary": "CVE ID :CVE-2026-86053\n  \nPublished : Dec. 10, 2026, 7:22 p.m. | 19 minutes ago\n  \nDescription :Gardens v2 is a modular governance framework that enables communities to create and manage multiple governance pools with customizable parameters and voting mechanisms. Prior to commit 9209f09406e5e94fdf0fb7ec9db99e97bf38340d, _setThresholdSnapshot in pkg/contracts/src/CVStrategy/CVStrategy.sol records only increases in totalPointsActivated, and _getThresholdPoints consequently preserves the peak governance power observed during a proposal's lifetime. An attacker with temporary governance power can activate points, cause a target proposal to capture the inflated value, and then withdraw support and recover the capital while the proposal retains a permanently elevated execution threshold. The attack can target one proposal through allocation or affect proposals that update while the pool-wide value is inflated, causing denial of proposal execution at a net cost limited primarily to transaction fees. This issue is fixed with commit 9209f09406e5e94fdf0fb7ec9db99e97bf38340d.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-86053\n  \nPublished : Dec. 10, 2026, 7:22 p.m. | 19 minutes ago\n  \nDescription :Gardens v2 is a modular governance framework that enables communities to create and manage multiple governance pools with customizable parameters and voting mechanisms. Prior to commit 9209f09406e5e94fdf0fb7ec9db99e97bf38340d, _setThresholdSnapshot in pkg/contracts/src/CVStrategy/CVStrategy.sol records only increases in totalPointsActivated, and _getThresholdPoints consequently preserves the peak governance power observed during a proposal's lifetime. An attacker with temporary governance power can activate points, cause a target proposal to capture the inflated value, and then withdraw support and recover the capital while the proposal retains a permanently elevated execution threshold. The attack can target one proposal through allocation or affect proposals that update while the pool-wide value is inflated, causing denial of proposal execution at a net cost limited primarily to transaction fees. This issue is fixed with commit 9209f09406e5e94fdf0fb7ec9db99e97bf38340d.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-86053\n2. 26.12.11 오전4:22\n3. Gardens v2 is a modular governance framework that ",
-      "cve_id": "CVE-2026-86053",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-86053",
-      "source": "cvefeed",
-      "published": "2026-12-11T04:22:02+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-73113 - STMicroelectronics STM32Cube USB Host Library before 3.5.6 Heap Overflow via USBH_MSC_BOT_Process",
-      "summary": "CVE ID :CVE-2026-73113\n  \nPublished : Dec. 10, 2026, 7:04 p.m. | 24 minutes ago\n  \nDescription :STMicroelectronics STM32Cube USB Host Library (stm32-mw-usb-host) prior to 3.5.6 contains a heap-based buffer overflow vulnerability in USBH_MSC_BOT_Process() in Class/MSC/Src/usbh_msc_bot.c that allows physically present attackers to corrupt host memory by connecting a malicious high-speed USB mass storage device. The Bulk-Only Transport data-in states request bulk IN transfers sized to the device-declared endpoint wMaxPacketSize without limiting them to the command's data transfer length, so a device advertising a 512-byte endpoint overflows the 64-byte hbot.data buffer during the INQUIRY command the host issues automatically at enumeration, overwriting adjacent handle state including the BOT data pointer.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-73113\n  \nPublished : Dec. 10, 2026, 7:04 p.m. | 24 minutes ago\n  \nDescription :STMicroelectronics STM32Cube USB Host Library (stm32-mw-usb-host) prior to 3.5.6 contains a heap-based buffer overflow vulnerability in USBH_MSC_BOT_Process() in Class/MSC/Src/usbh_msc_bot.c that allows physically present attackers to corrupt host memory by connecting a malicious high-speed USB mass storage device. The Bulk-Only Transport data-in states request bulk IN transfers sized to the device-declared endpoint wMaxPacketSize without limiting them to the command's data transfer length, so a device advertising a 512-byte endpoint overflows the 64-byte hbot.data buffer during the INQUIRY command the host issues automatically at enumeration, overwriting adjacent handle state including the BOT data pointer.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-73113\n2. 26.12.11 오전4:04\n3. STMicroelectronics STM32Cube USB Host Library (stm",
-      "cve_id": "CVE-2026-73113",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-73113",
-      "source": "cvefeed",
-      "published": "2026-12-11T04:04:48+09:00",
       "lang": "en"
     }
   ],
