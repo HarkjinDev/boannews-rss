@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-14T03:01:14.744855+09:00",
+  "fetched_at": "2026-12-14T03:31:14.593911+09:00",
   "security_news": [
+    {
+      "title": "美 SEC, 공매도 보고 규제 완화 추진…월가 헤지펀드 환영",
+      "summary": "블룸버그는 이 같은 조치가 투자업계의 거래 전략 등 기밀 정보 유출이나 해킹에 대한 우려를 반영한 것이라고 보도했다. 로이터통신에 따르면 기존 규정은 지난 2021년 미국 개인투자자들이 게임스톱 주가를 끌어올려...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 美 SEC, 공매도 보고 규제 완화 추진\n2. 헤지펀드, 기밀 정보 유출·해킹 우려 완화\n3. 2021년 게임스톱 사태 이후 규제 강화",
+      "link": "https://www.g-enews.com/view.php?ud=2026121321072118199a1f309431_1",
+      "source": "naver",
+      "published": "2026-12-14T03:00:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[사설] 공동현관 비번도 속속 뚫려... 안전까지 위협하는 해킹",
       "summary": "9일 오후 8시 32분쯤 해킹이 있었고, 이를 통해 일반 회원 약 16만2,000명과 휴면회원 39만3,000명의 아이디와 비밀번호, 이름과 전화번호 등 9개 항목이 유출됐다고 한다. 그중에는 선물하기로 상품을 받은 고객 1만4,000명의...",
@@ -3732,18 +3744,6 @@
       "source": "thehackernews",
       "published": "2026-12-11T03:44:25+09:00",
       "lang": "en"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. NVIDIA 제로클릭 RCE 취약점 발견\n2. 18개 이상 보안 위협, AI 악용 증가\n3. 리눅스 백도어, 안티바이러스 무력화 드라이버 등장",
-      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "thehackernews",
-      "published": "2026-12-11T03:07:02+09:00",
-      "lang": "en"
     }
   ],
   "vulnerability": [
@@ -4450,36 +4450,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-86048",
       "source": "cvefeed",
       "published": "2026-12-11T03:40:49+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-67532 - FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-      "summary": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-67532\n  \nPublished : Dec. 10, 2026, 6:30 p.m. | 20 minutes ago\n  \nDescription :FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept any claim on a token signed by a configured JWKS key. session:verify in libs/sdk/src/auth/flows/session.verify.flow.ts accepted successful transparent-mode verification, and the transparent-mode flow did not validate JWT aud. This allowed a token issued for another service using the same identity-provider key material to be replayed against the target service. A low-privileged holder of such a token could authenticate to protected MCP or HTTP routes and access resources or perform actions exposed by the affected server without the intended issuer or service audience. The issuer flaw is in @frontmcp/auth and the audience enforcement flaw is in @frontmcp/sdk. This issue is fixed in version 1.5.4.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-67532\n2. 26.12.11 오전3:30\n3. FrontMCP is a TypeScript-first framework for the M",
-      "cve_id": "CVE-2026-67532",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-67532",
-      "source": "cvefeed",
-      "published": "2026-12-11T03:30:02+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "summary": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanning sources. Interestingly, many of the sources we are seeing have no prior reports in our data. Attackers may be using \"fresh\" infrastructure for some of the scans. Others, however, are long-compromised routers and other devices that have added this exploit to their repertoire.\r",
-      "description": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanning sources. Interestingly, many of the sources we are seeing have no prior reports in our data. Attackers may be using \"fresh\" infrastructure for some of the scans. Others, however, are long-compromised routers and other devices that have added this exploit to their repertoire.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-142748\n2. SANS_ISC\n3. Yesterday, we increased our Infocon to \"yellow\" in",
-      "cve_id": "CVE-2026-142748",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33600",
-      "source": "sans_isc",
-      "published": "2026-12-11T03:27:32+09:00",
       "lang": "en"
     }
   ],
