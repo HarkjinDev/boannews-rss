@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T05:01:44.325399+09:00",
+  "fetched_at": "2026-12-14T05:31:10.356677+09:00",
   "security_news": [
     {
       "title": "[단독]‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
@@ -3720,18 +3720,6 @@
       "source": "naver",
       "published": "2026-12-11T05:42:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "유지보수망 뚫고 '몸값 흥정'까지…병원 랜섬웨어의 진화",
-      "summary": "최근에는 인공지능(AI)을 악용해 해킹 진입장벽이 낮아지면서, 유지보수 업체를 우회해 침투한 뒤 연 매출의... 먼저 해킹해 원격 접속정보를 탈취한 뒤, 이를 악용해 고객 병·의원 내부로 침투하는 전형적인 '공급망 공격...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 유지보수망 뚫고 '몸값 흥정'까지…병원 랜섬웨어의 진화 최근에는 인공지능(AI)을 악용해 \n2. 먼저 해킹해 원격 접속정보를 탈취한 뒤, 이를 악용해 고객 병·의원 내부로 침투하는 전형적",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172499&ref=naverpc",
-      "source": "naver",
-      "published": "2026-12-11T05:30:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -4348,51 +4336,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-147819",
       "source": "cvefeed",
       "published": "2026-12-11T07:21:03+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "summary": "",
-      "description": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-142748\n2. SANS_ISC\n3. 설명 없음",
-      "cve_id": "CVE-2026-142748",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33600",
-      "source": "sans_isc",
-      "published": "2026-12-11T05:25:34+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-92696 - HAProxy OpenManager: Missing authentication on agent, config, SSL, and health APIs",
-      "summary": "CVE ID :CVE-2026-92696\n  \nPublished : Dec. 10, 2026, 8:21 p.m. | 29 minutes ago\n  \nDescription :HAProxy OpenManager is a web-based platform for centrally managing and monitoring HAProxy environments. Prior to 1.8.10, sensitive routes in backend/routers/agent.py, backend/routers/health.py, backend/routers/dashboard_stats.py, backend/routers/ssl.py, and backend/routers/configuration.py do not consistently require authentication. Agent handlers treat X-API-Key as optional and continue when it is absent, while other inventory, health, and dashboard routes declare no authentication dependency. A remote unauthenticated client can retrieve HAProxy configurations and TLS private keys, enumerate agents and cluster topology, read operational metrics, register rogue agents, and spoof heartbeat state. This issue is fixed in version 1.8.10.\n  \nSeverity: 8.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-92696\n  \nPublished : Dec. 10, 2026, 8:21 p.m. | 29 minutes ago\n  \nDescription :HAProxy OpenManager is a web-based platform for centrally managing and monitoring HAProxy environments. Prior to 1.8.10, sensitive routes in backend/routers/agent.py, backend/routers/health.py, backend/routers/dashboard_stats.py, backend/routers/ssl.py, and backend/routers/configuration.py do not consistently require authentication. Agent handlers treat X-API-Key as optional and continue when it is absent, while other inventory, health, and dashboard routes declare no authentication dependency. A remote unauthenticated client can retrieve HAProxy configurations and TLS private keys, enumerate agents and cluster topology, read operational metrics, register rogue agents, and spoof heartbeat state. This issue is fixed in version 1.8.10.\n  \nSeverity: 8.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-92696\n2. 26.12.11 오전5:21\n3. HAProxy OpenManager is a web-based platform for ce",
-      "cve_id": "CVE-2026-92696",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-92696",
-      "source": "cvefeed",
-      "published": "2026-12-11T05:21:36+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-85991 - deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
-      "summary": "CVE ID :CVE-2026-85991\n  \nPublished : Dec. 10, 2026, 8:21 p.m. | 1 hour, 20 minutes ago\n  \nDescription :deja-vu is a local memory and search tool for coding-agent session histories. Prior to 0.13.0, backupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new configuration files with mode 0644, allowing other local users on multi-user Unix systems to read secrets stored in MCP environment blocks. Separately, resumeCommand, runResume, and formatResumeCommand in cmd/deja/resume.go accept transcript-controlled session identifiers without validation, allowing whitespace or shell metacharacters to add harness arguments under execution mode or alter commands printed for the user to paste. Imported synchronized records remain non-resumable, but attacker-influenced local transcript files or SQLite stores can trigger the command-construction weakness. These issues are fixed in version 0.13.0.\n  \nSeverity: 6.7 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-85991\n  \nPublished : Dec. 10, 2026, 8:21 p.m. | 1 hour, 20 minutes ago\n  \nDescription :deja-vu is a local memory and search tool for coding-agent session histories. Prior to 0.13.0, backupOnce and writeIfChanged in cmd/deja/install.go create credentials-bearing agent configuration backups and new configuration files with mode 0644, allowing other local users on multi-user Unix systems to read secrets stored in MCP environment blocks. Separately, resumeCommand, runResume, and formatResumeCommand in cmd/deja/resume.go accept transcript-controlled session identifiers without validation, allowing whitespace or shell metacharacters to add harness arguments under execution mode or alter commands printed for the user to paste. Imported synchronized records remain non-resumable, but attacker-influenced local transcript files or SQLite stores can trigger the command-construction weakness. These issues are fixed in version 0.13.0.\n  \nSeverity: 6.7 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-85991\n2. 26.12.11 오전5:21\n3. deja-vu is a local memory and search tool for codi",
-      "cve_id": "CVE-2026-85991",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85991",
-      "source": "cvefeed",
-      "published": "2026-12-11T05:21:34+09:00",
       "lang": "en"
     }
   ],
