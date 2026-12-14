@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T03:32:18.894759+09:00",
+  "fetched_at": "2026-12-15T04:02:39.253570+09:00",
   "security_news": [
     {
       "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...",
@@ -4204,6 +4204,21 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-151693 - Kiali-operator: kiali operator: potential cross-namespace privilege escalation through olm-delegated kiali crs and tenant-local serviceaccounts",
+      "summary": "CVE ID :CVE-2026-151693\n  \nPublished : 2026年12月14日 18:20 | 35 分 ago\n  \nDescription :A potential privilege-escalation flaw was identified in the Kiali Operator when namespaced Kiali custom resources are writable by namespace administrators or editors through OLM-generated aggregate roles or other delegation. The operator can create a ClusterRoleBinding to a Kiali ServiceAccount in the custom resource's namespace. In the supported anonymous-auth configuration with view-only mode disabled, the bound ClusterRole permits workload patching across namespaces. A user able to run workloads using ServiceAccounts in that namespace could obtain those permissions and act outside their namespace. This is a source-assessed finding; no exploit or cluster-based reproduction was performed.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-151693\n  \nPublished : 2026年12月14日 18:20 | 35 分 ago\n  \nDescription :A potential privilege-escalation flaw was identified in the Kiali Operator when namespaced Kiali custom resources are writable by namespace administrators or editors through OLM-generated aggregate roles or other delegation. The operator can create a ClusterRoleBinding to a Kiali ServiceAccount in the custom resource's namespace. In the supported anonymous-auth configuration with view-only mode disabled, the bound ClusterRole permits workload patching across namespaces. A user able to run workloads using ServiceAccounts in that namespace could obtain those permissions and act outside their namespace. This is a source-assessed finding; no exploit or cluster-based reproduction was performed.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-151693\n2. 26.12.15 오전3:20\n3. A potential privilege-escalation flaw was identifi",
+      "cve_id": "CVE-2026-151693",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151693",
+      "source": "cvefeed",
+      "published": "2026-12-15T03:20:14+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-148625 - Client side state key stored in every session",
       "summary": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4681,21 +4696,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-150334",
       "source": "cvefeed",
       "published": "2026-12-12T05:18:31+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.\r",
-      "description": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.\r",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. NemesIIS Exploits Using Cmd-X Headers For Command \n2. SANS_ISC\n3. We decided to move the Infocon back to \"Green\". As",
-      "cve_id": "",
-      "cvss": "",
-      "severity": "",
-      "link": "https://isc.sans.edu/diary/rss/33616",
-      "source": "sans_isc",
-      "published": "2026-12-12T03:57:58+09:00",
       "lang": "en"
     }
   ],
