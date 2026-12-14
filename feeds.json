@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T01:03:04.632033+09:00",
+  "fetched_at": "2026-12-15T01:32:53.630289+09:00",
   "security_news": [
+    {
+      "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...",
+      "summary": "가격이 조금 비싸더라도 한국이 미국산 LNG 등으로 공급처를 다변화해야 한다는 겁니다.백 교수는 사이버 공격과 개인정보 유출 같은 AI의 위험이 커지고 있다며, AI를 안전하게 활용하는 문제는 미국과 중국, 한국이...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...\n2. 가격이 조금 비싸더라도 한국이 미국산 LNG 등으로 공급처를 다변화해야 한다는 겁니다.백 ",
+      "link": "https://www.voakorea.com/a/8234805.html",
+      "source": "naver",
+      "published": "2026-12-15T00:38:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[돋을새김] AI 해킹 시대, ‘복원력’이 생존이다",
       "summary": "과거 전문지식을 갖춘 소수 해커의 은밀한 작업이던 공격이 AI와 결합하면서 ‘해킹의 대중화’ ‘해킹의 공장화’ 시대가 열린 탓이다. 이제는 전문성이 부족한 일반인도 AI를 도구 삼아 정교한 악성코드를 찍어내고...",
@@ -4462,6 +4474,21 @@
       "lang": "en"
     },
     {
+      "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "summary": "Updated FAQ information. This is an informational change only.",
+      "description": "Updated FAQ information. This is an informational change only.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-105519\n2. MSRC\n3. Updated FAQ information. This is an informational ",
+      "cve_id": "CVE-2026-105519",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "source": "msrc",
+      "published": "2026-12-13T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-76575 - Jetpack <= 16.2 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'fieldwrapperclasses' Shortcode Attribute",
       "summary": "CVE ID :CVE-2026-76575\n  \nPublished : Dec. 12, 2026, 11:26 a.m. | 1 hour, 26 minutes ago\n  \nDescription :The Jetpack – WP Security, Backup, Speed, & Growth plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'fieldwrapperclasses' Shortcode Attribute in all versions up to, and including, 16.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The wp_kses_post() sanitization applied on save is insufficient to neutralize payloads that use single quotes without angle brackets (e.g. class-breaking event-handler injections), allowing the malicious value to persist in storage and execute at render time.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-76575\n  \nPublished : Dec. 12, 2026, 11:26 a.m. | 1 hour, 26 minutes ago\n  \nDescription :The Jetpack – WP Security, Backup, Speed, & Growth plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'fieldwrapperclasses' Shortcode Attribute in all versions up to, and including, 16.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The wp_kses_post() sanitization applied on save is insufficient to neutralize payloads that use single quotes without angle brackets (e.g. class-breaking event-handler injections), allowing the malicious value to persist in storage and execute at render time.\n  \nSeverity: 6.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4729,21 +4756,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-96517",
       "source": "cvefeed",
       "published": "2026-12-12T02:20:59+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-149639 - Cross-Site Scripting in Vaadin Flow Through Forged Type Markers in JavaScript Invocation Parameters",
-      "summary": "CVE ID :CVE-2026-149639\n  \nPublished : Dec. 11, 2026, 4:15 p.m. | 36 minutes ago\n  \nDescription :Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of Element.executeJs, callJsFunction or a JsFunction capture. An application that passes a JsonNode, a Map or a bean whose keys come from data, such as a stored profile, settings or a CMS document, therefore lets whoever wrote that data send specially crafted JSON structures that the browser interprets as Flow's own. On Vaadin 25.2 and 25.3 such a structure can run script, so data stored by one user runs in the session of another user who views it. On Vaadin 25.0 and 25.1 it cannot run script, but it can make the page call its own server callbacks or reference other page elements.\n\nPlain string and number parameters are not affected. Vaadin 24 and older are not affected.\n\nUsers of affected versions should apply the following mitigation or upgrade. Releases that have fixed this issue include:\n\nProduct version\nVaadin 25.0.0 - 25.0.13\nVaadin 25.1.0 - 25.1.13\nVaadin 25.2.0 - 25.2.14\nVaadin 25.3.0 - 25.3.8\nVaadin 25.4.0-alpha1 - 25.4.0-rc4 (prereleases)\n\nMitigation\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nUpgrade to 25.3.10\nUpgrade to 25.4.0-rc5\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-149639\n  \nPublished : Dec. 11, 2026, 4:15 p.m. | 36 minutes ago\n  \nDescription :Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of Element.executeJs, callJsFunction or a JsFunction capture. An application that passes a JsonNode, a Map or a bean whose keys come from data, such as a stored profile, settings or a CMS document, therefore lets whoever wrote that data send specially crafted JSON structures that the browser interprets as Flow's own. On Vaadin 25.2 and 25.3 such a structure can run script, so data stored by one user runs in the session of another user who views it. On Vaadin 25.0 and 25.1 it cannot run script, but it can make the page call its own server callbacks or reference other page elements.\n\nPlain string and number parameters are not affected. Vaadin 24 and older are not affected.\n\nUsers of affected versions should apply the following mitigation or upgrade. Releases that have fixed this issue include:\n\nProduct version\nVaadin 25.0.0 - 25.0.13\nVaadin 25.1.0 - 25.1.13\nVaadin 25.2.0 - 25.2.14\nVaadin 25.3.0 - 25.3.8\nVaadin 25.4.0-alpha1 - 25.4.0-rc4 (prereleases)\n\nMitigation\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nNo fixed release on this line, upgrade to 25.3.10 or newer\nUpgrade to 25.3.10\nUpgrade to 25.4.0-rc5\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-149639\n2. 26.12.12 오전1:15\n3. Vaadin Flow did not prevent application data from ",
-      "cve_id": "CVE-2026-149639",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149639",
-      "source": "cvefeed",
-      "published": "2026-12-12T01:15:05+09:00",
       "lang": "en"
     }
   ],
