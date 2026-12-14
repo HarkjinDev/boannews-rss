@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T02:32:49.897378+09:00",
+  "fetched_at": "2026-12-15T03:02:41.224444+09:00",
   "security_news": [
     {
       "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...",
@@ -4200,33 +4200,24 @@
       "source": "naver",
       "published": "2026-12-12T04:31:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "북한 해커, ‘가짜 채용’ 미끼로 훔친 키보드 입력 기록 관리 서버 통...",
-      "summary": "가짜 채용 면접과 코딩 과제로 구직자 컴퓨터에 악성 프로그램을 심어온 북한 연계 해킹 조직이 자신들의... 조상진 기자가 보도합니다.미국의 사이버보안업체 아피로는 10일 보고서에서 북한 연계 해킹 조직 워터플럼이...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 북한 워터플럼, 가짜 채용으로 키보드 입력 기록 서버 탈취\n2. 구직자 컴퓨터에 악성코드 심어 정보 훔쳐\n3. 아피로, 워터플럼 공격 보고서 발표",
-      "link": "https://www.voakorea.com/a/north-korea-waterplum-fake-interview/8233979.html",
-      "source": "naver",
-      "published": "2026-12-12T02:41:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "해리 왕자·마크롱·빌 게이츠 등 개인정보 노출 의혹…英내무부 조사 ...",
-      "summary": "즈비어는 BBC 라디오4의 '투데이' 프로그램과의 인터뷰에서 보안 취약점을 이용해 정보에 접근할 수 있었으며 일부 경우에는 비자 신청을 승인하거나 거부하는 것도 가능했다며 이번 해킹이 \"전 세계 여행에 미칠 더...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 해리 왕자, 마크롱 등 유명 인사 정보 노출 의혹\n2. 보안 취약점 이용, 비자 승인/거부도 가능했던 접근\n3. 영국 내무부, 전 세계 여행에 미칠 파장 조사 중",
-      "link": "https://n.news.naver.com/mnews/article/421/0009341144?sid=104",
-      "source": "naver",
-      "published": "2026-12-12T02:35:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-148625 - Client side state key stored in every session",
+      "summary": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-148625\n2. 26.12.15 오전1:09\n3. In Eclipse Mojarra versions 2.3.3.102 through 4.0.",
+      "cve_id": "CVE-2026-148625",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148625",
+      "source": "cvefeed",
+      "published": "2026-12-15T01:09:09+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-133859 - Mutex deadlock (DoS) in Oj via unhandled EncodingError during object-mode class resolution",
       "summary": "CVE ID :CVE-2026-133859\n  \nPublished : Dec. 14, 2026, 3:52 p.m. | 21 minutes ago\n  \nDescription :In `ext/oj/intern.c`, `oj_class_intern()` acquires `class_hash.mutex` and then calls `resolve_classpath()`, which calls `rb_intern()` on the supplied class name. For a non-ASCII class name, `rb_intern()` can raise `EncodingError`. The exception unwinds out of the function while the mutex is still held — the code path skips `pthread_mutex_unlock()` — so the mutex is never released. All subsequent object-mode class resolution then blocks permanently on that mutex. Because the mutex is held while the thread holds the GVL, this can stall the entire Ruby process.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
