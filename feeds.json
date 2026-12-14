@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T03:02:41.224444+09:00",
+  "fetched_at": "2026-12-15T03:32:18.894759+09:00",
   "security_news": [
     {
       "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...",
@@ -4696,36 +4696,6 @@
       "link": "https://isc.sans.edu/diary/rss/33616",
       "source": "sans_isc",
       "published": "2026-12-12T03:57:58+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-136498 - PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions",
-      "summary": "CVE ID :CVE-2026-136498\n  \nPublished : Dec. 11, 2026, 6:23 p.m. | 23 minutes ago\n  \nDescription :PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-136498\n  \nPublished : Dec. 11, 2026, 6:23 p.m. | 23 minutes ago\n  \nDescription :PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-136498\n2. 26.12.12 오전3:23\n3. PostgreSQL Anonymizer provides SECURITY DEFINER fu",
-      "cve_id": "CVE-2026-136498",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-136498",
-      "source": "cvefeed",
-      "published": "2026-12-12T03:23:12+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-129313 - Enclave: Sidecar policy allowComposites: false can be bypassed in @enclave-vm/core",
-      "summary": "CVE ID :CVE-2026-129313\n  \nPublished : Dec. 11, 2026, 6:22 p.m. | 24 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve() in libs/core/src/sidecar/reference-resolver.ts did not check the policy and a composite handle is plain data of a known shape, a script could write an object with that shape and have the host expand it when the value was passed to a tool. At the levels that forbid composites, a script could therefore have several stored values joined into one tool argument, although the maxResolvedSize limit still applied. Applications that do not enable the sidecar are not affected. This issue is fixed in version 2.19.0.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-129313\n  \nPublished : Dec. 11, 2026, 6:22 p.m. | 24 minutes ago\n  \nDescription :Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve() in libs/core/src/sidecar/reference-resolver.ts did not check the policy and a composite handle is plain data of a known shape, a script could write an object with that shape and have the host expand it when the value was passed to a tool. At the levels that forbid composites, a script could therefore have several stored values joined into one tool argument, although the maxResolvedSize limit still applied. Applications that do not enable the sidecar are not affected. This issue is fixed in version 2.19.0.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-129313\n2. 26.12.12 오전3:22\n3. Enclave is a secure JavaScript sandbox designed fo",
-      "cve_id": "CVE-2026-129313",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-129313",
-      "source": "cvefeed",
-      "published": "2026-12-12T03:22:28+09:00",
       "lang": "en"
     }
   ],
