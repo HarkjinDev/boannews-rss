@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T02:02:52.174783+09:00",
+  "fetched_at": "2026-12-15T02:32:49.897378+09:00",
   "security_news": [
     {
       "title": "전문가들 “G20 계기로 에너지·AI 협력 넓혀야”…미한 SMR·반도체 협력...",
@@ -768,6 +768,18 @@
       "source": "naver",
       "published": "2026-12-14T16:59:00+09:00",
       "lang": "ko"
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.\n\nThe activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Attackers Exploit Critical Vite Bug to Plant Backd\n2. The activity has been found to weaponize CVE-2026-",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "thehackernews",
+      "published": "2026-12-14T16:57:25+09:00",
+      "lang": "en"
     },
     {
       "title": "스패로우, '자이텍스 글로벌 2026' 참가…중동 시장 공략 속도",
@@ -4212,21 +4224,24 @@
       "source": "naver",
       "published": "2026-12-12T02:35:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "FBI “북한 사이버 범죄자 끝까지 추적”…공개수배 24명",
-      "summary": "수배된 나머지 4명은 북한 정찰총국 산하 해킹 조직과 연계된 사이버 공격 혐의를 받고 있습니다.여기에는 금융기관 해킹과 가상화폐 탈취 등에 관여한 혐의로 2020년 체포영장이 발부된 박진혁과 전창혁, 김일 등이...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. FBI “북한 사이버 범죄자 끝까지 추적”…공개수배 24명 수배된 나머지 4명은 북한 정찰",
-      "link": "https://www.voakorea.com/a/fbi-korean-cyber-suspects/8233958.html",
-      "source": "naver",
-      "published": "2026-12-12T02:08:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-133859 - Mutex deadlock (DoS) in Oj via unhandled EncodingError during object-mode class resolution",
+      "summary": "CVE ID :CVE-2026-133859\n  \nPublished : Dec. 14, 2026, 3:52 p.m. | 21 minutes ago\n  \nDescription :In `ext/oj/intern.c`, `oj_class_intern()` acquires `class_hash.mutex` and then calls `resolve_classpath()`, which calls `rb_intern()` on the supplied class name. For a non-ASCII class name, `rb_intern()` can raise `EncodingError`. The exception unwinds out of the function while the mutex is still held — the code path skips `pthread_mutex_unlock()` — so the mutex is never released. All subsequent object-mode class resolution then blocks permanently on that mutex. Because the mutex is held while the thread holds the GVL, this can stall the entire Ruby process.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-133859\n  \nPublished : Dec. 14, 2026, 3:52 p.m. | 21 minutes ago\n  \nDescription :In `ext/oj/intern.c`, `oj_class_intern()` acquires `class_hash.mutex` and then calls `resolve_classpath()`, which calls `rb_intern()` on the supplied class name. For a non-ASCII class name, `rb_intern()` can raise `EncodingError`. The exception unwinds out of the function while the mutex is still held — the code path skips `pthread_mutex_unlock()` — so the mutex is never released. All subsequent object-mode class resolution then blocks permanently on that mutex. Because the mutex is held while the thread holds the GVL, this can stall the entire Ruby process.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-133859\n2. 26.12.15 오전12:52\n3. In `ext/oj/intern.c`, `oj_class_intern()` acquires",
+      "cve_id": "CVE-2026-133859",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-133859",
+      "source": "cvefeed",
+      "published": "2026-12-15T00:52:01+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-101030 - Apache Airflow: Incomplete redaction allowlist exposes provider-declared Connection extras via the connections API",
       "summary": "CVE ID :CVE-2026-101030\n  \nPublished : Dec. 14, 2026, 12:46 p.m. | 41 minutes ago\n  \nDescription :The Apache Airflow connections API masked secrets in Connection `extra` fields by matching field names against a fixed list, which did not cover several credential fields that providers declare as secrets (for example `kube_config`, `keytab`, `certificate`, `oauth`, `routing_key` and `write_key`). A user with permission to read connections could retrieve these credentials in cleartext through the connections API, although Airflow 3 treats connection credentials as write-only. This is a further incomplete fix for CVE-2026-25219 and CVE-2026-45192; users who upgraded for those must upgrade again. Users are advised to upgrade to apache-airflow 3.4.1 or later.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4240,6 +4255,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-101030",
       "source": "cvefeed",
       "published": "2026-12-14T21:46:22+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise.\nThe statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity maturity assessment tools, certifications, trusted service providers, secure products, insurance and banking incentives, and financial support programs.\nThe statement calls for a collaborative, whole-of-ecosystem approach that provides SMEs with practical cybersecurity resources, recognizes and rewards stronger cybersecurity practices, and promotes Secure by Design technologies. SMEs implementing cybersecurity measures may experience reputational and commercial benefits—including increased customer trust, business continuity, financial resilience, and reduced legal and regulatory exposure.\nVisit CISA’s resources for small and medium businesses.",
+      "description": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise.\nThe statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity maturity assessment tools, certifications, trusted service providers, secure products, insurance and banking incentives, and financial support programs.\nThe statement calls for a collaborative, whole-of-ecosystem approach that provides SMEs with practical cybersecurity resources, recognizes and rewards stronger cybersecurity practices, and promotes Secure by Design technologies. SMEs implementing cybersecurity measures may experience reputational and commercial benefits—including increased customer trust, business continuity, financial resilience, and reduced legal and regulatory exposure.\nVisit CISA’s resources for small and medium businesses.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. G7 Cybersecurity Working Group Statement on Streng\n2. CISA\n3. This joint statement from the Cybersecurity and In",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "source": "cisa",
+      "published": "2026-12-14T21:00:00+09:00",
       "lang": "en"
     },
     {
@@ -4705,21 +4735,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-129313",
       "source": "cvefeed",
       "published": "2026-12-12T03:22:28+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-96517 - Scap-security-guide: complianceascode/content: ansible remediation follows symlinks during recursive ownership changes in user home directories",
-      "summary": "CVE ID :CVE-2026-96517\n  \nPublished : Dec. 11, 2026, 5:20 p.m. | 43 minutes ago\n  \nDescription :A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-96517\n  \nPublished : Dec. 11, 2026, 5:20 p.m. | 43 minutes ago\n  \nDescription :A flaw was found in scap-security-guide (ComplianceAsCode/content). The Ansible remediation playbooks for the accounts_users_home_files_ownership and accounts_users_home_files_groupownership rules use ansible.builtin.file with recurse: yes but without setting follow: false. Since Ansible defaults to following symlinks, the remediation follows symbolic links in user home directories into arbitrary system directories and recursively changes file ownership. A local low priviledged attacker or user can exploit this by creating a symbolic link in their home directory pointing to a system directory such as /etc. When Ansible remediation runs as root, it follows the symlink and recursively changes ownership of all files in the target directory to the attacker, resulting in a privilege escalation.\n  \nSeverity: 7.3 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-96517\n2. 26.12.12 오전2:20\n3. A flaw was found in scap-security-guide (Complianc",
-      "cve_id": "CVE-2026-96517",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-96517",
-      "source": "cvefeed",
-      "published": "2026-12-12T02:20:59+09:00",
       "lang": "en"
     }
   ],
