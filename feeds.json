@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T22:01:05.606276+09:00",
+  "fetched_at": "2026-12-15T22:31:11.595452+09:00",
   "security_news": [
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Citrix NetScaler SVM, CVE-2026-141110 취약점 공격\n2. AI 에이전트, 6시간 내 인증 우회 설정 정보 탈취\n3. Defused Cyber, 미인증 공격으로 취약점 악용 경고",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "thehackernews",
+      "published": "2026-12-15T21:35:00+09:00",
+      "lang": "en"
+    },
     {
       "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 우려",
       "summary": "인천국제공항공사의 자회사인 인천국제공항보안의 서버가 랜섬웨어에 감염됐다. 전·현직 임직원의 개인정보 유출 가능성이 있어 회사는 피해 규모 파악에 나섰다. 15일 인천국제공항보안에 따르면 지난 10일 오후 10시께...",
@@ -5332,6 +5344,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-58221",
       "source": "cvefeed",
       "published": "2026-12-15T20:38:19+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-138232 - Apache Grails Databinding Core, Apache Grails Web Databinding, Apache Grails Controllers, Apache Grails Datamapping Validation, Grails Databinding: Denial of service via JSON numbers with a large exponent in data binding",
+      "summary": "CVE ID :CVE-2026-138232\n  \nPublished : Dec. 15, 2026, 11:12 a.m. | 31 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core, grails-web-databinding, grails-controllers and grails-datamapping-validation) from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for minutes per request, and with a few requests at once to make the application unresponsive, via a JSON request body of about 20 bytes with a number that has a large exponent, such as 1e-99999999, which data binding converted for a property of type Integer, Long or BigInteger of a command object or domain class, or for the id by which an element of a collection of domain classes or a domain class action argument is looked up, or which a scale constraint on a BigDecimal property rounded in validation. Converting or rounding such a number took time that grows faster than its exponent.\n\n\nThis issue also affects org.grails:grails-databinding from 2.3.0 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue. A number whose BigDecimal scale is beyond 1,000 either way, such as 1e-1001 or 1e1001, is then not bound and gives a type mismatch error, and no domain class instance is looked up by it.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-138232\n  \nPublished : Dec. 15, 2026, 11:12 a.m. | 31 minutes ago\n  \nDescription :Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core, grails-web-databinding, grails-controllers and grails-datamapping-validation) from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for minutes per request, and with a few requests at once to make the application unresponsive, via a JSON request body of about 20 bytes with a number that has a large exponent, such as 1e-99999999, which data binding converted for a property of type Integer, Long or BigInteger of a command object or domain class, or for the id by which an element of a collection of domain classes or a domain class action argument is looked up, or which a scale constraint on a BigDecimal property rounded in validation. Converting or rounding such a number took time that grows faster than its exponent.\n\n\nThis issue also affects org.grails:grails-databinding from 2.3.0 through 7.0.0-M3, released before Grails joined the ASF, for which no fix will be released.\n\n\n\n\nUsers are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue. A number whose BigDecimal scale is beyond 1,000 either way, such as 1e-1001 or 1e1001, is then not bound and gives a type mismatch error, and no domain class instance is looked up by it.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-138232\n2. 26.12.15 오후8:12\n3. Inefficient Algorithmic Complexity vulnerability i",
+      "cve_id": "CVE-2026-138232",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-138232",
+      "source": "cvefeed",
+      "published": "2026-12-15T20:12:40+09:00",
       "lang": "en"
     },
     {
