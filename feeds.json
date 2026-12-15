@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-15T23:03:38.115973+09:00",
+  "fetched_at": "2026-12-15T23:31:16.265436+09:00",
   "security_news": [
+    {
+      "title": "[사설]北 위협 삭제한 사이버안보전략… 북한발 해킹 급증하는데",
+      "summary": "하지만 북한 해킹 피해가 갈수록 커지면서 2024년 두 번째 발간 때 북한을 대표적인 ‘사이버 위협 행위자’... 국내 공공 분야에 대한 해킹 시도의 70∼80%가 북한 소행으로 추정되는 상황이라 안보 우려는 더 커질 수밖에...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 북한 해킹 피해 급증, 국내 공공 분야 70~80% 추정\n2. 북한발 사이버 위협 행위자 명시 누락 우려\n3. 안보 강화 위해 북한 위협 재명시 필요",
+      "link": "https://n.news.naver.com/mnews/article/020/0003770045?sid=110",
+      "source": "naver",
+      "published": "2026-12-15T23:25:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우...",
       "summary": "사진=인천국제공항보안 CI 인천국제공항공사의 자회사인 인천국제공항보안에서 랜섬웨어 감염 사고가 발생해 임직원들의 민감한 인사정보가 외부로 흘러나갔을 가능성이 제기됐다. 회사는 문제가 발생한 시스템을...",
@@ -5340,21 +5352,24 @@
       "source": "naver",
       "published": "2026-12-12T23:43:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "계단뿌셔클럽, DB 5일간 무단 접근···회원 개인정보 유출",
-      "summary": "무단 접근의 구체적인 시작·종료 시각과 사고 인지 시점, 침입 경로 및 악용된 취약점 유형, 접근 차단과 보안 강화 등 운영 측의 대응 조치도 공개 공지문에 적지 않았다. 계단뿌셔클럽 관계자는 \"소중한 개인정보를...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 계단뿌셔클럽, 5일간 DB 무단 접근\n2. 회원 개인정보 유출, 침입 경로 미공개\n3. 접근 차단 및 보안 강화 조치 중",
-      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028903",
-      "source": "naver",
-      "published": "2026-12-12T23:18:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-147416 - Io.netty/netty-buffer: netty: bytebuf string accessors read outside the buffer: tostring(int, int, charset) and getcharsequence(...) ignore capacity, readcharsequence(...) and readstring(...) ignore writerindex",
+      "summary": "CVE ID :CVE-2026-147416\n  \nPublished : Dec. 15, 2026, 1:37 p.m. | 36 minutes ago\n  \nDescription :Netty's `AbstractByteBuf.toString(int index, int length, Charset charset)` does not check `index` and `length` against the buffer's capacity. For buffers with a backing array, `ByteBufUtil.decodeString(...)` passes `array()` and `arrayOffset() + index` directly to `new String(...)`, so only the bounds of the Java array are enforced. The array of a pooled heap buffer (`PooledByteBufAllocator`) or an adaptive heap buffer (`AdaptiveByteBufAllocator`, the default in 4.2) is the whole chunk. An out-of-range index or length therefore returns bytes from neighbouring buffers instead of throwing `IndexOutOfBoundsException`, and a negative index returns bytes preceding the buffer. `getCharSequence(...)` with a charset other than US-ASCII or ISO-8859-1, and `readString(...)`, use the same code path.  Separately, `readCharSequence(int, Charset)` and `readString(int, Charset)` do not check `length` against `readableBytes()`, contrary to their Javadoc. They return the bytes between `writerIndex` and the end of the buffer, which in a pooled buffer are left over from the memory's previous use, and leave `readerIndex` greater than `writerIndex`. This also affects direct buffers.  The impact is information disclosure through an out-of-bounds read. Data belonging to other pooled buffers, such as data from other requests or connections, may be exposed and then processed, logged or echoed. No path inside Netty was found that passes a peer-controlled length to these methods without first checking it. Netty's own decoders either read through `ReplayingDecoderByteBuf`, which checks bounds, or validate the length themselves. Exposure therefore depends on application code, namely custom decoders that read a length from the wire and rely on these methods throwing `IndexOutOfBoundsException`.  Affected are users of `netty-buffer` that call `toString(int, int, Charset)`, `getCharSequence(...)`, `readCharSequence(...)` or `readString(...)` with lengths or indexes that are not validated by the application. The `toString`/`getCharSequence` issue is most relevant with pooled or adaptive heap buffers, while the `readCharSequence`/`readString` issue also applies to direct buffers. The affected versions are 4.1.0.Final and later in the 4.1 line, and 4.2.0.Final through 4.2.19.Final.  ---\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-147416\n  \nPublished : Dec. 15, 2026, 1:37 p.m. | 36 minutes ago\n  \nDescription :Netty's `AbstractByteBuf.toString(int index, int length, Charset charset)` does not check `index` and `length` against the buffer's capacity. For buffers with a backing array, `ByteBufUtil.decodeString(...)` passes `array()` and `arrayOffset() + index` directly to `new String(...)`, so only the bounds of the Java array are enforced. The array of a pooled heap buffer (`PooledByteBufAllocator`) or an adaptive heap buffer (`AdaptiveByteBufAllocator`, the default in 4.2) is the whole chunk. An out-of-range index or length therefore returns bytes from neighbouring buffers instead of throwing `IndexOutOfBoundsException`, and a negative index returns bytes preceding the buffer. `getCharSequence(...)` with a charset other than US-ASCII or ISO-8859-1, and `readString(...)`, use the same code path.  Separately, `readCharSequence(int, Charset)` and `readString(int, Charset)` do not check `length` against `readableBytes()`, contrary to their Javadoc. They return the bytes between `writerIndex` and the end of the buffer, which in a pooled buffer are left over from the memory's previous use, and leave `readerIndex` greater than `writerIndex`. This also affects direct buffers.  The impact is information disclosure through an out-of-bounds read. Data belonging to other pooled buffers, such as data from other requests or connections, may be exposed and then processed, logged or echoed. No path inside Netty was found that passes a peer-controlled length to these methods without first checking it. Netty's own decoders either read through `ReplayingDecoderByteBuf`, which checks bounds, or validate the length themselves. Exposure therefore depends on application code, namely custom decoders that read a length from the wire and rely on these methods throwing `IndexOutOfBoundsException`.  Affected are users of `netty-buffer` that call `toString(int, int, Charset)`, `getCharSequence(...)`, `readCharSequence(...)` or `readString(...)` with lengths or indexes that are not validated by the application. The `toString`/`getCharSequence` issue is most relevant with pooled or adaptive heap buffers, while the `readCharSequence`/`readString` issue also applies to direct buffers. The affected versions are 4.1.0.Final and later in the 4.1 line, and 4.2.0.Final through 4.2.19.Final.  ---\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-147416\n2. 26.12.15 오후10:37\n3. Netty's `AbstractByteBuf.toString(int index, int l",
+      "cve_id": "CVE-2026-147416",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-147416",
+      "source": "cvefeed",
+      "published": "2026-12-15T22:37:40+09:00",
+      "lang": "en"
+    },
     {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.\r",
