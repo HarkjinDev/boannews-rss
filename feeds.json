@@ -1,6 +1,54 @@
 {
-  "fetched_at": "2026-12-15T18:04:06.530179+09:00",
+  "fetched_at": "2026-12-15T18:31:39.502912+09:00",
   "security_news": [
+    {
+      "title": "레드햇, AI 기반 보안 솔루션 '라이트웰'로 미공개 취약점 1000건 이상 발...",
+      "summary": "신규 보안 취약점 1000건 이상을 발견·수정하고, 실제 운영 중인 자바(Java) 환경에 적용할 수 있는... 공통 취약점 및 노출 식별자(CVE)가 부여되지 않아 기존 취약점 정보에 의존하는 보안 스캐너로는 탐지하기...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 레드햇, AI '라이트웰'로 미공개 취약점 1000건 이상 발견\n2. 미공개 자바 취약점, CVE 미부여로 기존 스캐너 탐지 어려움\n3. AI 활용, 미인가 공격 및 운영 시스템 보안 강화 기대",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43236",
+      "source": "naver",
+      "published": "2026-12-15T18:30:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "아트박스도 뚫렸다…온라인몰 회원 4만6000명 개인정보 유출",
+      "summary": "아트박스가 운영하는 온라인 쇼핑몰에서 해킹으로 회원 약 4만6000명의 개인정보가 유출됐다. 아트박스 제공 | 서울=한스경제 김진영 기자 | 아트박스가 운영하는 온라인 쇼핑몰에서 해킹으로 회원 약 4만6000명의...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 아트박스 온라인몰 회원 4만6000명 개인정보 유출\n2. 해킹 공격으로 회원 정보 유출 발생\n3. 4만6000명 회원 정보 노출 피해",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894549",
+      "source": "naver",
+      "published": "2026-12-15T18:24:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "\"영업맨 대신 AI·보안맨\" 카드 팔던 시대 저문다… 달라진 카드사 인력...",
+      "summary": "인공지능(AI)을 활용한 업무 자동화에 이어 해킹 위험에 대응하기 위한 보안 역량 강화까지 맞물리면서... 특히 최근 금융권에서 해킹과 개인정보 유출 사고가 잇따르면서 보안 역량을 내부에 확보하려는 움직임도...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 카드사, AI 활용 자동화 및 보안 역량 강화\n2. 금융권 해킹·개인정보 유출 사고 잇따라\n3. 내부 보안 인력 확보 움직임 가속화",
+      "link": "https://n.news.naver.com/mnews/article/029/0003064679?sid=101",
+      "source": "naver",
+      "published": "2026-12-15T18:20:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "\"AI 해킹엔 수천원, 방어엔 수억원\"…보안 팬데믹 경고",
+      "summary": "AI를 활용하면 특정 사이트를 해킹하라는 명령만으로도 AI가 스스로 보안 취약점을 찾아내 실제 침투까지... 공격용 AI가 기업의 시스템을 대상으로 모의 해킹을 수행하면 방어용 AI가 이를 기존 보안 제품의 탐지 기록과...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. AI 활용 해킹, 수천 원으로 가능\n2. AI가 취약점 찾아 침투 공격\n3. AI 기반 보안으로 방어해야",
+      "link": "https://n.news.naver.com/mnews/article/001/0016501102?sid=105",
+      "source": "naver",
+      "published": "2026-12-15T18:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "두루에너아이, 2027년 비전 발표…\"에너지·AI 시대 가장 믿을 수 있는 ...",
       "summary": "사이버보안, 현장시험을 수행한다. AI 부문에서는 한국인정기구(KOLAS) 공인시험기관과 AI-TRUST... AI 보안 취약점 진단 도구 'XpecAI'와 특허 출원한 AI 기반 원자력 소프트웨어 V&V 자동화 기술을 앞세워 시장을 공략할...",
@@ -5211,6 +5259,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-149825 - TYPO3 CMS - Broken Access Control in Extbase Plugin Configuration",
+      "summary": "CVE ID :CVE-2026-149825\n  \nPublished : Dec. 15, 2026, 8:45 a.m. | 45 minutes ago\n  \nDescription :Extbase merged all FlexForm values below settings, view and persistence of a plugin content element into the plugin configuration, including keys that the FlexForm data structure does not define. Backend users with access to an Extbase plugin content element could send such values in a crafted request. This allowed them to set the Fluid template, partial and layout root paths of any Extbase plugin to a folder they control and have their own Fluid templates rendered. They could also change the persistence configuration of a plugin, which allowed them to read records from storage folders and data they have no access to. For the login plugin of EXT:felogin, the templates and sender of the password recovery mail could be changed as well. Exploiting this vulnerability requires a valid backend user account with access to an Extbase plugin content element.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-149825\n  \nPublished : Dec. 15, 2026, 8:45 a.m. | 45 minutes ago\n  \nDescription :Extbase merged all FlexForm values below settings, view and persistence of a plugin content element into the plugin configuration, including keys that the FlexForm data structure does not define. Backend users with access to an Extbase plugin content element could send such values in a crafted request. This allowed them to set the Fluid template, partial and layout root paths of any Extbase plugin to a folder they control and have their own Fluid templates rendered. They could also change the persistence configuration of a plugin, which allowed them to read records from storage folders and data they have no access to. For the login plugin of EXT:felogin, the templates and sender of the password recovery mail could be changed as well. Exploiting this vulnerability requires a valid backend user account with access to an Extbase plugin content element.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-149825\n2. 26.12.15 오후5:45\n3. Extbase merged all FlexForm values below settings,",
+      "cve_id": "CVE-2026-149825",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149825",
+      "source": "cvefeed",
+      "published": "2026-12-15T17:45:20+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-152133 - Directorist <= 8.7.3 - Unauthenticated Persistent File Upload via temp-media-upload REST Endpoint",
       "summary": "CVE ID :CVE-2026-152133\n  \nPublished : Dec. 15, 2026, 7:50 a.m. | 26 minutes ago\n  \nDescription :The Directorist plugin for WordPress, in versions up to and including 8.7.3, is missing an authorization check on the POST /wp-json/directorist/v1/temp-media-upload REST endpoint. The permission callback create_item_permissions_check only validates the wp_rest nonce and never calls current_user_can() or any directory or plan membership check. includes/asset-loader/localized_data.php exposes a wp_rest nonce (window.directorist.rest_nonce) on every Directorist-enabled frontend page, so an unauthenticated visitor can get a valid nonce and upload files. Uploads are restricted by MIME type to image, audio, video and document formats, so this is not a code-execution path. However, there is no per-user quota, rate limit or cleanup routine. Files persist at predictable public URLs under /wp-content/uploads/directorist_temp_uploads/. This allows disk exhaustion (denial of service) and hosting attacker-supplied content on the victim's domain. The default installation meets all preconditions.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
