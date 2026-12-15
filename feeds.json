@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-16T04:01:30.739587+09:00",
+  "fetched_at": "2026-12-16T04:31:55.033700+09:00",
   "security_news": [
+    {
+      "title": "AI 자율규제에서 정부 감독으로…국내 보안·AI주 영향은?",
+      "summary": "AI 모델의 성능이 고도화될수록 오작동과 악용, 개인정보 침해, 사이버 공격 등 잠재적 위험도 커질 수... AI를 활용한 사이버 공격과 정보 유출 위험이 커질수록 네트워크 보안과 위협 탐지, 데이터 보호에 대한 수요가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. AI 고도화 따른 위험 증대, 정부 감독 강화 가능성\n2. AI 악용한 사이버 공격·정보 유출 위험 증가\n3. 네트워크 보안, 위협 탐지, 데이터 보호 수요 증가",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514523",
+      "source": "naver",
+      "published": "2026-12-16T04:14:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
       "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
@@ -5332,6 +5344,21 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-152760 - Org.jgroups:jgroups: jgroups x509token shared cipher race, token replay, and case-insensitive secret comparison",
+      "summary": "CVE ID :CVE-2026-152760\n  \nPublished : Dec. 15, 2026, 6:51 p.m. | 9 minutes ago\n  \nDescription :A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-152760\n  \nPublished : Dec. 15, 2026, 6:51 p.m. | 9 minutes ago\n  \nDescription :A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.\n  \nSeverity: 7.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-152760\n2. 26.12.16 오전3:51\n3. A flaw was found in org.jgroups:jgroups. The X509T",
+      "cve_id": "CVE-2026-152760",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152760",
+      "source": "cvefeed",
+      "published": "2026-12-16T03:51:44+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-147407 - Io.netty/netty-handler: netty: trustmanager(file/inputstream) ignores openssl trusted certificate restrictions, so rejected cas become trust anchors",
       "summary": "CVE ID :CVE-2026-147407\n  \nPublished : Dec. 15, 2026, 6:17 p.m. | 17 minutes ago\n  \nDescription :Netty's PEM certificate loading does not honor the trust settings in OpenSSL `TRUSTED CERTIFICATE` blocks. `PemReader` accepts any block whose label contains `CERTIFICATE` and Base64-decodes it into one buffer holding the certificate DER followed by the OpenSSL auxiliary trust data (X509_AUX). `generateCertificate` reads only the certificate and the leftover bytes are never checked. Every parsed certificate then becomes an unconditional trust anchor. A CA that the bundle marks as rejected, or as trusted only for other purposes, is therefore treated as fully trusted.  An attacker who controls such a restricted or distrusted CA can have it issue a certificate that the application accepts. On the client side, `SslContextBuilder.forClient().trustManager(File | InputStream)` accepts server certificates chaining to that CA. On the server side, `forServer(...).trustManager(File | InputStream)` with `clientAuth(REQUIRE)` accepts client certificates chaining to it. The result is a bypass of certificate validation, which allows impersonation of servers or clients and exposes the connection to interception. The leaf certificate's own extended key usage is still checked, so the restricted CA must issue a certificate that is valid for the purpose, such as one with serverAuth or no EKU.  Users of `netty-handler` are affected when they pass a trust bundle in OpenSSL's `TRUSTED CERTIFICATE` format to `trustManager(File)` or `trustManager(InputStream)`. Examples are the `ca-bundle.trust.crt` files shipped by Fedora, RHEL and derivatives, and Amazon Linux, or the default bundle on NixOS and similar openSUSE per-CA files. Both the JDK and the OpenSSL/BoringSSL (`netty-tcnative`) SSL providers are affected, because the OpenSSL provider verifies through a JDK `X509TrustManager` built from the same parsed certificates. Bundles in the plain `CERTIFICATE` format are not affected. Affected versions are `netty-handler` up to 4.1.141.Final and 4.2.0.Final through 4.2.21.Final.  ---\n  \nSeverity: 7.4 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-147407\n  \nPublished : Dec. 15, 2026, 6:17 p.m. | 17 minutes ago\n  \nDescription :Netty's PEM certificate loading does not honor the trust settings in OpenSSL `TRUSTED CERTIFICATE` blocks. `PemReader` accepts any block whose label contains `CERTIFICATE` and Base64-decodes it into one buffer holding the certificate DER followed by the OpenSSL auxiliary trust data (X509_AUX). `generateCertificate` reads only the certificate and the leftover bytes are never checked. Every parsed certificate then becomes an unconditional trust anchor. A CA that the bundle marks as rejected, or as trusted only for other purposes, is therefore treated as fully trusted.  An attacker who controls such a restricted or distrusted CA can have it issue a certificate that the application accepts. On the client side, `SslContextBuilder.forClient().trustManager(File | InputStream)` accepts server certificates chaining to that CA. On the server side, `forServer(...).trustManager(File | InputStream)` with `clientAuth(REQUIRE)` accepts client certificates chaining to it. The result is a bypass of certificate validation, which allows impersonation of servers or clients and exposes the connection to interception. The leaf certificate's own extended key usage is still checked, so the restricted CA must issue a certificate that is valid for the purpose, such as one with serverAuth or no EKU.  Users of `netty-handler` are affected when they pass a trust bundle in OpenSSL's `TRUSTED CERTIFICATE` format to `trustManager(File)` or `trustManager(InputStream)`. Examples are the `ca-bundle.trust.crt` files shipped by Fedora, RHEL and derivatives, and Amazon Linux, or the default bundle on NixOS and similar openSUSE per-CA files. Both the JDK and the OpenSSL/BoringSSL (`netty-tcnative`) SSL providers are affected, because the OpenSSL provider verifies through a JDK `X509TrustManager` built from the same parsed certificates. Bundles in the plain `CERTIFICATE` format are not affected. Affected versions are `netty-handler` up to 4.1.141.Final and 4.2.0.Final through 4.2.21.Final.  ---\n  \nSeverity: 7.4 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -5392,6 +5419,36 @@
       "lang": "en"
     },
     {
+      "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "description": "Updated an acknowledgement. This is an informational change only.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-142720\n2. MSRC\n3. Updated an acknowledgement. This is an information",
+      "cve_id": "CVE-2026-142720",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
+      "source": "msrc",
+      "published": "2026-12-16T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "description": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-147965\n2. MSRC\n3. This CVE was assigned by Chrome. Microsoft Edge (C",
+      "cve_id": "CVE-2026-147965",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
+      "source": "msrc",
+      "published": "2026-12-16T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-152679 - XWiki Platform Wiki Application vulnerable to remote code execution via WikiManager pages",
       "summary": "CVE ID :CVE-2026-152679\n  \nPublished : Dec. 15, 2026, 3:18 p.m. | 26 minutes ago\n  \nDescription :XWiki Platform is a generic wiki platform.\n\n\n\nThree pages of WikiManager (JoinWiki, LeaveWiki and WikiActivityServiceCode) expose vulnerabilities allowing a guest user to perform remote code execution. The vulnerabilities exist since XWiki 5.3-milestone-2.\n\n\n\nThe vulnerabilities have been patched in XWiki 16.10.18, 17.10.9 and 18.4.0.\n\n\n\nIt's possible for an impacted instance to edit the impacted pages by performing the same changes as the ones provided in commits  81dc4e8 https://github.com/xwiki/xwiki-platform/commit/81dc4e862381e088a4d7744442d7a17c1de7e90e ,  56f63dc https://github.com/xwiki/xwiki-platform/commit/56f63dc26c4af81d7b8dbd6b357982ed51d6b01f  and  2d1ae1d https://github.com/xwiki/xwiki-platform/commit/2d1ae1da54a89f48026348d8dcac52f088a3a258 .\n  \nSeverity: 9.3 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-152679\n  \nPublished : Dec. 15, 2026, 3:18 p.m. | 26 minutes ago\n  \nDescription :XWiki Platform is a generic wiki platform.\n\n\n\nThree pages of WikiManager (JoinWiki, LeaveWiki and WikiActivityServiceCode) expose vulnerabilities allowing a guest user to perform remote code execution. The vulnerabilities exist since XWiki 5.3-milestone-2.\n\n\n\nThe vulnerabilities have been patched in XWiki 16.10.18, 17.10.9 and 18.4.0.\n\n\n\nIt's possible for an impacted instance to edit the impacted pages by performing the same changes as the ones provided in commits  81dc4e8 https://github.com/xwiki/xwiki-platform/commit/81dc4e862381e088a4d7744442d7a17c1de7e90e ,  56f63dc https://github.com/xwiki/xwiki-platform/commit/56f63dc26c4af81d7b8dbd6b357982ed51d6b01f  and  2d1ae1d https://github.com/xwiki/xwiki-platform/commit/2d1ae1da54a89f48026348d8dcac52f088a3a258 .\n  \nSeverity: 9.3 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -5434,6 +5491,21 @@
       "link": "https://isc.sans.edu/diary/rss/33626",
       "source": "sans_isc",
       "published": "2026-12-15T22:33:19+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability \n\n\n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\n\n\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\n\n\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\n\n\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "description": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\n\n\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability \n\n\n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\n\n\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\n\n\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\n\n\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-123903\n2. CISA\n3. CISA has added two new vulnerabilities to its Know",
+      "cve_id": "CVE-2026-123903",
+      "cvss": "",
+      "severity": "",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "cisa",
+      "published": "2026-12-15T21:00:00+09:00",
       "lang": "en"
     },
     {
