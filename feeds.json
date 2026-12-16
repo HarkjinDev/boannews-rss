@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T04:33:13.795885+09:00",
+  "fetched_at": "2026-12-17T05:03:26.916848+09:00",
   "security_news": [
     {
       "title": "구글, 사이버 보안 특화 AI 공개",
@@ -12,6 +12,18 @@
       "source": "naver",
       "published": "2026-12-17T04:28:00+09:00",
       "lang": "ko"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. New Linux 'Dirty Wrap' Exploit Lets Unprivileged U\n2. A security researcher also reported using it to es\n3. Its vulnerable code dates back to",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "thehackernews",
+      "published": "2026-12-17T04:26:51+09:00",
+      "lang": "en"
     },
     {
       "title": "미 징병 등록제 대전환… 연방정부가 자동 등록",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-14T10:59:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "나루데이타, 그레이노이즈 실시간 위협 인텔리전스로 기업 보안관제 고...",
-      "summary": "매일 새로운 고위험 보안 취약점(CVE)이 공개되는 가운데 기업 보안 담당자가 수많은 보안 경고 중 실제 공격으로 이어지는 위협을 신속하게 구분하는 것이 중요해지고 있다. 보안 전문기업 나루데이타(대표 유동균)...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 나루데이타, 그레이노이즈 실시간 위협 인텔리전스로 기업 보안관제 고...\n2. 매일 새로운 고위험 보안 취약점(CVE)이 공개되는 가운데 기업 보안 담당자가 수많은 보안\n3. 보안 전문기업 나루데이타(대표 유동균)...",
-      "link": "https://n.news.naver.com/mnews/article/030/0003496529?sid=105",
-      "source": "naver",
-      "published": "2026-12-14T10:57:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-154462 - libgit2 before 1.9.8 Heap Out-of-Bounds Write via Commit-Graph Checksum Parsing",
+      "summary": "CVE ID :CVE-2026-154462\n  \nPublished : Dec. 16, 2026, 7:22 p.m. | 23 minutes ago\n  \nDescription :libgit2 before version 1.9.8 contains a heap out-of-bounds write vulnerability in the commit-graph parser where git_commit_graph_file_parse copies git_oid_size(oid_type) bytes into a fixed 20-byte checksum buffer sized for SHA-1, allowing 12 attacker-controlled bytes to be written past the heap allocation when parsing a SHA-256 repository's commit-graph file. An attacker can craft a malicious repository with a SHA-256 object format declaration and a crafted commit-graph trailer, which triggers the overflow when a victim performs ordinary history-traversal operations like a log view or revision walk, resulting in heap memory corruption with attacker-controlled content.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-154462\n  \nPublished : Dec. 16, 2026, 7:22 p.m. | 23 minutes ago\n  \nDescription :libgit2 before version 1.9.8 contains a heap out-of-bounds write vulnerability in the commit-graph parser where git_commit_graph_file_parse copies git_oid_size(oid_type) bytes into a fixed 20-byte checksum buffer sized for SHA-1, allowing 12 attacker-controlled bytes to be written past the heap allocation when parsing a SHA-256 repository's commit-graph file. An attacker can craft a malicious repository with a SHA-256 object format declaration and a crafted commit-graph trailer, which triggers the overflow when a victim performs ordinary history-traversal operations like a log view or revision walk, resulting in heap memory corruption with attacker-controlled content.\n  \nSeverity: 7.0 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-154462\n2. 26.12.17 오전4:22\n3. libgit2 before version 1.9.8 contains a heap out-o",
+      "cve_id": "CVE-2026-154462",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154462",
+      "source": "cvefeed",
+      "published": "2026-12-17T04:22:14+09:00",
+      "lang": "en"
+    },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
       "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.\r",
