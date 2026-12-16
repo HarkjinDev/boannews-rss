@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T00:03:53.804438+09:00",
+  "fetched_at": "2026-12-17T00:31:34.742838+09:00",
   "security_news": [
     {
       "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
@@ -6003,6 +6003,36 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-110950 - In Eclipse GLSP versions 0.9.0 through 2.8.0, the",
+      "summary": "CVE ID :CVE-2026-110950\n  \nPublished : Dec. 16, 2026, 2:46 p.m. | 12 minutes ago\n  \nDescription :In Eclipse GLSP versions 0.9.0 through 2.8.0, the `GLSPServerManager` starts an embedded Jetty server on localhost with a WebSocket endpoint that drives the Eclipse IDE's diagram editor and several IDE-side action handlers. The endpoint applies no Origin check and no authentication. A per-process `APPLICATION_ID` UUID is generated and passed to the embedded browser, but is never validated on the server side. This allows a web page open in the user's regular browser to connect to the loopback WebSocket from a different origin and dispatch GLSP actions into the IDE process, including reading the full diagram model, receiving live edit events, injecting messages into the Eclipse Error Log, and writing to the OS clipboard. The random ephemeral port provides obscurity but not a security boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-110950\n  \nPublished : Dec. 16, 2026, 2:46 p.m. | 12 minutes ago\n  \nDescription :In Eclipse GLSP versions 0.9.0 through 2.8.0, the `GLSPServerManager` starts an embedded Jetty server on localhost with a WebSocket endpoint that drives the Eclipse IDE's diagram editor and several IDE-side action handlers. The endpoint applies no Origin check and no authentication. A per-process `APPLICATION_ID` UUID is generated and passed to the embedded browser, but is never validated on the server side. This allows a web page open in the user's regular browser to connect to the loopback WebSocket from a different origin and dispatch GLSP actions into the IDE process, including reading the full diagram model, receiving live edit events, injecting messages into the Eclipse Error Log, and writing to the OS clipboard. The random ephemeral port provides obscurity but not a security boundary.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-110950\n2. 26.12.16 오후11:46\n3. In Eclipse GLSP versions 0.9.0 through 2.8.0, the ",
+      "cve_id": "CVE-2026-110950",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-110950",
+      "source": "cvefeed",
+      "published": "2026-12-16T23:46:05+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-73690 - ICTBroadcast before 7.3.01 contains a PHP code inj",
+      "summary": "CVE ID :CVE-2026-73690\n  \nPublished : Dec. 16, 2026, 2:13 p.m. | 45 minutes ago\n  \nDescription :ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expected to hold numeric bitmask values, but the submitted values are joined and passed to eval() without validation. Attackers can execute code as the asterisk service user, and because the product ships a sudoers entry granting that user passwordless sudo for systemctl, asterisk and init scripts, can escalate to root.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-73690\n  \nPublished : Dec. 16, 2026, 2:13 p.m. | 45 minutes ago\n  \nDescription :ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expected to hold numeric bitmask values, but the submitted values are joined and passed to eval() without validation. Attackers can execute code as the asterisk service user, and because the product ships a sudoers entry granting that user passwordless sudo for systemctl, asterisk and init scripts, can escalate to root.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-73690\n2. 26.12.16 오후11:13\n3. ICTBroadcast before 7.3.01 contains a PHP code inj",
+      "cve_id": "CVE-2026-73690",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-73690",
+      "source": "cvefeed",
+      "published": "2026-12-16T23:13:59+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-152733 - XSS in symfony/ux-live-component via Redirects of Live Actions to javascript: URLs",
       "summary": "CVE ID :CVE-2026-152733\n  \nPublished : Dec. 16, 2026, 10:38 a.m. | 44 minutes ago\n  \nDescription :When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a URL in the Location header of a real redirect. Here, the controller does the navigation in JavaScript, so the script runs.\n\nApplications are affected when a live action redirects to a URL that a user can influence, for example return $this->redirect($this->returnUrl) with a writable or URL-bound LiveProp. In a classic controller, this is an open redirect. In a live component, an attacker can run JavaScript in the session of the user who uses the component.\n\nThe controller now follows a redirect only when its target is an HTTP or HTTPS URL, relative URLs included. Otherwise, it throws an error.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
