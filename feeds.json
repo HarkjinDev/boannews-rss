@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:33:12.840813+09:00",
+  "fetched_at": "2026-12-16T20:01:52.346707+09:00",
   "security_news": [
     {
       "title": "해킹 전담국이 온다…금감원, 부서 69개로 조직 대개편",
@@ -6003,6 +6003,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-61475 - Qemu-kvm: ui/vnc: out-of-bounds write in lossy refresh dirty bitmap at 2160p display height",
+      "summary": "CVE ID :CVE-2026-61475\n  \nPublished : Dec. 16, 2026, 10:17 a.m. | 40 minutes ago\n  \nDescription :An out-of-bounds write vulnerability was found in QEMU's VNC server. When lossy updates are enabled and the display surface height is 2160 pixels, vnc_refresh_lossy_rect() unconditionally marks a full 64-row tile of the dirty bitmap for the last partial tile row, writing past the end of the VNC_MAX_HEIGHT-sized array.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-61475\n  \nPublished : Dec. 16, 2026, 10:17 a.m. | 40 minutes ago\n  \nDescription :An out-of-bounds write vulnerability was found in QEMU's VNC server. When lossy updates are enabled and the display surface height is 2160 pixels, vnc_refresh_lossy_rect() unconditionally marks a full 64-row tile of the dirty bitmap for the last partial tile row, writing past the end of the VNC_MAX_HEIGHT-sized array.\n  \nSeverity: 6.5 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-61475\n2. 26.12.16 오후7:17\n3. An out-of-bounds write vulnerability was found in ",
+      "cve_id": "CVE-2026-61475",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-61475",
+      "source": "cvefeed",
+      "published": "2026-12-16T19:17:52+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-151803 - MarkdownWidget strips the control bytes of the tex",
       "summary": "CVE ID :CVE-2026-151803\n  \nPublished : Dec. 16, 2026, 8:55 a.m. | 55 minutes ago\n  \nDescription :MarkdownWidget strips the control bytes of the text it renders, so that the text can't send escape sequences to the terminal. But the CommonMark parser decodes HTML entities after that, and the decoded text was written as it is. An entity like \u001b then wrote an ESC byte to the terminal. This works in plain text, headings, emphasis, lists, quotes, table cells, link texts and image texts. Decimal and hexadecimal entities both work, for the C0 and C1 control characters.\n\nSome applications show Markdown they don't control, like the reply of a language model or a chat message. The author of this Markdown can then send escape sequences to the user's terminal. For example, OSC 0 changes the title of the window, and OSC 52 writes to the clipboard in the terminals that allow it.\n\nMarkdownWidget now strips the control characters of the decoded text too.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
