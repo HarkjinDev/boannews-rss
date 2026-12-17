@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-18T01:03:31.385215+09:00",
+  "fetched_at": "2026-12-18T01:33:31.057602+09:00",
   "security_news": [
+    {
+      "title": "[뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출",
+      "summary": "시스템이 해킹돼 주요 4대 시중은행 모두 유출 피해를 겪게 됐다. / 사진=연합뉴스 ◇ 우리은행 제휴시스템서 1만 4,175건…SC제일은행도 고객 236명 정보 유출  우리은행의 외부 제휴서비스 신청 시스템이 해킹돼...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출 시스템이 해킹돼 주요 \n2. / 사진=연합뉴스 ◇ 우리은행 제휴시스템서 1만 4,175건…SC제일은행도 고객 236명 ",
+      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82795",
+      "source": "naver",
+      "published": "2026-12-18T01:30:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "닷즈, OTT 계정 공유 'GBUTS' 개인정보 유출 의심",
       "summary": "회사는 차단 계정의 이메일 본인 확인 후 비밀번호 재설정과 공격자 생성 추정 계정 차단을 마쳤으며, 지난 5일부터 시행 중인 다회 로그인 실패 제한과 함께 새 기기·장소 로그인 보안을 강화했다고 밝혔다. 현재까지...",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-15T10:48:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증...",
-      "summary": "웹 개발 도구 비트(Vite)의 취약점을 악용해 개발자가 사용하던 AI 코딩 도구의 로그인 정보를 노리는 공격이 포착됐다. 보안기업 루포비스(Lupovis)는 12월 12일 오후 3시 41분(UTC) 자사 관측용 개발 서버에서 새로운...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 비트 개발 서버 해킹에 AI 코딩 도구도 표적…클로드 코드·코덱스 인증...\n2. 웹 개발 도구 비트(Vite)의 취약점을 악용해 개발자가 사용하던 AI 코딩 도구의 로그인\n3. 보안기업 루포비스(Lupovis)는 12월 12일 오후 3시 41분(UTC) 자사 관측용 ",
-      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210246",
-      "source": "naver",
-      "published": "2026-12-15T10:44:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6301,6 +6301,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-151726",
       "source": "cvefeed",
       "published": "2026-12-16T17:54:54+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+      "summary": "Information published.",
+      "description": "Information published.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-21413\n2. MSRC\n3. Information published.",
+      "cve_id": "CVE-2026-21413",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+      "source": "msrc",
+      "published": "2026-12-16T15:23:52+09:00",
       "lang": "en"
     },
     {
@@ -6856,21 +6871,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-151693",
       "source": "cvefeed",
       "published": "2026-12-15T03:20:14+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-148625 - Client side state key stored in every session",
-      "summary": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-148625\n  \nPublished : Dec. 14, 2026, 4:09 p.m. | 46 minutes ago\n  \nDescription :In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the secret key which encrypts and authenticates the view state of client side state saving is stored as an attribute of every HTTP session, including the key configured in the \"faces/ClientSideSecretKey\" env-entry. Session persistence and session replication write that attribute to disk, to a database, or over the network, depending on the servlet container configuration. Whoever can read the stored or replicated sessions obtains the key, and can then forge a view state which the application decrypts, accepts and deserializes. Depending on the classes available to the application, this allows tampering with the component state of a view, or code execution through deserialization. The same key also serves for both the encryption and the message authentication of the view state.\n\n\n\nThe affected code predates the Eclipse Foundation migration, so com.sun.faces:jsf-impl 2.x and 1.2 releases from 2016 onward contain it as well.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-148625\n2. 26.12.15 오전1:09\n3. In Eclipse Mojarra versions 2.3.3.102 through 4.0.",
-      "cve_id": "CVE-2026-148625",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-148625",
-      "source": "cvefeed",
-      "published": "2026-12-15T01:09:09+09:00",
       "lang": "en"
     }
   ],
