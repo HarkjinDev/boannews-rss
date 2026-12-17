@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:33:31.057602+09:00",
+  "fetched_at": "2026-12-18T02:02:17.823059+09:00",
   "security_news": [
     {
       "title": "[뉴스이슈&비즈] 4대 은행 다 뚫렸다…고객·직원 정보 줄줄이 유출",
@@ -6003,6 +6003,36 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-150238 - @agent-infra/mcp-server-filesystem through 1.2.29 Path Validation Bypass via Colliding Directory Prefix",
+      "summary": "CVE ID :CVE-2026-150238\n  \nPublished : Dec. 17, 2026, 3:56 p.m. | 1 hour ago\n  \nDescription :@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path separator boundary, so a sibling directory whose name begins with an allowed directory's name passes validation. For example, with --allowed-directories /home/ubuntu/folder, a read_file request for /home/ubuntu/folder_backup/test_backup.txt, or the relative path folder_backup/test_backup.txt, returns the file contents, while paths outside the shared prefix such as /home/ubuntu/another_folder are correctly denied.\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-150238\n  \nPublished : Dec. 17, 2026, 3:56 p.m. | 1 hour ago\n  \nDescription :@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path separator boundary, so a sibling directory whose name begins with an allowed directory's name passes validation. For example, with --allowed-directories /home/ubuntu/folder, a read_file request for /home/ubuntu/folder_backup/test_backup.txt, or the relative path folder_backup/test_backup.txt, returns the file contents, while paths outside the shared prefix such as /home/ubuntu/another_folder are correctly denied.\n  \nSeverity: 5.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-150238\n2. 26.12.18 오전12:56\n3. @agent-infra/mcp-server-filesystem through 1.2.29,",
+      "cve_id": "CVE-2026-150238",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-150238",
+      "source": "cvefeed",
+      "published": "2026-12-18T00:56:09+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-152737 - Temporal UI Server accepts any Host header, allowing DNS rebinding against loopback UI servers without authentication",
+      "summary": "CVE ID :CVE-2026-152737\n  \nPublished : Dec. 17, 2026, 3:26 p.m. | 1 hour, 30 minutes ago\n  \nDescription :Temporal UI Server does not validate the Host header of incoming requests, and its cross-site request forgery protection is a double-submit token whose cookie is readable by JavaScript. A web page that uses DNS rebinding to point its own hostname at a UI server's address is treated by the browser as the same origin as that server. The page can then read the token cookie and call the UI server's API.\n\n\n\nWhere the UI server listens on a loopback address without UI authentication, a malicious page visited by a user on the same machine can read workflow histories and start, signal, and terminate workflows. The development server started by temporal server start-dev in the Temporal CLI embeds the UI server this way, on 127.0.0.1:8233, by default. Where UI authentication is enabled, the rebound page does not hold the user's credentials and cannot use the API.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-152737\n  \nPublished : Dec. 17, 2026, 3:26 p.m. | 1 hour, 30 minutes ago\n  \nDescription :Temporal UI Server does not validate the Host header of incoming requests, and its cross-site request forgery protection is a double-submit token whose cookie is readable by JavaScript. A web page that uses DNS rebinding to point its own hostname at a UI server's address is treated by the browser as the same origin as that server. The page can then read the token cookie and call the UI server's API.\n\n\n\nWhere the UI server listens on a loopback address without UI authentication, a malicious page visited by a user on the same machine can read workflow histories and start, signal, and terminate workflows. The development server started by temporal server start-dev in the Temporal CLI embeds the UI server this way, on 127.0.0.1:8233, by default. Where UI authentication is enabled, the rebound page does not hold the user's credentials and cannot use the API.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-152737\n2. 26.12.18 오전12:26\n3. Temporal UI Server does not validate the Host head",
+      "cve_id": "CVE-2026-152737",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152737",
+      "source": "cvefeed",
+      "published": "2026-12-18T00:26:24+09:00",
+      "lang": "en"
+    },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
       "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]\r",
