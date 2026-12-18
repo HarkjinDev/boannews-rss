@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-19T04:02:41.428460+09:00",
+  "fetched_at": "2026-12-19T04:32:37.236688+09:00",
   "security_news": [
+    {
+      "title": "명지병원, 모바일 프로그램서 '환자 검사목록' 등 개인정보 유출",
+      "summary": "명지병원은 재발 방지를 위해 외부 연계 시스템 전반의 보안을 재점검하고 접근통제와 모니터링을 강화할 방침이다. 병원 측은 \"환자분의 정보를 지키는 일 또한 진료와 같은 무게의 책임으로 여기며, 보내 주신 신뢰를...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 명지병원, 모바일 프로그램서 '환자 검사목록' 등 개인정보 유출 명지병원은 재발 방지를 위\n2. 병원 측은 \"환자분의 정보를 지키는 일 또한 진료와 같은 무게의 책임으로 여기며, 보내 주",
+      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42350",
+      "source": "naver",
+      "published": "2026-12-19T04:18:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-16T13:28:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부...",
-      "summary": "홈페이지의 상품 후기와 별점 기능을 맡은 요트포(Yotpo)가 해킹당한 탓이다. 반스앤노블은 14일(현지시각)... 15일까지 자신들의 소행이라고 주장한 해킹 조직도 없었다. 요트포 공지에 따르면 요트포는 10일 자사...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부... 홈페이지의 상\n2. 반스앤노블은 14일(현지시각)... 15일까지 자신들의 소행이라고 주장한 해킹 조직도 없었\n3. 요트포 공지에 따르면 요트포는 10일 자사...",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148034",
-      "source": "naver",
-      "published": "2026-12-16T13:28:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-132558 - Temporal Server authorizes the OperatorService ope",
+      "summary": "CVE ID :CVE-2026-132558\n  \nPublished : Dec. 18, 2026, 6:18 p.m. | 43 minutes ago\n  \nDescription :Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the request namespace, but with Elasticsearch visibility these operations change the custom search attribute definitions that every namespace on the visibility index reads. An authenticated caller who holds the administrator role in one namespace can therefore add or remove custom search attributes for every namespace in the cluster. Removing an attribute that another namespace uses makes the server reject that namespace's Workflow starts, signal-with-start requests, and schedules that set the attribute, fail its Workflow tasks that upsert the attribute until an operator re-adds it, and reject visibility queries that reference it. Adding an attribute can claim a name and type that another namespace needs. Re-adding a removed attribute with its original type restores service, and no indexed data is lost. AddSearchAttributes is affected when Elasticsearch is the primary or secondary visibility store, and RemoveSearchAttributes when Elasticsearch is the primary visibility store. Deployments that use only SQL visibility are not affected, because those operations change only the request namespace.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-132558\n  \nPublished : Dec. 18, 2026, 6:18 p.m. | 43 minutes ago\n  \nDescription :Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the request namespace, but with Elasticsearch visibility these operations change the custom search attribute definitions that every namespace on the visibility index reads. An authenticated caller who holds the administrator role in one namespace can therefore add or remove custom search attributes for every namespace in the cluster. Removing an attribute that another namespace uses makes the server reject that namespace's Workflow starts, signal-with-start requests, and schedules that set the attribute, fail its Workflow tasks that upsert the attribute until an operator re-adds it, and reject visibility queries that reference it. Adding an attribute can claim a name and type that another namespace needs. Re-adding a removed attribute with its original type restores service, and no indexed data is lost. AddSearchAttributes is affected when Elasticsearch is the primary or secondary visibility store, and RemoveSearchAttributes when Elasticsearch is the primary visibility store. Deployments that use only SQL visibility are not affected, because those operations change only the request namespace.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-132558\n2. 26.12.19 오전3:18\n3. Temporal Server authorizes the OperatorService ope",
+      "cve_id": "CVE-2026-132558",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-132558",
+      "source": "cvefeed",
+      "published": "2026-12-19T03:18:48+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-124707 - Cross-Site Scripting in Client Template Decoding in Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC",
       "summary": "CVE ID :CVE-2026-124707\n  \nPublished : Dec. 18, 2026, 4:18 p.m. | 24 minutes ago\n  \nDescription :In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, client template processing can HTML-decode previously encoded content. Affected paths include ToClientTemplate() and Grid client template settings. In an application that incorporates attacker-controlled values into affected templates, an attacker with permission to supply those values can cause encoded content to become active markup. When another user renders the affected content, JavaScript can execute in that user's browser in the application's origin, potentially compromising data accessible to that user.\n  \nSeverity: 5.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
