@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-19T04:32:37.236688+09:00",
+  "fetched_at": "2026-12-19T05:02:37.529325+09:00",
   "security_news": [
+    {
+      "title": "한국수자원공사, 관리 전산시스템 3곳 정보 유출로 1만6,602명 노출",
+      "summary": "사이버안전센터, 외부 전문가 등과 긴밀히 협력하고 있다. 인터넷 서비스 전반의 접속 경로와 공격 방식을 면밀히 점검하며, AI 기반 신종 해킹에도 대응할 수 있도록 정보서비스와 보안체계를 강화할 계획이다.",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 한국수자원공사, 관리 전산시스템 3곳 정보 유출로 1만6,602명 노출 사이버안전센터, 외\n2. 인터넷 서비스 전반의 접속 경로와 공격 방식을 면밀히 점검하며, AI 기반 신종 해킹에도 ",
+      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42353",
+      "source": "naver",
+      "published": "2026-12-19T04:36:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "명지병원, 모바일 프로그램서 '환자 검사목록' 등 개인정보 유출",
       "summary": "명지병원은 재발 방지를 위해 외부 연계 시스템 전반의 보안을 재점검하고 접근통제와 모니터링을 강화할 방침이다. 병원 측은 \"환자분의 정보를 지키는 일 또한 진료와 같은 무게의 책임으로 여기며, 보내 주신 신뢰를...",
@@ -5988,21 +6000,24 @@
       "source": "naver",
       "published": "2026-12-16T13:30:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "ETF계 '베스티' 떴다…'TIGER 글로벌AI사이버보안' 나홀로 역주행",
-      "summary": "국내에서도 금융회사와 주요 기업의 해킹 사고가 잇따르면서 관련 산업에 대한 투자자의 관심이 높아지고 있다. 그러나 국내 ETF 시장에서는 이 같은 흐름을 반영한 상품을 찾아보기 어렵다. 그동안 국내...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI사이버보안 ETF, 국내 금융·기업 해킹 잇따르며 관심↑\n2. (이하 내용에 구체적인 공격 방식, 유출 내용, CVE 번호, 수치, 고유명사 정보 부족)\n3. (이하 내용에 구체적인 영향 범위, 조치 사항 정보 부족)",
-      "link": "https://www.newspim.com/news/view/20261216000342",
-      "source": "naver",
-      "published": "2026-12-16T13:28:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-149359 - The request decoding engine of WAAP Gateway, appli",
+      "summary": "CVE ID :CVE-2026-149359\n  \nPublished : Dec. 18, 2026, 7:17 p.m. | 28 minutes ago\n  \nDescription :The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-149359\n  \nPublished : Dec. 18, 2026, 7:17 p.m. | 28 minutes ago\n  \nDescription :The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-149359\n2. 26.12.19 오전4:17\n3. The request decoding engine of WAAP Gateway, appli",
+      "cve_id": "CVE-2026-149359",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-149359",
+      "source": "cvefeed",
+      "published": "2026-12-19T04:17:54+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-132558 - Temporal Server authorizes the OperatorService ope",
       "summary": "CVE ID :CVE-2026-132558\n  \nPublished : Dec. 18, 2026, 6:18 p.m. | 43 minutes ago\n  \nDescription :Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the request namespace, but with Elasticsearch visibility these operations change the custom search attribute definitions that every namespace on the visibility index reads. An authenticated caller who holds the administrator role in one namespace can therefore add or remove custom search attributes for every namespace in the cluster. Removing an attribute that another namespace uses makes the server reject that namespace's Workflow starts, signal-with-start requests, and schedules that set the attribute, fail its Workflow tasks that upsert the attribute until an operator re-adds it, and reject visibility queries that reference it. Adding an attribute can claim a name and type that another namespace needs. Re-adding a removed attribute with its original type restores service, and no indexed data is lost. AddSearchAttributes is affected when Elasticsearch is the primary or secondary visibility store, and RemoveSearchAttributes when Elasticsearch is the primary visibility store. Deployments that use only SQL visibility are not affected, because those operations change only the request namespace.\n  \nSeverity: 2.1 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
