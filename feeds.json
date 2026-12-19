@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:31:54.024737+09:00",
+  "fetched_at": "2026-12-19T20:01:38.612841+09:00",
   "security_news": [
     {
       "title": "해킹 피해 방치하는 국가, 국민 재산권 보호 의무 다해야",
@@ -5952,18 +5952,6 @@
       "source": "securityweek",
       "published": "2026-12-16T20:18:31+09:00",
       "lang": "en"
-    },
-    {
-      "title": "[집중인터뷰] ‘온통대전’ 결제 대행사 해킹…유출 파장과 대책은?",
-      "summary": "세종로컬푸드의 해킹 정황에 이어 온통대전 운영 시스템에서도 비정상적인 접근이 확인됐는데요. 최근 개인정보 유출과 같은 보안 사고가 반복되는 이유는 뭐라고 보십니까? [앵커] 이번에 해킹당한 업체는 온통대전의...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [집중인터뷰] ‘온통대전’ 결제 대행사 해킹…유출 파장과 대책은?\n2. 세종로컬푸드의 해킹 정황에 이어 온통대전 운영 시스템에서도 비정상적인 접근이 확인됐는데요.\n3. 최근 개인정보 유출과 같은 보안 사고가 반복되는 이유는 뭐라고 보십니까?",
-      "link": "https://n.news.naver.com/mnews/article/056/0012314655?sid=105",
-      "source": "naver",
-      "published": "2026-12-16T20:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6655,21 +6643,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-73690",
       "source": "cvefeed",
       "published": "2026-12-16T23:13:59+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-152733 - XSS in symfony/ux-live-component via Redirects of Live Actions to javascript: URLs",
-      "summary": "CVE ID :CVE-2026-152733\n  \nPublished : Dec. 16, 2026, 10:38 a.m. | 44 minutes ago\n  \nDescription :When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a URL in the Location header of a real redirect. Here, the controller does the navigation in JavaScript, so the script runs.\n\nApplications are affected when a live action redirects to a URL that a user can influence, for example return $this->redirect($this->returnUrl) with a writable or URL-bound LiveProp. In a classic controller, this is an open redirect. In a live component, an attacker can run JavaScript in the session of the user who uses the component.\n\nThe controller now follows a redirect only when its target is an HTTP or HTTPS URL, relative URLs included. Otherwise, it throws an error.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-152733\n  \nPublished : Dec. 16, 2026, 10:38 a.m. | 44 minutes ago\n  \nDescription :When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a URL in the Location header of a real redirect. Here, the controller does the navigation in JavaScript, so the script runs.\n\nApplications are affected when a live action redirects to a URL that a user can influence, for example return $this->redirect($this->returnUrl) with a writable or URL-bound LiveProp. In a classic controller, this is an open redirect. In a live component, an attacker can run JavaScript in the session of the user who uses the component.\n\nThe controller now follows a redirect only when its target is an HTTP or HTTPS URL, relative URLs included. Otherwise, it throws an error.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.\n  \nSeverity: 2.3 | LOW\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-152733\n2. 26.12.16 오후7:38\n3. When a LiveAction or a LiveListener returns a redi",
-      "cve_id": "CVE-2026-152733",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-152733",
-      "source": "cvefeed",
-      "published": "2026-12-16T19:38:08+09:00",
       "lang": "en"
     }
   ],
