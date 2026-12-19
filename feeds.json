@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:01:54.886504+09:00",
+  "fetched_at": "2026-12-19T18:31:36.687952+09:00",
   "security_news": [
     {
       "title": "사고 부인 이틀 만에... 캐나다 앨버타주 정부, 주민 개인정보 노출 인...",
@@ -6016,6 +6016,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-118130",
       "source": "cvefeed",
       "published": "2026-12-19T17:25:40+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-111954 - upload reader failed redirect UAF",
+      "summary": "CVE ID :CVE-2026-111954\n  \nPublished : Dec. 19, 2026, 8:07 a.m. | 1 hour, 3 minutes ago\n  \nDescription :When resetting the request state between two requests, the function does not\nproperly clear the pending rewind flag, which leaves an outdated client reader\nstack attached to the session handle.\n\nIf a redirected request fails because of for example an invalid URL, the\norphaned stack persists into subsequent transfers instead of being\nreinitialized or freed.\n\nWhen a subsequent non-HTTP protocol transfer reuses the same handle, it might\nread already freed memory.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-111954\n  \nPublished : Dec. 19, 2026, 8:07 a.m. | 1 hour, 3 minutes ago\n  \nDescription :When resetting the request state between two requests, the function does not\nproperly clear the pending rewind flag, which leaves an outdated client reader\nstack attached to the session handle.\n\nIf a redirected request fails because of for example an invalid URL, the\norphaned stack persists into subsequent transfers instead of being\nreinitialized or freed.\n\nWhen a subsequent non-HTTP protocol transfer reuses the same handle, it might\nread already freed memory.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-111954\n2. 26.12.19 오후5:07\n3. When resetting the request state between two reque",
+      "cve_id": "CVE-2026-111954",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-111954",
+      "source": "cvefeed",
+      "published": "2026-12-19T17:07:44+09:00",
       "lang": "en"
     },
     {
