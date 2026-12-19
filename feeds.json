@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-19T09:32:56.116322+09:00",
+  "fetched_at": "2026-12-19T10:02:42.422257+09:00",
   "security_news": [
+    {
+      "title": "아이오타(IOTA) EVM, 해킹 두 건 뒤 내년 1월 31일 문 닫는다…출금만 재...",
+      "summary": "지난 5~6일 두 건의 해킹으로 31만 달러 넘는 자금이 유출된 뒤 내린 결정이다. 재단은 18일 출금만 되는 상태로 다시 열었다. 아이오타 EVM은 6일 오후 9시37분(세계협정시) 블록 13,188,629에서 멈췄다가 18일 같은...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 아이오타(IOTA) EVM, 해킹 두 건 뒤 내년 1월 31일 문 닫는다…출금만 재...\n2. 지난 5~6일 두 건의 해킹으로 31만 달러 넘는 자금이 유출된 뒤 내린 결정이다.\n3. 재단은 18일 출금만 되는 상태로 다시 열었다.",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=853151",
+      "source": "naver",
+      "published": "2026-12-19T09:50:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "이직 면접서 코딩 과제 풀었더니…北에 8.5조 털린 바이낸스",
       "summary": "63억달러(약 8조 5000억원) 규모의 가상화폐 해킹은 이렇게 시작됐다. 18일(현지시간) 블룸버그통신은 수사당국 등 소식통을 인용해 북한 정찰총국 소속 해킹조직 ‘트레이더트레이터’가 바이낸스 직원에게 접근하기...",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-16T15:19:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "항만 산업 덮친 '해킹' 공포…부품 국산화, 해결책 될까",
-      "summary": "항만장비 경쟁력 확보 방안 토론회 '중국산' 장비 과반…정보 유출 우려↑ \"국산 장비 육성\"…세제 지원 등 필요성 [더팩트 | 박성호 기자] 최근 사이버 보안 문제가 전 세계를 뒤흔드는 가운데 국내 스마트 항만 산업을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 항만 산업 덮친 '해킹' 공포…부품 국산화, 해결책 될까 항만장비 경쟁력 확보 방안 토론회",
-      "link": "https://n.news.naver.com/mnews/article/629/0000562328?sid=101",
-      "source": "naver",
-      "published": "2026-12-16T15:16:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6766,21 +6766,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-84459",
       "source": "cvefeed",
       "published": "2026-12-16T11:18:46+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-84996 - @across-protocol/sdk: Forged Solana CPI events allow phantom deposits/fills (missing Anchor event discriminator check)",
-      "summary": "CVE ID :CVE-2026-84996\n  \nPublished : Dec. 16, 2026, 12:35 a.m. | 44 minutes ago\n  \nDescription :Across is a system that quickly moves tokens across chains, and @across-protocol/sdk contains shareable code and libraries for Across. Starting in version 4.2.0 and prior to version 4.4.13, `SvmCpiEventsClient.processEventFromTx` decoded any inner instruction to the SVM SpokePool program whose sole account was the program's `__event_authority` PDA as an emitted Anchor CPI event — slicing off the first 8 bytes and Borsh-decoding the remainder. It never checked the 8-byte Anchor CPI event discriminator (`e445a52e51cb9a1d`) that prefixes a genuine `emit_cpi!` self-invocation. Because that check was missing, an attacker could forge `FundsDeposited` / `FilledRelay` events without escrowing any funds. By deploying a wrapper program\nthat CPIs into the read-only `GetUnsafeDepositId` instruction — passing the event authority as the sole account and appending an attacker-crafted event payload after the instruction args — the wrapper produced an inner instruction that satisfied the client's `(program + event authority)` check. The client then decoded the crafted bytes as a real deposit. Any consumer of this SDK that indexes SVM SpokePool events (indexers, relayers) is affected. The issue is fixed in `@across-protocol/sdk` 4.4.13. The client now requires the 8-byte Anchor event discriminator prefix before decoding an inner instruction as an event. No known workarounds are available. Operators running affected versions should treat SVM deposit/fill events as untrusted until upgraded.\n\n### References\n- Fix commit: https://github.com/across-protocol/sdk/commit/2e2f9d9d1f9efdd48866bd04e27efadedc548142\n- PR: https://github.com/across-protocol/sdk/pull/1486\n- Affected component: `src/arch/svm/eventsClient.ts` (`SvmCpiEventsClient.processEventFromTx`)\n- Mainnet SVM SpokePool program: `DLv3NggMiSaef97YCkew5xKUHDh13tVGZ7tydt3ZeAru`\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-84996\n  \nPublished : Dec. 16, 2026, 12:35 a.m. | 44 minutes ago\n  \nDescription :Across is a system that quickly moves tokens across chains, and @across-protocol/sdk contains shareable code and libraries for Across. Starting in version 4.2.0 and prior to version 4.4.13, `SvmCpiEventsClient.processEventFromTx` decoded any inner instruction to the SVM SpokePool program whose sole account was the program's `__event_authority` PDA as an emitted Anchor CPI event — slicing off the first 8 bytes and Borsh-decoding the remainder. It never checked the 8-byte Anchor CPI event discriminator (`e445a52e51cb9a1d`) that prefixes a genuine `emit_cpi!` self-invocation. Because that check was missing, an attacker could forge `FundsDeposited` / `FilledRelay` events without escrowing any funds. By deploying a wrapper program\nthat CPIs into the read-only `GetUnsafeDepositId` instruction — passing the event authority as the sole account and appending an attacker-crafted event payload after the instruction args — the wrapper produced an inner instruction that satisfied the client's `(program + event authority)` check. The client then decoded the crafted bytes as a real deposit. Any consumer of this SDK that indexes SVM SpokePool events (indexers, relayers) is affected. The issue is fixed in `@across-protocol/sdk` 4.4.13. The client now requires the 8-byte Anchor event discriminator prefix before decoding an inner instruction as an event. No known workarounds are available. Operators running affected versions should treat SVM deposit/fill events as untrusted until upgraded.\n\n### References\n- Fix commit: https://github.com/across-protocol/sdk/commit/2e2f9d9d1f9efdd48866bd04e27efadedc548142\n- PR: https://github.com/across-protocol/sdk/pull/1486\n- Affected component: `src/arch/svm/eventsClient.ts` (`SvmCpiEventsClient.processEventFromTx`)\n- Mainnet SVM SpokePool program: `DLv3NggMiSaef97YCkew5xKUHDh13tVGZ7tydt3ZeAru`\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-84996\n2. 26.12.16 오전9:35\n3. Across is a system that quickly moves tokens acros",
-      "cve_id": "CVE-2026-84996",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-84996",
-      "source": "cvefeed",
-      "published": "2026-12-16T09:35:51+09:00",
       "lang": "en"
     }
   ],
