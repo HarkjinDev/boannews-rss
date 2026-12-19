@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-20T01:31:20.739139+09:00",
+  "fetched_at": "2026-12-20T02:01:48.771839+09:00",
   "security_news": [
+    {
+      "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제정보·복구 문구...",
+      "summary": "Trezor는 2022년 Mailchimp 침해와 2024년 고객지원 포털 해킹(최대 6만 6,000명 위험)을 겪었다. Bitkey는 12월 배송 파트너 유출의 영향을 받았다.Trezor는 12월 14일에도 물류 파트너 Skladon 해킹으로 고객 11만 4,133명이 영향을...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 레저, 2024년 고객지원 포털 해킹으로 6만 6천명 위험\n2. 물류 파트너 Skladon 해킹으로 11만 4,133명 영향\n3. Mailchimp 침해, 고객 정보 일부 유출 의혹",
+      "link": "https://www.wikitree.co.kr/articles/1184705",
+      "source": "naver",
+      "published": "2026-12-20T01:30:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "엠비디 주간 71.92% 상승…바이오·정보보안주 강세",
       "summary": "자동차 사이버보안 전문기업인 23위 페스카로는 7천580원에서 1만550원으로 39.18% 상승했다. 18일에는 29.... 주 후반에는 정부의 사이버보안 및 개인정보보호 종합대책 발표도 투자심리에 영향을 미친 것으로...",
@@ -5796,21 +5808,24 @@
       "source": "naver",
       "published": "2026-12-17T02:10:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. Germany Sends Security Alerts to Keenadu-Infected \n2. The agency said it sends commands to the malware i",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "thehackernews",
-      "published": "2026-12-17T02:00:55+09:00",
-      "lang": "en"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-85472 - Quay: quay: second-order ssrf and credential disclosure via www-authenticate realm follow",
+      "summary": "CVE ID :CVE-2026-85472\n  \nPublished : Dec. 19, 2026, 4:43 p.m. | 17 minutes ago\n  \nDescription :A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.\n  \nSeverity: 8.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-85472\n  \nPublished : Dec. 19, 2026, 4:43 p.m. | 17 minutes ago\n  \nDescription :A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.\n  \nSeverity: 8.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-85472\n2. 26.12.20 오전1:43\n3. A flaw was found in Quay. The proxy-cache client a",
+      "cve_id": "CVE-2026-85472",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-85472",
+      "source": "cvefeed",
+      "published": "2026-12-20T01:43:10+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-151203 - JS-view widget assets are served as HTML on the Livebook origin, so a widget can escape its cross-origin iframe",
       "summary": "CVE ID :CVE-2026-151203\n  \nPublished : Dec. 19, 2026, 1:43 p.m. | 1 hour, 16 minutes ago\n  \nDescription :Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.\n  \nSeverity: 8.9 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
