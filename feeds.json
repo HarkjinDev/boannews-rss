@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-20T00:01:59.969532+09:00",
+  "fetched_at": "2026-12-20T00:31:43.813417+09:00",
   "security_news": [
+    {
+      "title": "엠비디 주간 71.92% 상승…바이오·정보보안주 강세",
+      "summary": "자동차 사이버보안 전문기업인 23위 페스카로는 7천580원에서 1만550원으로 39.18% 상승했다. 18일에는 29.... 주 후반에는 정부의 사이버보안 및 개인정보보호 종합대책 발표도 투자심리에 영향을 미친 것으로...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 엠비디 주가 71.92% 상승, 페스카로 39.18%↑\n2. 정부, 사이버보안·개인정보보호 대책 발표\n3. 바이오·정보보안주 투자 심리 자극",
+      "link": "http://www.kjdaily.com/article.php?aid=1797692776695832276",
+      "source": "naver",
+      "published": "2026-12-20T00:08:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "호주 유통업계 해킹 비상…케이마트 고객정보 노출·알디 내부 시스템 ...",
       "summary": "사진=케이마트와 알디 CI 호주 대형 유통기업 케이마트와 알디가 크리스마스 쇼핑 성수기를 앞두고 잇따라 사이버 보안 사고에 휘말렸다. 고객 개인정보가 외부에 노출되고 일부 공급업체 관련 전산 시스템에서도 문제가...",
@@ -5832,21 +5844,24 @@
       "source": "naver",
       "published": "2026-12-17T00:40:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. New Pendlock Rust Backdoor Runs Only on Attacker-A\n2. The backdoor, according to Bitdefender, has been d\n3. The malware was first detected in October 2026.",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "thehackernews",
-      "published": "2026-12-17T00:16:11+09:00",
-      "lang": "en"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-151203 - JS-view widget assets are served as HTML on the Livebook origin, so a widget can escape its cross-origin iframe",
+      "summary": "CVE ID :CVE-2026-151203\n  \nPublished : Dec. 19, 2026, 1:43 p.m. | 1 hour, 16 minutes ago\n  \nDescription :Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.\n  \nSeverity: 8.9 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-151203\n  \nPublished : Dec. 19, 2026, 1:43 p.m. | 1 hour, 16 minutes ago\n  \nDescription :Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.\n  \nSeverity: 8.9 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-151203\n2. 26.12.19 오후10:43\n3. Summary Anyone who can get a Livebook user to open",
+      "cve_id": "CVE-2026-151203",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151203",
+      "source": "cvefeed",
+      "published": "2026-12-19T22:43:48+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-118130 - Gravity Forms <= 3.2.2 - Unauthenticated Arbitrary File Upload via File Upload Field Extension Bypass",
       "summary": "CVE ID :CVE-2026-118130\n  \nPublished : Dec. 19, 2026, 8:25 a.m. | 27 minutes ago\n  \nDescription :The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered, the deny-list is checked against the raw filename while the stored name derives from sanitize_file_name producing a mismatch, and configuring an allow-list disables MIME content checks entirely. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. Successful exploitation requires three non-default conditions to coincide: an administrator must have introduced an empty segment in the File Upload field's Allowed Extensions list (e.g. via a trailing or duplicate comma), the form must contain a File Upload field whose validation is bypassable (hidden, administrative, hidden-by-conditional-logic, or on a later page), and the server must not enforce an .htaccess-based PHP execution block (nginx, Apache with AllowOverride None, or any install where the uploads-root .htaccess was never written).\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
