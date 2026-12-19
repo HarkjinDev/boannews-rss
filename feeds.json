@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T03:01:37.047134+09:00",
+  "fetched_at": "2026-12-20T03:31:31.870799+09:00",
   "security_news": [
     {
       "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제정보·복구 문구...",
@@ -6424,21 +6424,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-154462",
       "source": "cvefeed",
       "published": "2026-12-17T04:22:14+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-59719 - ## Summary\n\nThe vLLM multimodal image loader can e",
-      "summary": "CVE ID :CVE-2026-59719\n  \nPublished : Dec. 16, 2026, 6:30 p.m. | 51 minutes ago\n  \nDescription :## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies.\n\n## Impact\n\nExhausting host memory can terminate the API worker and interrupt service for other requests.\n\n## Affected versions\n\nThis affects `vllm` versions `< 0.25.0`. The first fixed release is `0.25.0`.\n\n## Remediation\n\nThe image loader now checks the declared width and height against `VLLM_MAX_IMAGE_PIXELS` before normalization and pixel decoding. Keep a finite pixel limit enabled on deployments that accept untrusted images.\n\nA fix for this was introduced in https://github.com/vllm-project/vllm/pull/47010.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-59719\n  \nPublished : Dec. 16, 2026, 6:30 p.m. | 51 minutes ago\n  \nDescription :## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies.\n\n## Impact\n\nExhausting host memory can terminate the API worker and interrupt service for other requests.\n\n## Affected versions\n\nThis affects `vllm` versions `< 0.25.0`. The first fixed release is `0.25.0`.\n\n## Remediation\n\nThe image loader now checks the declared width and height against `VLLM_MAX_IMAGE_PIXELS` before normalization and pixel decoding. Keep a finite pixel limit enabled on deployments that accept untrusted images.\n\nA fix for this was introduced in https://github.com/vllm-project/vllm/pull/47010.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-59719\n2. 26.12.17 오전3:30\n3. ## Summary The vLLM multimodal image loader can ex",
-      "cve_id": "CVE-2026-59719",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-59719",
-      "source": "cvefeed",
-      "published": "2026-12-17T03:30:48+09:00",
       "lang": "en"
     }
   ],
