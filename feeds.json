@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T10:02:42.422257+09:00",
+  "fetched_at": "2026-12-19T10:31:31.940111+09:00",
   "security_news": [
     {
       "title": "아이오타(IOTA) EVM, 해킹 두 건 뒤 내년 1월 31일 문 닫는다…출금만 재...",
@@ -6019,6 +6019,36 @@
       "lang": "en"
     },
     {
+      "title": "CVE-2026-155382 - Tapflow is a self-hosted platform for streaming iO",
+      "summary": "CVE ID :CVE-2026-155382\n  \nPublished : Dec. 18, 2026, 11:59 p.m. | 1 hour ago\n  \nDescription :Tapflow is a self-hosted platform for streaming iOS and Android simulators. In versions up to and including 0.26.1, the relay's serveStatic handler joins an unnormalized request path to the dashboard directory without verifying that the resolved path remains inside that directory. An unauthenticated client who can reach the relay can read files available to its process, including the database and persisted JWT secret, which can enable account impersonation and token creation. Version 0.27.0 fixes the issue.\n  \nSeverity: 9.8 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-155382\n  \nPublished : Dec. 18, 2026, 11:59 p.m. | 1 hour ago\n  \nDescription :Tapflow is a self-hosted platform for streaming iOS and Android simulators. In versions up to and including 0.26.1, the relay's serveStatic handler joins an unnormalized request path to the dashboard directory without verifying that the resolved path remains inside that directory. An unauthenticated client who can reach the relay can read files available to its process, including the database and persisted JWT secret, which can enable account impersonation and token creation. Version 0.27.0 fixes the issue.\n  \nSeverity: 9.8 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-155382\n2. 26.12.19 오전8:59\n3. Tapflow is a self-hosted platform for streaming iO",
+      "cve_id": "CVE-2026-155382",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-155382",
+      "source": "cvefeed",
+      "published": "2026-12-19T08:59:18+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-34583 - The `blacklistedAddresses` array does not include",
+      "summary": "CVE ID :CVE-2026-34583\n  \nPublished : Dec. 18, 2026, 11:13 p.m. | 1 hour, 46 minutes ago\n  \nDescription :The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges\n\n* `0.0.0.0/8`\n* `100.64.0.0/10` (Carrier-Grade NAT)\n* `192.0.0.0/24`\n* `192.0.2.0/24` (TEST-NET-1)\n* `198.18.0.0/15`\n* `198.51.100.0/24`\n* `203.0.113.0/24`\n* `224.0.0.0/4` (multicast)\n* `240.0.0.0/4` (reserved)\n\n#### Missing IPv6 ranges\n\n* `::/128` (unspecified)\n* `fe80::/10` (link-local)\n* `ff00::/8` (multicast)\n* `2001:db8::/32` (documentation)\n* `2001:10::/28`\n* `::ffff:0:0/96` (IPv4-mapped)\n* `fec0::/10`\n\nExample bypass:\n\n```\nGET /proxy?url=http://[::ffff:127.0.0.1]/\n```\n\nIf not explicitly blocked, this may reach localhost via IPv4-mapped IPv6.\n\n### PoC\n\nExample direct access:\n\n```\nGET /proxy?url=http://100.64.1.5/\n```\n\nor\n\n```\nGET /proxy?url=http://[fe80::1]/\n```\n\nIf routable internally, the proxy may connect.\n\n### Impact\n\nAllows:\n\n* Access to non-global infrastructure\n* Access to multicast endpoints\n* Exploitation in dual-stack environments\n* Bypass via IPv4-mapped IPv6\n\n### Recommended Patch\n\nInstead of maintaining a static CIDR blacklist, use semantic IP classification.\n\nUse `ipaddr.js` and reject any IP whose range is not `unicast`.\n\nExample:\n\n```js\nconst ipaddr = require('ipaddr.js');\n\nfunction isAllowedIp(address) {\n  const ip = ipaddr.parse(address);\n  return ip.range() === 'unicast';\n}\n```\n\nReplace:\n\n```js\nrangeCheck.inRange(host, blacklistedAddresses)\n```\n\nwith:\n\n```js\nif (!isAllowedIp(resolvedIp)) {\n  return false;\n}\n```\n\nIf maintaining CIDR list manually, expand it to include all IANA special-purpose ranges for both IPv4 and IPv6. The shipped patch expands the denylist and normalizes mapped addresses.\n\nHowever, semantic range validation is the recommended approach.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-34583\n  \nPublished : Dec. 18, 2026, 11:13 p.m. | 1 hour, 46 minutes ago\n  \nDescription :The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges\n\n* `0.0.0.0/8`\n* `100.64.0.0/10` (Carrier-Grade NAT)\n* `192.0.0.0/24`\n* `192.0.2.0/24` (TEST-NET-1)\n* `198.18.0.0/15`\n* `198.51.100.0/24`\n* `203.0.113.0/24`\n* `224.0.0.0/4` (multicast)\n* `240.0.0.0/4` (reserved)\n\n#### Missing IPv6 ranges\n\n* `::/128` (unspecified)\n* `fe80::/10` (link-local)\n* `ff00::/8` (multicast)\n* `2001:db8::/32` (documentation)\n* `2001:10::/28`\n* `::ffff:0:0/96` (IPv4-mapped)\n* `fec0::/10`\n\nExample bypass:\n\n```\nGET /proxy?url=http://[::ffff:127.0.0.1]/\n```\n\nIf not explicitly blocked, this may reach localhost via IPv4-mapped IPv6.\n\n### PoC\n\nExample direct access:\n\n```\nGET /proxy?url=http://100.64.1.5/\n```\n\nor\n\n```\nGET /proxy?url=http://[fe80::1]/\n```\n\nIf routable internally, the proxy may connect.\n\n### Impact\n\nAllows:\n\n* Access to non-global infrastructure\n* Access to multicast endpoints\n* Exploitation in dual-stack environments\n* Bypass via IPv4-mapped IPv6\n\n### Recommended Patch\n\nInstead of maintaining a static CIDR blacklist, use semantic IP classification.\n\nUse `ipaddr.js` and reject any IP whose range is not `unicast`.\n\nExample:\n\n```js\nconst ipaddr = require('ipaddr.js');\n\nfunction isAllowedIp(address) {\n  const ip = ipaddr.parse(address);\n  return ip.range() === 'unicast';\n}\n```\n\nReplace:\n\n```js\nrangeCheck.inRange(host, blacklistedAddresses)\n```\n\nwith:\n\n```js\nif (!isAllowedIp(resolvedIp)) {\n  return false;\n}\n```\n\nIf maintaining CIDR list manually, expand it to include all IANA special-purpose ranges for both IPv4 and IPv6. The shipped patch expands the denylist and normalizes mapped addresses.\n\nHowever, semantic range validation is the recommended approach.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-34583\n2. 26.12.19 오전8:13\n3. The `blacklistedAddresses` array does not include ",
+      "cve_id": "CVE-2026-34583",
+      "cvss": "0.0",
+      "severity": "Low",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-34583",
+      "source": "cvefeed",
+      "published": "2026-12-19T08:13:21+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-149359 - The request decoding engine of WAAP Gateway, appli",
       "summary": "CVE ID :CVE-2026-149359\n  \nPublished : Dec. 18, 2026, 7:17 p.m. | 28 minutes ago\n  \nDescription :The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-149359\n  \nPublished : Dec. 18, 2026, 7:17 p.m. | 28 minutes ago\n  \nDescription :The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.\n  \nSeverity: 7.2 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -6796,20 +6826,6 @@
       "link": "https://n.news.naver.com/mnews/article/001/0016503981?sid=103",
       "source": "naver_rep",
       "published": "2026-12-17T07:11:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[금융권 이모저모]한국투자신탁운용, 내년 투자전략 세미나 개최 外",
-      "summary": "발생한 침해사고로 개인정보가 유출된 고객을 대상으로 추가 피해 예방을 위한 지원 방안을 마련했다고... 지난 15일 서울 마포구 한국소아암재단에서 이영우 NH농협은행 부행장(왼쪽)과 윤석호 한국재정정보원장...",
-      "description": "발생한 침해사고로 개인정보가 유출된 고객을 대상으로 추가 피해 예방을 위한 지원 방안을 마련했다고... 지난 15일 서울 마포구 한국소아암재단에서 이영우 NH농협은행 부행장(왼쪽)과 윤석호 한국재정정보원장...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [금융권 이모저모]한국투자신탁운용, 내년 투자전략 세미나 개최 外 발생한 침해사고로 개인정\n2. 지난 15일 서울 마포구 한국소아암재단에서 이영우 NH농협은행 부행장(왼쪽)과 윤석호 한국",
-      "keyword_matched": "한국재정정보원",
-      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121533",
-      "source": "naver_rep",
-      "published": "2026-12-16T10:24:00+09:00",
       "lang": "ko"
     }
   ]
