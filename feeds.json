@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T21:04:11.858069+09:00",
+  "fetched_at": "2026-12-21T21:31:26.790872+09:00",
   "security_news": [
     {
       "title": "전북도, 2027년 도정 실행전략 구체화…성장동력 확보 총력",
@@ -4512,33 +4512,24 @@
       "source": "naver",
       "published": "2026-12-18T22:16:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "경희대 재학생·졸업생 개인정보 유출... 주민번호·전화번호 등 유출",
-      "summary": "경희대는 사고 이후 공격 IP 접근 차단 조치를 하고 교육부와 교육부 사이버안전센터, 개인정보보호위원회에 통보했다. 학교는 경찰에도 수사 의뢰할 예정이다. 경희대 관계자는 “사태를 엄중히 받아들이고 있으며 보안...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 경희대 재학생·졸업생 주민번호, 전화번호 등 개인정보 유출\n2. 해커 공격으로 개인정보 유출 발생\n3. 학교는 IP 차단, 교육부·경찰에 통보 및 수사 의뢰",
-      "link": "https://n.news.naver.com/mnews/article/023/0004016239?sid=102",
-      "source": "naver",
-      "published": "2026-12-18T21:28:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "[대학광장] 한양대·상명대·서울시립대·숭실대",
-      "summary": "취약점을 자동으로 탐지하는 AI 에이전트 'CrayFisher'를 자체 개발했다. 이를 활용해 AI 에이전트 프로그램과 오픈소스 소프트웨어의 취약점을 잇달아 찾아냈으며, 8월 해킹캠프에서 관련 연구 결과를 발표했다.",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 한양대, 상명대, 서울시립대, 숭실대가 AI 에이전트 'CrayFisher' 개발\n2. AI 에이전트와 오픈소스 SW 취약점 잇달아 탐지\n3. 8월 해킹캠프서 연구 결과 발표",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033017",
-      "source": "naver",
-      "published": "2026-12-18T21:26:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]\r",
+      "description": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. How One Script Turned Thousands of Honeypot Events\n2. SANS_ISC\n3. [This is a Guest Diary by Alain Jesulus (The Tech ",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33644",
+      "source": "sans_isc",
+      "published": "2026-12-21T21:07:47+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-111799 - Apache Druid: Remote code execution by users with read access via MSQ query context",
       "summary": "CVE ID :CVE-2026-111799\n  \nPublished : Dec. 21, 2026, 8:47 a.m. | 14 minutes ago\n  \nDescription :External Control of System or Configuration Setting in the multi-stage query (MSQ) task engine in Apache Druid 37.0.0 through 38.0.0 allows an authenticated user with read access to a datasource to execute arbitrary code as the Druid process user via query context parameters that the task runner applies as JVM options and system properties when launching MSQ worker tasks.\n\nUpgrade to Druid 39.0.0 or later if you are running an impacted version and allow clients to set query context parameters freely.\n\nShort term mitigation if you are not able to upgrade immediately:\n\nWe recommend you upgrade to Druid 39+, but if you can't upgrade right away, you can temporarily mitigate by turning on query context authorization and allowlist only the context parameters your users need. Add the following to the common runtime properties (at least on Brokers):\n\ndruid.auth.authorizeQueryContextParams=true\ndruid.auth.unsecuredContextKeys=...\n\nChange the unsecuredContextKeys list to fit your workload. Do not add druid.indexer.runner.javaOpts, druid.indexer.runner.javaOptsArray, or any key starting with druid.indexer.fork.property. With this setting on, a user who supplies a context key that isn't on the list must have WRITE permission on a QUERY_CONTEXT resource matching that key, or the query is rejected.\n\nAfter you enable it, check that no untrusted user or role has QUERY_CONTEXT permission with a wildcard resource name (for example .*). Such a grant lets that user set any context key, so they would still be exposed.\n\nUse the allowlist (unsecuredContextKeys), not druid.auth.securedContextKeys. The secured list only matches exact key names, so it can't block the druid.indexer.fork.property.* prefix.\n\n\nAction Item Summary\n  *  Upgrade to Druid 39.0.0 or later\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4987,21 +4978,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-124707",
       "source": "cvefeed",
       "published": "2026-12-19T01:18:39+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-154244 - Sinocare iCan i3 CGM sensor stores Hard-coded AES",
-      "summary": "CVE ID :CVE-2026-154244\n  \nPublished : Dec. 18, 2026, 12:18 p.m. | 39 minutes ago\n  \nDescription :Sinocare iCan i3 CGM sensor stores Hard-coded AES keys used for encrypting the Bluetooth LE communication. These keys are static across all devices. An unauthenticated attacker within BLE range who obtains the User ID (CVE-2026-154243) can decrypt it and then replay the authentication handshake against the CGM service to impersonate the application and pair with the sensor. This allows for reading real-time and historical glucose data, injecting calibration commands that alter stored readings as well as modifying device's firmware.\n\n\nThe vendor contact attempts were unsuccessful, the vulnerability is presumed to affect all versions up to the date of publication.\n  \nSeverity: 7.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-154244\n  \nPublished : Dec. 18, 2026, 12:18 p.m. | 39 minutes ago\n  \nDescription :Sinocare iCan i3 CGM sensor stores Hard-coded AES keys used for encrypting the Bluetooth LE communication. These keys are static across all devices. An unauthenticated attacker within BLE range who obtains the User ID (CVE-2026-154243) can decrypt it and then replay the authentication handshake against the CGM service to impersonate the application and pair with the sensor. This allows for reading real-time and historical glucose data, injecting calibration commands that alter stored readings as well as modifying device's firmware.\n\n\nThe vendor contact attempts were unsuccessful, the vulnerability is presumed to affect all versions up to the date of publication.\n  \nSeverity: 7.6 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-154244\n2. 26.12.18 오후9:18\n3. Sinocare iCan i3 CGM sensor stores Hard-coded AES ",
-      "cve_id": "CVE-2026-154244",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-154244",
-      "source": "cvefeed",
-      "published": "2026-12-18T21:18:48+09:00",
       "lang": "en"
     }
   ],
