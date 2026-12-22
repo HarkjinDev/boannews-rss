@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-22T21:01:38.184184+09:00",
+  "fetched_at": "2026-12-22T21:32:35.304515+09:00",
   "security_news": [
+    {
+      "title": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상",
+      "summary": "한국수자원공사도 해킹 피해를 당한 게 확인됐습니다. 국가 기반 시설을 책임지는 주요 공기업들이 줄줄이... 또, 해킹이었습니다. 알고 보니, 범인은 한전을 공격했던 바로 그 해커. 당시 개인정보뿐 아니라 수도관 망과...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 한국수자원공사도 해킹 피해를 \n2. 국가 기반 시설을 책임지는 주요 공기업들이 줄줄이... 또, 해킹이었습니다.\n3. 알고 보니, 범인은 한전을 공격했던 바로 그 해커.",
+      "link": "https://n.news.naver.com/mnews/article/056/0012318411?sid=102",
+      "source": "naver",
+      "published": "2026-12-22T21:17:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임...",
+      "summary": "개인정보위는 인공지능(AI)을 활용한 사이버 공격이 고도화되고 있지만 여전히 기본적인 개인정보 보호조치의 허점이 주요 공격 경로로 활용되고 있다고 분석했다. 이에 개인정보위는 이달부터 개인정보 유출...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임...\n2. 개인정보위는 인공지능(AI)을 활용한 사이버 공격이 고도화되고 있지만 여전히 기본적인 개인\n3. 이에 개인정보위는 이달부터 개인정보 유출...",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+      "source": "naver",
+      "published": "2026-12-22T21:02:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Tophant's MopMonk Security LLM Lifts DeepSeek Scor",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "thehackernews",
+      "published": "2026-12-22T21:00:00+09:00",
+      "lang": "en"
+    },
     {
       "title": "\"현금 챙겨라\" 실제 사태 벌어지나…'마비' 경고",
       "summary": "벨기에에선 재무부 사이트가 해킹당해 납세자 정보가 대거 유출됐고, 포르투갈에선 국영은행 전산망이... 지난달엔 비자카드와 마스터카드, JP모건 등 세계 최대 금융 회사들이 서비스를 제공하는 협력업체가 해킹 공격을...",
@@ -5499,6 +5535,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-125428 - Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS",
+      "summary": "CVE ID :CVE-2026-125428\n  \nPublished : Dec. 22, 2026, 11:40 a.m. | 34 minutes ago\n  \nDescription :Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-125428\n  \nPublished : Dec. 22, 2026, 11:40 a.m. | 34 minutes ago\n  \nDescription :Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-125428\n2. 26.12.22 오후8:40\n3. Improper Input Validation vulnerability in Apache ",
+      "cve_id": "CVE-2026-125428",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-125428",
+      "source": "cvefeed",
+      "published": "2026-12-22T20:40:58+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-134857 - Trustyai-service-operator: github.com/red-hat-data-services/trustyai-service-operator: trustyai-service-operator: lmevaljob rbac and unrestricted pod volumes/sidecars allow cross-namespace secret theft and privilege escalation to cluster-admin",
       "summary": "CVE ID :CVE-2026-134857\n  \nPublished : Dec. 22, 2026, 11:01 a.m. | 24 minutes ago\n  \nDescription :A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster namespace with arbitrary volume mounts and custom containers, an attacker can access sensitive data, including cluster secrets and cryptographic signing keys.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
