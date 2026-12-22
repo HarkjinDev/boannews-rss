@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T03:31:12.447281+09:00",
+  "fetched_at": "2026-12-23T04:01:28.320487+09:00",
   "security_news": [
     {
       "title": "외국어 학습 플랫폼 '마이풀' 해킹…회원 개인정보·비밀번호·로그인 ...",
@@ -5604,21 +5604,24 @@
       "source": "naver",
       "published": "2026-12-20T05:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "네바다 헬스링크 가입자 4만1000명 개인정보 유출…빠져나간 항목은 공...",
-      "summary": "네바다 인디펜던트에 따르면 이 매체는 NHA에 피해자가 더 늘 가능성과 플랫폼 보안을 추가로 강화할 계획이 있는지 물었다. NHA는 즉시 답하지 않았다. 따라서 피해 규모가 커질지와 후속 보안 대책이 나올지는 아직...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 네바다 헬스링크(NHA) 가입자 4만1000명 정보 유출\n2. 개인정보 항목 및 유출 경위는 아직 불확실\n3. 추가 피해 및 보안 강화 계획은 미정",
-      "link": "https://www.wikitree.co.kr/articles/1184711",
-      "source": "naver",
-      "published": "2026-12-20T03:40:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-7370 - PHP HR 13.7.9 Stored Cross-Site Scripting via Multiple Record Fields",
+      "summary": "CVE ID :CVE-2026-7370\n  \nPublished : Dec. 22, 2026, 5:19 p.m. | 21 minutes ago\n  \nDescription :PHP HR 13.7.9 contains stored cross-site scripting vulnerabilities in multiple record fields that are saved without sanitization and rendered without output encoding, including the name, city, local_address and permanent_address fields of team/edit_submit/{id}, the name field of employee/edit_submit/{id}, the title field of work/work_submit, the docs field of docs/edit_submit/{id}, and fields of the asset, leave, employment history, loan, support, expenses and income submission endpoints. Authenticated low-privileged attackers can store JavaScript payloads in these fields that execute in the browser of other users, including administrators, who view the affected records.\n  \nSeverity: 5.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-7370\n  \nPublished : Dec. 22, 2026, 5:19 p.m. | 21 minutes ago\n  \nDescription :PHP HR 13.7.9 contains stored cross-site scripting vulnerabilities in multiple record fields that are saved without sanitization and rendered without output encoding, including the name, city, local_address and permanent_address fields of team/edit_submit/{id}, the name field of employee/edit_submit/{id}, the title field of work/work_submit, the docs field of docs/edit_submit/{id}, and fields of the asset, leave, employment history, loan, support, expenses and income submission endpoints. Authenticated low-privileged attackers can store JavaScript payloads in these fields that execute in the browser of other users, including administrators, who view the affected records.\n  \nSeverity: 5.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-7370\n2. 26.12.23 오전2:19\n3. PHP HR 13.7.9 contains stored cross-site scripting",
+      "cve_id": "CVE-2026-7370",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-7370",
+      "source": "cvefeed",
+      "published": "2026-12-23T02:19:16+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-157213 - @fastify/jwt vulnerable to authentication bypass via fastify.jwt.verify callback when the key is a function",
       "summary": "CVE ID :CVE-2026-157213\n  \nPublished : Dec. 22, 2026, 3:38 p.m. | 29 minutes ago\n  \nDescription :Impact:\n\n@fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as the decoded value for any token, including forged, unsigned (alg: none), expired, and malformed ones. An application that decides on err therefore accepts an arbitrary token from an unauthenticated client. The real verification error surfaces later as an unhandled rejection, which terminates the process under the default Node.js settings.\n\nApplications are affected when they call fastify.jwt.verify with a callback and the key is a function, whether it is set through the plugin-level secret, the global verify.key option, or a per-call key. Valid tokens are accepted as expected, which makes the failure easy to miss. request.jwtVerify, fastify.jwt.verify without a callback, and static keys are not affected.\n\nThe deprecated fastify-jwt package is also affected from version 4.0.0 and will not receive a fix.\n\nPatches:\n\nUpgrade to @fastify/jwt 10.2.10, which waits for the verification to complete and passes the decoded payload or the error to the callback. Users of fastify-jwt should migrate to @fastify/jwt.\n\nWorkarounds:\n\nUntil you can upgrade, use request.jwtVerify(), or call fastify.jwt.verify() without a callback and await the returned promise.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
