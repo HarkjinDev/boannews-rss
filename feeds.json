@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-22T22:32:33.095305+09:00",
+  "fetched_at": "2026-12-22T23:02:39.127065+09:00",
   "security_news": [
+    {
+      "title": "SC제일은행 해킹범, 유출 정보로 자금 인출 시도···주전산망서 차단",
+      "summary": "| 스마트비즈 = 전근홍 기자 | SC제일은행에서 해킹 사고가 발생한 뒤 자금 인출을 노린 시도까지 이어진 사실이 밝혀졌다. 자금 이체는 주전산시스템에서 차단됐다. 22일 국회 정무위원회 소속 김형연 조국혁신당...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. SC제일은행 해킹범, 유출 정보로 자금 인출 시도\n2. 주전산망에서 자금 이체 시도 차단됨\n3. SC제일은행, 해킹 사고 이후 추가 피해 방지",
+      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163250",
+      "source": "naver",
+      "published": "2026-12-22T22:36:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "“집에 비상용 현금 꼭 챙겨둬라” 심상찮은 경고…60만명 정보 털리자...",
+      "summary": "전역에서 해킹 피해가 잇따르고 있다. AI로 무장한 해커들…은행권 사이버 사고 1년 새 두 배 21일(현지시간)... 벨기에 인구 5% 개인정보 털려…철도·항공사까지 해킹 피해 최근 유럽에서는 정부 기관부터 교통...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. “집에 비상용 현금 꼭 챙겨둬라” 심상찮은 경고…60만명 정보 털리자...\n2. 전역에서 해킹 피해가 잇따르고 있다.\n3. AI로 무장한 해커들…은행권 사이버 사고 1년 새 두 배 21일(현지시간)...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004695644?sid=104",
+      "source": "naver",
+      "published": "2026-12-22T22:32:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "애플, 표적 공격에 악용된 아이폰 제로데이 올해 세 번째 차단…hotd0g는...",
       "summary": "다만 이달 초 공개된 별도의 샌드박스 탈출 결함 hotd0g는 보안 공지에 들어 있지 않다.애플은 월요일(현지시각) iOS·iPadOS 27.3.1을 배포하고 보안 취약점 3건을 수정했다. 가장 중요한 CVE-2026-145459는 백업 기능을...",
@@ -5512,6 +5536,21 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-137819 - Missing Authentication Allows Sensitive Configuration Disclosure in Yordam Informatics's Yordam Library Automation",
+      "summary": "CVE ID :CVE-2026-137819\n  \nPublished : Dec. 22, 2026, 12:36 p.m. | 22 minutes ago\n  \nDescription :Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-137819\n  \nPublished : Dec. 22, 2026, 12:36 p.m. | 22 minutes ago\n  \nDescription :Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-137819\n2. 26.12.22 오후9:36\n3. Missing authentication for critical function vulne",
+      "cve_id": "CVE-2026-137819",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-137819",
+      "source": "cvefeed",
+      "published": "2026-12-22T21:36:50+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-125428 - Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS",
       "summary": "CVE ID :CVE-2026-125428\n  \nPublished : Dec. 22, 2026, 11:40 a.m. | 34 minutes ago\n  \nDescription :Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-125428\n  \nPublished : Dec. 22, 2026, 11:40 a.m. | 34 minutes ago\n  \nDescription :Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -6004,21 +6043,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-91975",
       "source": "cvefeed",
       "published": "2026-12-20T00:22:57+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-151203 - JS-view widget assets are served as HTML on the Livebook origin, so a widget can escape its cross-origin iframe",
-      "summary": "CVE ID :CVE-2026-151203\n  \nPublished : Dec. 19, 2026, 1:43 p.m. | 1 hour, 16 minutes ago\n  \nDescription :Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.\n  \nSeverity: 8.9 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-151203\n  \nPublished : Dec. 19, 2026, 1:43 p.m. | 1 hour, 16 minutes ago\n  \nDescription :Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.\n  \nSeverity: 8.9 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-151203\n2. 26.12.19 오후10:43\n3. Summary Anyone who can get a Livebook user to open",
-      "cve_id": "CVE-2026-151203",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-151203",
-      "source": "cvefeed",
-      "published": "2026-12-19T22:43:48+09:00",
       "lang": "en"
     }
   ],
