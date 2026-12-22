@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T01:01:11.789677+09:00",
+  "fetched_at": "2026-12-23T01:31:16.798979+09:00",
   "security_news": [
     {
       "title": "데스틴파워 회전율 562.75%…하나에어로 137.45%",
@@ -5592,21 +5592,24 @@
       "source": "naver",
       "published": "2026-12-20T03:40:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제정보·복구 문구...",
-      "summary": "Trezor는 2022년 Mailchimp 침해와 2024년 고객지원 포털 해킹(최대 6만 6,000명 위험)을 겪었다. Bitkey는 12월 배송 파트너 유출의 영향을 받았다.Trezor는 12월 14일에도 물류 파트너 Skladon 해킹으로 고객 11만 4,133명이 영향을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 레저, 2024년 고객지원 포털 해킹으로 6만 6천명 위험\n2. 물류 파트너 Skladon 해킹으로 11만 4,133명 영향\n3. Mailchimp 침해, 고객 정보 일부 유출 의혹",
-      "link": "https://www.wikitree.co.kr/articles/1184705",
-      "source": "naver",
-      "published": "2026-12-20T01:30:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-157213 - @fastify/jwt vulnerable to authentication bypass via fastify.jwt.verify callback when the key is a function",
+      "summary": "CVE ID :CVE-2026-157213\n  \nPublished : Dec. 22, 2026, 3:38 p.m. | 29 minutes ago\n  \nDescription :Impact:\n\n@fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as the decoded value for any token, including forged, unsigned (alg: none), expired, and malformed ones. An application that decides on err therefore accepts an arbitrary token from an unauthenticated client. The real verification error surfaces later as an unhandled rejection, which terminates the process under the default Node.js settings.\n\nApplications are affected when they call fastify.jwt.verify with a callback and the key is a function, whether it is set through the plugin-level secret, the global verify.key option, or a per-call key. Valid tokens are accepted as expected, which makes the failure easy to miss. request.jwtVerify, fastify.jwt.verify without a callback, and static keys are not affected.\n\nThe deprecated fastify-jwt package is also affected from version 4.0.0 and will not receive a fix.\n\nPatches:\n\nUpgrade to @fastify/jwt 10.2.10, which waits for the verification to complete and passes the decoded payload or the error to the callback. Users of fastify-jwt should migrate to @fastify/jwt.\n\nWorkarounds:\n\nUntil you can upgrade, use request.jwtVerify(), or call fastify.jwt.verify() without a callback and await the returned promise.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-157213\n  \nPublished : Dec. 22, 2026, 3:38 p.m. | 29 minutes ago\n  \nDescription :Impact:\n\n@fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as the decoded value for any token, including forged, unsigned (alg: none), expired, and malformed ones. An application that decides on err therefore accepts an arbitrary token from an unauthenticated client. The real verification error surfaces later as an unhandled rejection, which terminates the process under the default Node.js settings.\n\nApplications are affected when they call fastify.jwt.verify with a callback and the key is a function, whether it is set through the plugin-level secret, the global verify.key option, or a per-call key. Valid tokens are accepted as expected, which makes the failure easy to miss. request.jwtVerify, fastify.jwt.verify without a callback, and static keys are not affected.\n\nThe deprecated fastify-jwt package is also affected from version 4.0.0 and will not receive a fix.\n\nPatches:\n\nUpgrade to @fastify/jwt 10.2.10, which waits for the verification to complete and passes the decoded payload or the error to the callback. Users of fastify-jwt should migrate to @fastify/jwt.\n\nWorkarounds:\n\nUntil you can upgrade, use request.jwtVerify(), or call fastify.jwt.verify() without a callback and await the returned promise.\n  \nSeverity: 8.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-157213\n2. 26.12.23 오전12:38\n3. Impact: @fastify/jwt lets the verification key be ",
+      "cve_id": "CVE-2026-157213",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157213",
+      "source": "cvefeed",
+      "published": "2026-12-23T00:38:16+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-157693 - io_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop",
       "summary": "CVE ID :CVE-2026-157693\n  \nPublished : Dec. 22, 2026, 1:50 p.m. | 17 minutes ago\n  \nDescription :In the Linux kernel, the following vulnerability has been resolved:\n\nio_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop\n\nCommit 9ba31d002f5ff411bc6cb167c319bebd63f6c1fd upstream.\n\nRCU Tasks only takes a voluntary context switch, the idle loop, or\nrunning in userspace as a quiescent state. An SQPOLL thread that always\nfinds work does none of them. It never sleeps and never returns to\nuserspace, being preempted doesn't count, and neither does the\ncond_resched() it calls when need_resched() is set. As long as it stays\nbusy it's an RCU Tasks holdout, and anything that waits for an RCU Tasks\ngrace period, like attaching a BPF trampoline or unregistering dynamic\nftrace ops, is stuck until the thread goes idle:\n\nrcu_tasks_wait_gp: rcu_tasks grace period number 25 (since boot) is 10095 jiffies old.\nINFO: rcu_tasks detected stalls on tasks:\n000000009bb34416: .. nvcsw: 0/0 holdout: 1 idle_cpu: -1/31\ntask:iou-sqp-2487    state:R  running task     stack:0     pid:2488\nCall Trace:\n \n ? tctx_task_work_run+0x118/0x270\n ? io_sq_tw+0x3b/0x80\n ? io_sq_thread+0x2d5/0x800\n ? ret_from_fork+0x197/0x2a0\n ? ret_from_fork_asm+0x1a/0x30\n \n\nReport a quiescent state at the top of each loop iteration. No request\nis being submitted or completed there, and all it costs is a check of\n->rcu_tasks_holdout in the task. This is the same issue that commit\n1a86a1f7d889 (\"net: Fix rcu_tasks stall in threaded busypoll\") fixed\nfor threaded NAPI busy polling.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
