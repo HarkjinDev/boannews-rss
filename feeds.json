@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-24T22:32:31.416819+09:00",
+  "fetched_at": "2026-12-24T23:01:19.512856+09:00",
   "security_news": [
+    {
+      "title": "연세대 서버 해킹 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
+      "summary": "이에 서울경찰청 사이버수사대가 현장에 출동해 정확한 사건 경위를 파악하고 있다. 이번 해킹은 랜섬웨어 공격으로 추정되는 것으로 전해졌다. 랜섬웨어는 데이터를 암호화해 접근할 수 없도록 만드는 악성코드로, 이를...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 연세대 서버, 해킹 신고 접수\n2. 랜섬웨어 공격 추정, 데이터 암호화\n3. 서울경찰청 사이버수사대 수사 착수",
+      "link": "https://n.news.naver.com/mnews/article/003/0014406282?sid=102",
+      "source": "naver",
+      "published": "2026-12-24T22:53:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[단독] 연세대 랜섬웨어 추정 공격…협박 연락에 대테러대응팀 출동",
       "summary": "24일 중앙일보 취재를 종합하면 연세대는 이날 저녁 서버 해킹 사실을 인지한 후 경찰에 도움을 요청하는 취지로 신고했다. 서울경찰청 사이버수사대가 현장에 출동해 사건 경위를 파악중이다. 경찰은 이번 해킹을 랜섬웨어...",
@@ -5856,18 +5868,6 @@
       "source": "naver",
       "published": "2026-12-21T23:06:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "현대차증권도 뚫렸다…금융권 연쇄 해킹 속수무책",
-      "summary": "금융당국이 금융권 전반에 대한 보안 전수점검에 착수했음에도 해킹 사고가 끊이지 않으면서... 다른 시스템에서도 유사한 보안 취약점이 있는지 전수점검을 진행하고 있다. 정보가 유출된 고객에게는 피해 사실을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 현대차증권도 뚫렸다…금융권 연쇄 해킹 속수무책 금융당국이 금융권 전반에 대한 보안 전수점검\n2. 다른 시스템에서도 유사한 보안 취약점이 있는지 전수점검을 진행하고 있다.\n3. 정보가 유출된 고객에게는 피해 사실을...",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2124633",
-      "source": "naver",
-      "published": "2026-12-21T22:58:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6664,21 +6664,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-1955",
       "source": "cvefeed",
       "published": "2026-12-21T23:49:50+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-156601 - Poppy Bloom Filter Deserialization Denial of Service via Unvalidated Header Fields",
-      "summary": "CVE ID :CVE-2026-156601\n  \nPublished : 21 Dec 2026, 1:42 p.m. | 17 minutes ago\n  \nDescription :The poppy library's bloom filter file loading routines (v1 and v2 formats) fail to validate size and count fields declared in the file header before using them for memory allocation, seeking, or arithmetic operations. A crafted file can declare arbitrarily large bit_size, n_hash, n_hash_buck, cache_bit_size, or n_buckets values in its header. When the application attempts to load such a file, the reader may abort due to uncontrolled memory allocation, panic on a modulo-by-zero operation (when bit_size is zero and n_hash is non-zero in the v1 format), or enter a very long loop, resulting in a denial of service. The vulnerability is triggered whenever an application using poppy loads a bloom filter file from an untrusted or attacker-controlled source. The affected component is the bloom filter deserialization path in poppy/src/bloom/v1.rs and poppy/src/bloom/v2.rs, with supporting utilities in poppy/src/utils.rs.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-156601\n  \nPublished : 21 Dec 2026, 1:42 p.m. | 17 minutes ago\n  \nDescription :The poppy library's bloom filter file loading routines (v1 and v2 formats) fail to validate size and count fields declared in the file header before using them for memory allocation, seeking, or arithmetic operations. A crafted file can declare arbitrarily large bit_size, n_hash, n_hash_buck, cache_bit_size, or n_buckets values in its header. When the application attempts to load such a file, the reader may abort due to uncontrolled memory allocation, panic on a modulo-by-zero operation (when bit_size is zero and n_hash is non-zero in the v1 format), or enter a very long loop, resulting in a denial of service. The vulnerability is triggered whenever an application using poppy loads a bloom filter file from an untrusted or attacker-controlled source. The affected component is the bloom filter deserialization path in poppy/src/bloom/v1.rs and poppy/src/bloom/v2.rs, with supporting utilities in poppy/src/utils.rs.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-156601\n2. 26.12.21 오후10:42\n3. The poppy library's bloom filter file loading rout",
-      "cve_id": "CVE-2026-156601",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156601",
-      "source": "cvefeed",
-      "published": "2026-12-21T22:42:34+09:00",
       "lang": "en"
     }
   ],
