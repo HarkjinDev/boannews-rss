@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-25T22:01:44.613514+09:00",
+  "fetched_at": "2026-12-25T22:31:19.125165+09:00",
   "security_news": [
+    {
+      "title": "네이버클라우드, 정보보호 최우수 평가 받고도 공공 클라우드 뚫려…관...",
+      "summary": "지난달 29일 NHN클라우드 해킹 사고 때는 기아와 SK텔레콤, 숭실대 등 일부 고객사까지 뚫려 개인정보가 유출됐다.침해 경로와 피해 규모는 관계 기관과 조사 중네이버클라우드는 정확한 사고 원인과 침해 경로, 정보 유출...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 네이버클라우드, 정보보호 최우수 평가에도 공공 클라우드 뚫림\n2. NHN클라우드 해킹으로 기아, SK텔레콤 등 고객사 개인정보 유출\n3. 침해 경로 및 피해 규모는 관계 기관 조사 중",
+      "link": "https://www.wikitree.co.kr/articles/1186450",
+      "source": "naver",
+      "published": "2026-12-25T22:08:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "5대 손보사 사이버보험료 45.2% 증가…기업 자체 피해까지 보장범위 확...",
       "summary": "잇따른 해킹 사고로 기업의 사이버보험 가입 수요가 확대되는 가운데 보험 상품별로 온도 차가 뚜렷해지고... 산업 현장에서 해킹과 개인정보 유출 사고가 이어지면서 기업들이 사이버 위험에 대비할 필요성을 크게...",
@@ -4872,30 +4884,6 @@
       "source": "naver",
       "published": "2026-12-22T22:32:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "애플, 표적 공격에 악용된 아이폰 제로데이 올해 세 번째 차단…hotd0g는...",
-      "summary": "다만 이달 초 공개된 별도의 샌드박스 탈출 결함 hotd0g는 보안 공지에 들어 있지 않다.애플은 월요일(현지시각) iOS·iPadOS 27.3.1을 배포하고 보안 취약점 3건을 수정했다. 가장 중요한 CVE-2026-145459는 백업 기능을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 애플, 표적 공격에 악용된 아이폰 제로데이 올해 세 번째 차단…hotd0g는...\n2. 다만 이달 초 공개된 별도의 샌드박스 탈출 결함 hotd0g는 보안 공지에 들어 있지 않다\n3. 가장 중요한 CVE-2026-145459는 백업 기능을...",
-      "link": "https://www.wikitree.co.kr/articles/1185535",
-      "source": "naver",
-      "published": "2026-12-22T22:10:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "통지 늦어 제재받았던 SPC 섹타나인…한 달 지나 드러난 주민번호 유출",
-      "summary": "섹타나인 홈페이지 과거 개인정보 유출 통지 지연으로 정부의 제재를 받았던 SPC 계열 섹타나인이 해킹 사고... 앞서 2022년과 2023년 두 차례 해킹 공격으로 해피포인트 이용자 1만7347명의 개인정보가 유출됐으며 일부...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. SPC 섹타나인, 1만7347명 개인정보 유출\n2. 2022·2023년 두 차례 해킹으로 주민번호 등 유출\n3. 개인정보 유출 통지 지연으로 이미 제재 받은 바 있음",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=358349",
-      "source": "naver",
-      "published": "2026-12-22T22:03:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5557,21 +5545,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-146281",
       "source": "cvefeed",
       "published": "2026-12-22T22:44:55+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-157256 - Qemu-kvm: virtio-gpu: use-after-free and double free via guest-triggered reset during response writeback",
-      "summary": "CVE ID :CVE-2026-157256\n  \nPublished : Dec. 22, 2026, 1:19 p.m. | 20 minutes ago\n  \nDescription :A flaw was found in QEMU's virtio-gpu device. While the device processes a command, a privileged guest can point the command's device-writable response buffer at the ECAM address of the root port's Bridge Control register. On completion, the bounce-buffer write-back writes the guest-chosen response byte into PCI configuration space, setting Secondary Bus Reset; the reset reaches virtio-gpu synchronously, nested inside the completion, and frees the in-flight command the outer call stack is still completing. The unwind then uses and frees the command again, resulting in a heap use-after-free (read and write) and double frees. This issue provided the write primitive of a publicly demonstrated guest-to-host escape.\n  \nSeverity: 7.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-157256\n  \nPublished : Dec. 22, 2026, 1:19 p.m. | 20 minutes ago\n  \nDescription :A flaw was found in QEMU's virtio-gpu device. While the device processes a command, a privileged guest can point the command's device-writable response buffer at the ECAM address of the root port's Bridge Control register. On completion, the bounce-buffer write-back writes the guest-chosen response byte into PCI configuration space, setting Secondary Bus Reset; the reset reaches virtio-gpu synchronously, nested inside the completion, and frees the in-flight command the outer call stack is still completing. The unwind then uses and frees the command again, resulting in a heap use-after-free (read and write) and double frees. This issue provided the write primitive of a publicly demonstrated guest-to-host escape.\n  \nSeverity: 7.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-157256\n2. 26.12.22 오후10:19\n3. A flaw was found in QEMU's virtio-gpu device. Whil",
-      "cve_id": "CVE-2026-157256",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-157256",
-      "source": "cvefeed",
-      "published": "2026-12-22T22:19:24+09:00",
       "lang": "en"
     }
   ],
