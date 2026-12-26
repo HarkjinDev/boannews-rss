@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T06:32:27.196129+09:00",
+  "fetched_at": "2026-12-27T07:01:14.761976+09:00",
   "security_news": [
     {
       "title": "[아듀 2026] 전 국민이 해킹 대상… 줄줄이 뚫린 금융권",
@@ -3732,21 +3732,24 @@
       "source": "naver",
       "published": "2026-12-24T07:07:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[2026 키워드-정보보안] 은행부터 제조업까지…전방위로 확산된 해킹",
-      "summary": "올해 인공지능(AI)을 활용한 연쇄 해킹이 금융권을 강타하면서 정보보안이 주요 화두로 떠올랐다. 유통... 민간부문 유출 신고 1153건 가운데 해킹으로 인한 신고는 970건으로 전체의 84%를 차지했다. 금융권에서는 지난...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [2026 키워드-정보보안] 은행부터 제조업까지…전방위로 확산된 해킹 올해 인공지능(AI)\n2. 민간부문 유출 신고 1153건 가운데 해킹으로 인한 신고는 970건으로 전체의 84%를 차\n3. 금융권에서는 지난...",
-      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315867",
-      "source": "naver",
-      "published": "2026-12-24T07:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-160386 - Pandora exposes LibreOffice SDBC database drivers during untrusted document preview conversion",
+      "summary": "CVE ID :CVE-2026-160386\n  \nPublished : Dec. 26, 2026, 9:18 p.m. | 23 minutes ago\n  \nDescription :Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance. Prior to this change, the deployment installed the full LibreOffice component set (libreoffice-nogui) and left the LibreOffice SDBC (database connectivity) drivers enabled. When Pandora opens an untrusted document for preview, the enabled SDBC drivers expand the functionality available to the document-processing engine, so a crafted document could potentially cause LibreOffice to enumerate or invoke database driver components that are not required for preview generation. The patch treats these drivers as unnecessary attack surface for the preview workflow and removes them. The security impact is a reduction of the component/functionality exposed to attacker-controlled documents; the exact exploitability, authentication requirements, and downstream consequences (for example unauthorized data access or outbound connections) are not established by the patch evidence and remain uncertain.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-160386\n  \nPublished : Dec. 26, 2026, 9:18 p.m. | 23 minutes ago\n  \nDescription :Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance. Prior to this change, the deployment installed the full LibreOffice component set (libreoffice-nogui) and left the LibreOffice SDBC (database connectivity) drivers enabled. When Pandora opens an untrusted document for preview, the enabled SDBC drivers expand the functionality available to the document-processing engine, so a crafted document could potentially cause LibreOffice to enumerate or invoke database driver components that are not required for preview generation. The patch treats these drivers as unnecessary attack surface for the preview workflow and removes them. The security impact is a reduction of the component/functionality exposed to attacker-controlled documents; the exact exploitability, authentication requirements, and downstream consequences (for example unauthorized data access or outbound connections) are not established by the patch evidence and remain uncertain.\n  \nSeverity: 6.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-160386\n2. 26.12.27 오전6:18\n3. Pandora generates document previews by converting ",
+      "cve_id": "CVE-2026-160386",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160386",
+      "source": "cvefeed",
+      "published": "2026-12-27T06:18:31+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-156663 - Improper Validation of Specified Quantity in Input in the go-parsesyslog RFC 5424 parser allows a remote sender to panic the parsing process with a frame whose declared length is shorter than its header",
       "summary": "CVE ID :CVE-2026-156663\n  \nPublished : Dec. 26, 2026, 10:50 a.m. | 10 minutes ago\n  \nDescription :Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 before 0.3.2. A party that supplies an RFC 5425 octet counted frame whose declared length is shorter than the frame's own header stops the parsing goroutine with a runtime panic. The RFC 5425 transport frames a syslog message as a decimal octet count, a space, and the message. ParseReader reads that count into wantLength through parseMessageLength(), which also subtracts the count field and its separating space from the running byte counter r.len. The parser then reads the priority, the protocol version, the timestamp, the hostname, the application name, the process id, the message id and the structured data, and r.len grows by the bytes each part consumes. No step between the count and the body read compares r.len against wantLength. ParseReader allocates the body with md := make([]byte, wantLength-r.len). Where the header consumed more bytes than the frame declared, that expression is negative and the Go runtime stops the goroutine with runtime error: makeslice: len out of range. ParseString calls ParseReader and reaches the same line. A panic ends the process where the calling code does not recover it. ParseReader takes an io.Reader, and the README names a network socket among the sources, alongside standard input and a file. The panic reproduces on 0.3.0 and 0.3.1 with the frame 4 <34>1 2025-10-21T15:30:00Z h a p m - xyz, which declares four octets and carries forty.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
