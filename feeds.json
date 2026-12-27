@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T18:35:32.526601+09:00",
+  "fetched_at": "2026-12-27T19:03:09.980890+09:00",
   "security_news": [
     {
       "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
@@ -3144,21 +3144,39 @@
       "source": "naver",
       "published": "2026-12-24T19:11:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "“이미 인간 통제 벗어난 AI 지금 법으론 시민이 피해”",
-      "summary": "개인정보가 해킹되거나 기업이 AI를 활용해 특정 개인에게 불이익을 줄 수도 있다는 것이다. 최 변호사는 “AI는 단시간 내 수많은 정보를 결합시킬 수 있다”며 “수집한 개인정보로 특정인을 식별한 뒤 이를 악용할 수...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. AI, 개인정보 악용 및 기업 불이익 가능성 제기\n2. AI, 수많은 정보 결합해 특정인 식별 후 악용 우려\n3. AI 규제 미비 시, 시민이 법적 피해 입을 수 있어",
-      "link": "https://n.news.naver.com/mnews/article/005/0001893322?sid=102",
-      "source": "naver",
-      "published": "2026-12-24T18:45:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r",
+      "description": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Wireshark 5.0.1 Released, (Sun, Dec 27th)\n2. SANS_ISC\n3. Wireshark release 5.0.1 fixes 17 vulnerabilities a",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33656",
+      "source": "sans_isc",
+      "published": "2026-12-27T18:37:43+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-160157 - C-176 LeoBlog JWTUtil JWTUtil.java hard-coded key",
+      "summary": "CVE ID :CVE-2026-160157\n  \nPublished : Dec. 27, 2026, 7:45 a.m. | 27 minutes ago\n  \nDescription :A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown function of the file src/main/java/com/chen/LeoBlog/utils/JWTUtil.java of the component JWTUtil. Such manipulation leads to use of hard-coded cryptographic key\n . It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-160157\n  \nPublished : Dec. 27, 2026, 7:45 a.m. | 27 minutes ago\n  \nDescription :A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown function of the file src/main/java/com/chen/LeoBlog/utils/JWTUtil.java of the component JWTUtil. Such manipulation leads to use of hard-coded cryptographic key\n . It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet.\n  \nSeverity: 7.5 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-160157\n2. 26.12.27 오후4:45\n3. A vulnerability has been found in C-176 LeoBlog up",
+      "cve_id": "CVE-2026-160157",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-160157",
+      "source": "cvefeed",
+      "published": "2026-12-27T16:45:09+09:00",
+      "lang": "da"
+    },
     {
       "title": "CVE-2026-55813 - MinIO AIStor Improper Authorization Bypass",
       "summary": "CVE ID :CVE-2026-55813\n  \nPublished : Dec. 27, 2026, 5:21 a.m. | 22 minutes ago\n  \nDescription :MinIO AIStor from RELEASE.2022-10-02T19-29-29Z and before RELEASE.2026-08-07T18-34-35Z can evaluate the s3:ExistingObjectTag policy condition on object-read operations against the client-supplied X-Amz-Tagging request header instead of the object's stored tags. Before RELEASE.2026-05-28T20-50-32Z, GetObject and HeadObject, and GetObjectTagging from RELEASE.2023-06-16T02-41-06Z, replaced the header with the stored tags only when the object had at least one tag, while GetObjectAttributes, reads through the ZIP-archive read feature, and GetObjectTagging in earlier releases used the client-supplied header for any object. SelectObjectContent, the copy source of CopyObject and UploadPartCopy, GetObjectRetention and GetObjectLegalHold used it for any object before RELEASE.2026-06-06T02-44-06Z. In RELEASE.2026-06-06T02-44-06Z and RELEASE.2026-07-24T16-43-31Z, a header tag with a crafted key could still set the condition on every operation listed above, for any object. A caller whose read access is granted by an IAM policy, or by a bucket policy for anonymous access, conditioned on s3:ExistingObjectTag can forge tag values in the header to read object data, metadata or tags that the policy was intended to deny.\n  \nSeverity: 7.1 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
