@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T04:31:14.818999+09:00",
+  "fetched_at": "2026-12-29T05:02:39.432370+09:00",
   "security_news": [
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. HaloPSA urges self-hosted users to go offline amid",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "bleepingcomputer",
+      "published": "2026-12-29T04:59:35+09:00",
+      "lang": "en"
+    },
     {
       "title": "美 앱티브-윈드리버, 엔비디아와 협력 확대",
       "summary": "앱티브는 이들 산업군에서는 장비가 수십 년간 현장에 배치되는 경우가 많아 장기적인 SW 지원과 보안... 있도록 보안 유지보수, 취약점(Common Vulnerabilities and Exposures,CVE) 해결, 지속적 엔지니어링을 포함한 상용...",
@@ -4515,6 +4527,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-161180 - Borg Backup Server: Authenticated Borg argument injection permits root command execution on backup agents",
+      "summary": "CVE ID :CVE-2026-161180\n  \nPublished : Dec. 28, 2026, 6:03 p.m. | 22 minutes ago\n  \nDescription :Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-161180\n  \nPublished : Dec. 28, 2026, 6:03 p.m. | 22 minutes ago\n  \nDescription :Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-161180\n2. 26.12.29 오전3:03\n3. Borg Backup Server is a GUI manager for multiple B",
+      "cve_id": "CVE-2026-161180",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-161180",
+      "source": "cvefeed",
+      "published": "2026-12-29T03:03:10+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-161177 - Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
       "summary": "CVE ID :CVE-2026-161177\n  \nPublished : Dec. 28, 2026, 5:35 p.m. | 23 minutes ago\n  \nDescription :Tapflow is a self-hosted platform for streaming iOS and Android simulators. Prior to 0.33.0, handleUploadRecording permits any signed-in relay user, including the Viewer role, to use POST /api/v1/recordings/upload to send recordings without a file-size limit, while pipeUpload() writes the streams without reserving free space in /recordings. In the default deployment, where the recordings directory and tapflow.db share a volume, repeated uploads can exhaust that volume and cause database and upload writes to fail until storage is freed, although reads and existing sessions remain available. This issue is fixed in version 0.33.0.\n  \nSeverity: 4.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
