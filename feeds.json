@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-29T05:02:39.432370+09:00",
+  "fetched_at": "2026-12-29T05:32:21.704022+09:00",
   "security_news": [
+    {
+      "title": "헌정 첫 대법원장 탄핵소추… 78년 만에 간판 내린 검찰청 [국내 10대 뉴...",
+      "summary": "6 개인정보 유출 1년 만에 신고 건수 3.4배 늘어 2026년은 해킹으로 국민의 일상이 통째로 털린 해였다.... 지난해 KT 해킹 피해 보상으로 티빙 무료 이용권을 받은 고객들의 개인정보 52만 7000건이 또다시 유출되는 촌극도...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 헌정 첫 대법원장 탄핵소추… 78년 만에 간판 내린 검찰청 [국내 10대 뉴...\n2. 6 개인정보 유출 1년 만에 신고 건수 3.4배 늘어 2026년은 해킹으로 국민의 일상이 \n3. 지난해 KT 해킹 피해 보상으로 티빙 무료 이용권을 받은 고객들의 개인정보 52만 7000",
+      "link": "https://n.news.naver.com/mnews/article/081/0003712971?sid=102",
+      "source": "naver",
+      "published": "2026-12-29T05:03:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
@@ -4528,6 +4540,21 @@
   ],
   "vulnerability": [
     {
+      "title": "CVE-2026-161190 - python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+      "summary": "CVE ID :CVE-2026-161190\n  \nPublished : Dec. 28, 2026, 7:18 p.m. | 17 minutes ago\n  \nDescription :python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the names as bind parameters. Applications that pass untrusted dictionary keys to Collection.find(), Collection.update_match(), Collection.replace_match(), or Collection.delete_match() can have their intended query filters altered. Depending on the operation, this can expose, modify, replace, or delete documents outside the intended match. This issue is fixed in version 8.3.4.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-161190\n  \nPublished : Dec. 28, 2026, 7:18 p.m. | 17 minutes ago\n  \nDescription :python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the names as bind parameters. Applications that pass untrusted dictionary keys to Collection.find(), Collection.update_match(), Collection.replace_match(), or Collection.delete_match() can have their intended query filters altered. Depending on the operation, this can expose, modify, replace, or delete documents outside the intended match. This issue is fixed in version 8.3.4.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-161190\n2. 26.12.29 오전4:18\n3. python-arango is the official Python driver for Ar",
+      "cve_id": "CVE-2026-161190",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-161190",
+      "source": "cvefeed",
+      "published": "2026-12-29T04:18:42+09:00",
+      "lang": "en"
+    },
+    {
       "title": "CVE-2026-161180 - Borg Backup Server: Authenticated Borg argument injection permits root command execution on backup agents",
       "summary": "CVE ID :CVE-2026-161180\n  \nPublished : Dec. 28, 2026, 6:03 p.m. | 22 minutes ago\n  \nDescription :Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "description": "CVE ID :CVE-2026-161180\n  \nPublished : Dec. 28, 2026, 6:03 p.m. | 22 minutes ago\n  \nDescription :Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.\n  \nSeverity: 9.9 | CRITICAL\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -4570,6 +4597,21 @@
       "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
       "source": "msrc",
       "published": "2026-12-29T01:00:00+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\nCVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "description": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\n\nCVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\nCVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.\nAware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-139968\n2. CISA\n3. CISA has added three new vulnerabilities to its Kn",
+      "cve_id": "CVE-2026-139968",
+      "cvss": "",
+      "severity": "",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "cisa",
+      "published": "2026-12-28T21:00:00+09:00",
       "lang": "en"
     },
     {
