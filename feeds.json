@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T00:32:59.301109+09:00",
+  "fetched_at": "2026-12-30T01:01:29.200571+09:00",
   "security_news": [
     {
       "title": "월가 강세론자의 경고…산타랠리 또다른 복병은?[박신영의 개장전 요것...",
@@ -6003,6 +6003,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "summary": "",
+      "description": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. ISC Stormcast For Tuesday, December 29th, 2026 htt\n2. SANS_ISC\n3. 설명 없음",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33660",
+      "source": "sans_isc",
+      "published": "2026-12-30T00:39:31+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-161909 - XWiki Blog Application vulnerable to remote code execution via the blog title",
       "summary": "CVE ID :CVE-2026-161909\n  \nPublished : Dec. 29, 2026, 2:21 p.m. | 59 minutes ago\n  \nDescription :XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected.\n\n\n\nThe Blog Application evaluates the attacker-controlled title property of a Blog.BlogClass object as Velocity code from the privileged, administrator-authored Blog.BlogSheet document. Because the title is evaluated in the sheet's security context, it runs with the sheet author's rights (programming right), regardless of who authored the page that carries the object. As a result, any registered user who can edit a single page, normally every logged-in user since they can edit their own profile, can add a Blog.BlogClass object to a page and place Velocity code in its title, for example a call to $xwiki.parseGroovyFromString. When the page is viewed, the blog sheet executes that code with programming right, giving arbitrary Groovy compilation and operating system command execution in the XWiki server process. No script, programming or admin right is required, and no privileged victim needs to interact with the page: the attacker triggers execution simply by viewing the page they created. This is the blog title counterpart of the blog post content execution fixed in 9.14 (GHSA-gwj6-xpfg-pxwr, CVE-2025-58365); the title code path was not covered by that fix. The blog post title (Blog.BlogPostSheet) is not affected because it is displayed as data without being evaluated. Versions from 6.2-milestone-2 and before 9.15.11 are affected.\n\n\n\nThe vulnerability has been patched in version 9.15.11 of the Blog Application. The patch makes Blog.BlogSheet display the title as data instead of evaluating it, and moves the localized default blog title to a non-evaluating fallback in the sheet, so a stored title is never executed. A migration clears the previous default title value on upgrade so the localized title is preserved.\n\n\n\nThe reliable mitigation is to upgrade. As a temporary mitigation before upgrading, an administrator can edit the Blog.BlogSheet page and replace its evaluated title, #evaluate($!{doc.getValue('title')}), with the non-evaluating $!doc.getValue('title'). The default blog's home page may then show its title literally until the upgrade, which also restores the localized title.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
