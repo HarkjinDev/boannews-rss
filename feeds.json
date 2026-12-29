@@ -1,6 +1,42 @@
 {
-  "fetched_at": "2026-12-29T19:33:08.040640+09:00",
+  "fetched_at": "2026-12-29T20:02:43.469951+09:00",
   "security_news": [
+    {
+      "title": "해킹하는 AI, 막아내는 AI…같은 기술인데 왜 뚫리는 걸까?",
+      "summary": "보안 수준이 높은 금융권에 이어 22일에는 공공기관인 관세청이 해킹돼 무려 86만명의 개인정보가... 도구였던 AI, ‘AI 에이전트’ 등장으로 더 적극 활용 미국 회계감사원(GAO)은 11월 발표한 ‘AI와 사이버보안(AI and...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 관세청 해킹으로 86만명 개인정보 유출 발생\n2. AI 에이전트 활용 공격, 보안 AI로도 방어 한계\n3. 금융권 이어 공공기관도 AI 공격 위험 노출",
+      "link": "https://n.news.naver.com/mnews/article/662/0000111605?sid=104",
+      "source": "naver",
+      "published": "2026-12-29T19:50:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.\nThe post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek.",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Citrix Cloud Service, Apache 취약점 통해 해킹\n2. 고객 데이터 유출, Apache Axis 취약점 악용\n3. Citrix Endpoint Management 서비스 영향",
+      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "securityweek",
+      "published": "2026-12-29T19:50:00+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "'홈플 사태' 김병주 MBK 회장, 증거 불충분으로 '혐의없음'",
+      "summary": "중수청은 자체 인지를 통해 강제수사에 돌입한 한화오션 전현직 직원들의 기술유출 사건, 공소청·법무부·한국거래소·한국산업은행·한국예탁결제원 등 5개 기관 해킹 사건 등 사건을 수사 중이다.",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 홈플 사태 김병주 MBK 회장, 혐의없음 처분\n2. 중수청, 한화오션 기술유출 등 5개 기관 해킹 수사\n3. 범죄 혐의 입증 증거 부족으로 혐의없음",
+      "link": "https://n.news.naver.com/mnews/article/022/0004186678?sid=102",
+      "source": "naver",
+      "published": "2026-12-29T19:37:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.\nThe post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
@@ -6313,21 +6349,6 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-160386",
       "source": "cvefeed",
       "published": "2026-12-27T06:18:31+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-156663 - Improper Validation of Specified Quantity in Input in the go-parsesyslog RFC 5424 parser allows a remote sender to panic the parsing process with a frame whose declared length is shorter than its header",
-      "summary": "CVE ID :CVE-2026-156663\n  \nPublished : Dec. 26, 2026, 10:50 a.m. | 10 minutes ago\n  \nDescription :Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 before 0.3.2. A party that supplies an RFC 5425 octet counted frame whose declared length is shorter than the frame's own header stops the parsing goroutine with a runtime panic. The RFC 5425 transport frames a syslog message as a decimal octet count, a space, and the message. ParseReader reads that count into wantLength through parseMessageLength(), which also subtracts the count field and its separating space from the running byte counter r.len. The parser then reads the priority, the protocol version, the timestamp, the hostname, the application name, the process id, the message id and the structured data, and r.len grows by the bytes each part consumes. No step between the count and the body read compares r.len against wantLength. ParseReader allocates the body with md := make([]byte, wantLength-r.len). Where the header consumed more bytes than the frame declared, that expression is negative and the Go runtime stops the goroutine with runtime error: makeslice: len out of range. ParseString calls ParseReader and reaches the same line. A panic ends the process where the calling code does not recover it. ParseReader takes an io.Reader, and the README names a network socket among the sources, alongside standard input and a file. The panic reproduces on 0.3.0 and 0.3.1 with the frame 4 <34>1 2025-10-21T15:30:00Z h a p m - xyz, which declares four octets and carries forty.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-156663\n  \nPublished : Dec. 26, 2026, 10:50 a.m. | 10 minutes ago\n  \nDescription :Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 before 0.3.2. A party that supplies an RFC 5425 octet counted frame whose declared length is shorter than the frame's own header stops the parsing goroutine with a runtime panic. The RFC 5425 transport frames a syslog message as a decimal octet count, a space, and the message. ParseReader reads that count into wantLength through parseMessageLength(), which also subtracts the count field and its separating space from the running byte counter r.len. The parser then reads the priority, the protocol version, the timestamp, the hostname, the application name, the process id, the message id and the structured data, and r.len grows by the bytes each part consumes. No step between the count and the body read compares r.len against wantLength. ParseReader allocates the body with md := make([]byte, wantLength-r.len). Where the header consumed more bytes than the frame declared, that expression is negative and the Go runtime stops the goroutine with runtime error: makeslice: len out of range. ParseString calls ParseReader and reaches the same line. A panic ends the process where the calling code does not recover it. ParseReader takes an io.Reader, and the README names a network socket among the sources, alongside standard input and a file. The panic reproduces on 0.3.0 and 0.3.1 with the frame 4 <34>1 2025-10-21T15:30:00Z h a p m - xyz, which declares four octets and carries forty.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-156663\n2. 26.12.26 오후7:50\n3. Improper Validation of Specified Quantity in Input",
-      "cve_id": "CVE-2026-156663",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-156663",
-      "source": "cvefeed",
-      "published": "2026-12-26T19:50:55+09:00",
       "lang": "en"
     }
   ],
