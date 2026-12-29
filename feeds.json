@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T20:32:46.834068+09:00",
+  "fetched_at": "2026-12-29T21:01:30.480840+09:00",
   "security_news": [
     {
       "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8...",
@@ -35,6 +35,18 @@
       "link": "https://n.news.naver.com/mnews/article/018/0006432470?sid=102",
       "source": "naver",
       "published": "2026-12-29T20:24:00+09:00",
+      "lang": "ko"
+    },
+    {
+      "title": "[이슈] 정부, 연말연시 사이버안보 특별대응 가동…보안특화 AI모델 조기...",
+      "summary": "최근 인공지능(AI)을 악용한 사이버공격과 연이은 산업·금융권 해킹 사고가 잇따르고 있는 가운데 정부가... 국가 사이버 방어망을 대폭 강화한다는 계획이다. 특히, 이재명 대통령이 별도로 지시한 범정부 사이버보안...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 정부, AI 악용 공격 대응 강화\n2. 연말연시 특별대응 가동\n3. 국가 사이버 방어망 대폭 강화",
+      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751903",
+      "source": "naver",
+      "published": "2026-12-29T20:08:00+09:00",
       "lang": "ko"
     },
     {
@@ -5928,18 +5940,6 @@
       "source": "naver",
       "published": "2026-12-26T21:18:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인...",
-      "summary": "캐나다 통신보안국(CSE) 산하 캐나다 사이버보안센터(CCCS)는 최근 '2027~2028 국가 사이버 위협 평가(National Cyber Threat Assessment 2027-2028)' 보고서를 공개했다. 2026년 11월 25일까지 확보한 기밀·비기밀 정보와 위협...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 캐나다 CCCS, 2027~2028년 AI 자율형 해킹 등 사이버 위협 전망\n2. 국가 핵심 기반 시설, 민주주의 과정 등 공격 예상\n3. AI 기반 신종 악성코드 등장 가능성, 민관 협력 강화 필요",
-      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
-      "source": "naver",
-      "published": "2026-12-26T21:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -5956,6 +5956,21 @@
       "link": "https://isc.sans.edu/diary/rss/33658",
       "source": "sans_isc",
       "published": "2026-12-29T20:22:43+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-161067 - httpx2: Cookie handling on long URLs can exhaust client memory and CPU",
+      "summary": "CVE ID :CVE-2026-161067\n  \nPublished : Dec. 29, 2026, 10:18 a.m. | 1 hour, 1 minute ago\n  \nDescription :HTTPX2 before 2.17.0 passed the full request URL to Python's http.cookiejar. An attacker-controlled or compromised HTTP server can make Client or AsyncClient allocate excessive memory or spend several seconds of CPU time processing cookies. Applications can suffer event loop stalls, worker starvation, or process termination from memory exhaustion.\n\nFor every cookie without a Path attribute, the jar stored a separate copy of the request directory, so a response with many Set-Cookie headers on a long request path retained memory proportional to the number of cookies multiplied by the directory length. This variant requires redirect following or an attacker-supplied request URL.\n\nThe jar also escaped the request path once for every stored cookie path when building a Cookie header. A response that stores cookies at many distinct paths and returns a long Location header triggers this cost even when redirects are not followed, so default clients are affected. Network timeouts do not bound this synchronous work.\n\nVersion 2.17.0 bounds the request path exposed to the cookie jar.\n  \nSeverity: 6.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-161067\n  \nPublished : Dec. 29, 2026, 10:18 a.m. | 1 hour, 1 minute ago\n  \nDescription :HTTPX2 before 2.17.0 passed the full request URL to Python's http.cookiejar. An attacker-controlled or compromised HTTP server can make Client or AsyncClient allocate excessive memory or spend several seconds of CPU time processing cookies. Applications can suffer event loop stalls, worker starvation, or process termination from memory exhaustion.\n\nFor every cookie without a Path attribute, the jar stored a separate copy of the request directory, so a response with many Set-Cookie headers on a long request path retained memory proportional to the number of cookies multiplied by the directory length. This variant requires redirect following or an attacker-supplied request URL.\n\nThe jar also escaped the request path once for every stored cookie path when building a Cookie header. A response that stores cookies at many distinct paths and returns a long Location header triggers this cost even when redirects are not followed, so default clients are affected. Network timeouts do not bound this synchronous work.\n\nVersion 2.17.0 bounds the request path exposed to the cookie jar.\n  \nSeverity: 6.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-161067\n2. 26.12.29 오후7:18\n3. HTTPX2 before 2.17.0 passed the full request URL t",
+      "cve_id": "CVE-2026-161067",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-161067",
+      "source": "cvefeed",
+      "published": "2026-12-29T19:18:48+09:00",
       "lang": "en"
     },
     {
