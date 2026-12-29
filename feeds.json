@@ -1,6 +1,30 @@
 {
-  "fetched_at": "2026-12-29T19:04:43.873526+09:00",
+  "fetched_at": "2026-12-29T19:33:08.040640+09:00",
   "security_news": [
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.\nThe post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. HaloPSA 제로데이 취약점 'Halo2Shell' 공개 1일 만에 악용.\n2. 공격자는 2000건 이상 자기 호스팅 환경 타겟.\n3. HaloPSA는 모든 호스팅 환경 패치 완료.",
+      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "securityweek",
+      "published": "2026-12-29T19:25:43+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "해킹 우려에 靑도 대응...사이버 보안 강화 속도",
+      "summary": "공공뉴스=조민주 기자 최근 인공지능(AI)을 악용한 해킹과 대규모 개인정보 유출 사고가 잇따르면서 정부와... 진화하는 해킹 기술을 따라잡기 어렵다고 지적했다. ISMS-P 인증을 갱신한 당일 해킹 피해를 신고한 사례가...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 靑, AI 악용 해킹 및 개인정보 유출 대응 중\n2. ISMS-P 인증 갱신 당일 해킹 피해 신고 사례 발생\n3. 진화하는 해킹 기술 따라잡기 어려움 지적",
+      "link": "http://www.00news.co.kr/news/articleView.html?idxno=109152",
+      "source": "naver",
+      "published": "2026-12-29T19:02:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "[속보] 외국인 개인정보도 털려…법무부 출입국 관련 '해킹' 39만명 유출",
       "summary": "법무부 출입국 관련 홈페이지가 외부 공격을 받아 외국인 개인정보 약 39만8000건이 유출된 것으로 나타났다. 법무부는 29일 현재까지 분석한 비정상 접근 기록 등을 토대로 전자여행허가(K-ETA) 신청 정보 약 1만2000건...",
@@ -5868,21 +5892,24 @@
       "source": "naver",
       "published": "2026-12-26T20:08:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "움브라(UMBRA) 옛 V1 풀, 의심 활동에 긴급 폐쇄…디파이라마 '8만2,450달...",
-      "summary": "디파이라마는 이번 사건을 25일 발생한 '움브라 프라이버시 V1' 해킹으로 등록하고 유출 규모를 8만2,450달러로 잡았다. 설명에 따르면 한 지갑은 미미한 금액을 예치한 뒤 정상 출금 기능으로 V1 풀의 USDC·USDT...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 디파이라마, 움브라 프라이버시 V1 풀 해킹으로 8만2,450달러 유출\n2. V1 풀에서 USDC·USDT 등 자산, 의심 활동 후 정상 출금 기능으로 유출\n3. 움브라, 해당 풀 긴급 폐쇄 조치",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855342",
-      "source": "naver",
-      "published": "2026-12-26T19:12:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-158640 - Heap off-by-one buffer overflow in psycopg2 parse_hex()",
+      "summary": "CVE ID :CVE-2026-158640\n  \nPublished : Dec. 29, 2026, 9:18 a.m. | 40 minutes ago\n  \nDescription :Heap off-by-one overflow in hexadecimal bytea decoding psycopg2 2.9.12, commit 3a6d9d6d, contains an off-by-one heap overflow in parse_hex(). Hexadecimal bytea values are routed to this function by typecast_BINARY_cast() (psycopg/typecast_binary.c:108-126), registered for PostgreSQL type OID 17 (psycopg/typecast_builtins.c:13,49). parse_hex() allocates (sizein - 2) >> 1 bytes but writes a high nibble through *po = c << 4 before confirming that a corresponding low nibble exists (psycopg/typecast_binary.c:182-212). With 2n+1 hex digits, this writes at bufout[n] after allocating only n bytes.The vulnerability is reachable through an ordinary database fetch. PQgetvalue() and PQgetlength() provide the server response directly to the registered caster, and a value beginning with \\\\x is sent to parse_hex(). The source itself states that this function is called \"upon database response\" (psycopg/typecast_binary.c:197-200). A malicious endpoint can therefore advertise a bytea column and return an odd-length value such as \\\\xABC, causing a one-byte out-of-bounds write whose high nibble is attacker-controlled.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-158640\n  \nPublished : Dec. 29, 2026, 9:18 a.m. | 40 minutes ago\n  \nDescription :Heap off-by-one overflow in hexadecimal bytea decoding psycopg2 2.9.12, commit 3a6d9d6d, contains an off-by-one heap overflow in parse_hex(). Hexadecimal bytea values are routed to this function by typecast_BINARY_cast() (psycopg/typecast_binary.c:108-126), registered for PostgreSQL type OID 17 (psycopg/typecast_builtins.c:13,49). parse_hex() allocates (sizein - 2) >> 1 bytes but writes a high nibble through *po = c << 4 before confirming that a corresponding low nibble exists (psycopg/typecast_binary.c:182-212). With 2n+1 hex digits, this writes at bufout[n] after allocating only n bytes.The vulnerability is reachable through an ordinary database fetch. PQgetvalue() and PQgetlength() provide the server response directly to the registered caster, and a value beginning with \\\\x is sent to parse_hex(). The source itself states that this function is called \"upon database response\" (psycopg/typecast_binary.c:197-200). A malicious endpoint can therefore advertise a bytea column and return an odd-length value such as \\\\xABC, causing a one-byte out-of-bounds write whose high nibble is attacker-controlled.\n  \nSeverity: 8.8 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-158640\n2. 26.12.29 오후6:18\n3. Heap off-by-one overflow in hexadecimal bytea deco",
+      "cve_id": "CVE-2026-158640",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-158640",
+      "source": "cvefeed",
+      "published": "2026-12-29T18:18:01+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-103103 - Shim-unsigned-x64: shim-unsigned-aarch64: shim: mokmanager stack overflow when getvariable reuses datasize from mokauth into mokdelauth",
       "summary": "CVE ID :CVE-2026-103103\n  \nPublished : Dec. 29, 2026, 5:45 a.m. | 14 minutes ago\n  \nDescription :A flaw was found in shim. A local attacker with administrative privileges can exploit this vulnerability to achieve arbitrary code execution or compromise boot integrity during system startup. This issue occurs because MokManager reuses an unreset buffer size value when reading consecutive authentication variables from Unified Extensible Firmware Interface (UEFI) non-volatile storage, triggering a stack-based buffer overflow.\n  \nSeverity: 4.1 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
