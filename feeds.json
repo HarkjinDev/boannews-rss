@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T01:04:33.974556+09:00",
+  "fetched_at": "2027-01-01T01:32:32.974583+09:00",
   "security_news": [
+    {
+      "title": "[글로벌 특징주] 전쟁·해킹·AI 경쟁…월가가 꼽은 2027년 3대 지정학 리...",
+      "summary": "투자자들이 전쟁과 사이버 해킹, 인공지능(AI)발 충격 등 시장을 뒤흔들 수 있는 돌발 변수에 대한 우려를... 미 연방수사국(FBI)이 북한 해커의 소행으로 지목한 약 63억 달러 규모의 바이낸스 자산 탈취 등 일련의 사이버...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. [글로벌 특징주] 전쟁·해킹·AI 경쟁…월가가 꼽은 2027년 3대 지정학 리...\n2. 투자자들이 전쟁과 사이버 해킹, 인공지능(AI)발 충격 등 시장을 뒤흔들 수 있는 돌발 변\n3. 미 연방수사국(FBI)이 북한 해커의 소행으로 지목한 약 63억 달러 규모의 바이낸스 자산",
+      "link": "https://www.newspim.com/news/view/20270101000032",
+      "source": "naver",
+      "published": "2027-01-01T01:25:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀...",
       "summary": "한편으로 AI를 앞세운 사이버 공격이 활개를 치면서 전 세계 기업들이 뚫리고 개인정보가 유출됐다. 빌... AI 거버넌스 AI를 악용한 사이버 공격이 거세지면서 올해는 AI 안전성과 통제권 확보에 대한 요구가 한층 커진다....",
@@ -5988,21 +6000,39 @@
       "source": "naver",
       "published": "2026-12-29T13:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "해킹 비상에도 '반쪽' 과방위⋯국힘 불참 속 정부 대응 점검(종합)",
-      "summary": "회의에서는 해킹 관련 경찰 수사 지연과 정보보호 관리·감독 실효성, 국가 사이버보안 대응체계의 한계... LGU+ 수사 지연⋯클라우드 업계 긴급 소집 이날 회의에서는 LG유플러스의 해킹 증거인멸 의혹에 대한 경찰 수사가...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 해킹 비상에도 '반쪽' 과방위⋯국힘 불참 속 정부 대응 점검(종합) 회의에서는 해킹 관련 \n2. LGU+ 수사 지연⋯클라우드 업계 긴급 소집 이날 회의에서는 LG유플러스의 해킹 증거인멸 ",
-      "link": "https://n.news.naver.com/mnews/article/031/0001087790?sid=105",
-      "source": "naver",
-      "published": "2026-12-29T12:59:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-120669 - Use-after-free of a QUIC stream while delivering STREAM frame data in the Zephyr QUIC stack",
+      "summary": "CVE ID :CVE-2026-120669\n  \nPublished : Dec. 31, 2026, 4:19 p.m. | 13 minutes ago\n  \nDescription :The QUIC STREAM frame handler handle_stream_frame() in subsys/net/lib/quic/quic_packet.c used the target struct quic_stream without holding a reference. For a stream opened by the peer, the only reference was handed to the accept queue (k_fifo_put(&conn->incoming.stream_q, ...)) before the frame's data was delivered, and a stream returned by quic_find_stream() was likewise returned without a reference and without checking that it was still in use.\n\nThe QUIC service thread runs at the lowest preemptive priority by default (CONFIG_QUIC_SERVICE_THREAD_PRIO = NUM_PREEMPT_PRIORITIES), so an application thread woken by accept() or by poll()/recv() readiness preempts it inside the frame handler. If the application then closes the stream, or closes the connection so that unaccepted streams are drained, the stream's last reference is dropped and its slot in the static stream pool is released, possibly to be reinitialized for a different stream. The service thread then calls quic_stream_receive_data() on, or writes received_early_data to, the released slot. A remote QUIC peer controls the frames and their timing, but the outcome depends on how the application reacts to the stream and on thread scheduling.\n\nThe effect is a use-after-free of a pool-allocated stream object: peer data and flow-control state can be written into a stream that has been released or reassigned (including one belonging to another connection), and the stream's mutex and condition variable can be reinitialized while they are in use, which can corrupt state or crash the stack. Copies stay bounded by the stream receive buffer size. QUIC is marked experimental.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-120669\n  \nPublished : Dec. 31, 2026, 4:19 p.m. | 13 minutes ago\n  \nDescription :The QUIC STREAM frame handler handle_stream_frame() in subsys/net/lib/quic/quic_packet.c used the target struct quic_stream without holding a reference. For a stream opened by the peer, the only reference was handed to the accept queue (k_fifo_put(&conn->incoming.stream_q, ...)) before the frame's data was delivered, and a stream returned by quic_find_stream() was likewise returned without a reference and without checking that it was still in use.\n\nThe QUIC service thread runs at the lowest preemptive priority by default (CONFIG_QUIC_SERVICE_THREAD_PRIO = NUM_PREEMPT_PRIORITIES), so an application thread woken by accept() or by poll()/recv() readiness preempts it inside the frame handler. If the application then closes the stream, or closes the connection so that unaccepted streams are drained, the stream's last reference is dropped and its slot in the static stream pool is released, possibly to be reinitialized for a different stream. The service thread then calls quic_stream_receive_data() on, or writes received_early_data to, the released slot. A remote QUIC peer controls the frames and their timing, but the outcome depends on how the application reacts to the stream and on thread scheduling.\n\nThe effect is a use-after-free of a pool-allocated stream object: peer data and flow-control state can be written into a stream that has been released or reassigned (including one belonging to another connection), and the stream's mutex and condition variable can be reinitialized while they are in use, which can corrupt state or crash the stack. Copies stay bounded by the stream receive buffer size. QUIC is marked experimental.\n  \nSeverity: 4.8 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-120669\n2. 27.01.01 오전1:19\n3. The QUIC STREAM frame handler handle_stream_frame(",
+      "cve_id": "CVE-2026-120669",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-120669",
+      "source": "cvefeed",
+      "published": "2027-01-01T01:19:18+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-163565 - pandora-analysis pandora unoserver_launcher.py Denial of Service via Unhandled LibreOffice Process Termination",
+      "summary": "CVE ID :CVE-2026-163565\n  \nPublished : Dec. 31, 2026, 3:18 p.m. | 1 hour, 14 minutes ago\n  \nDescription :The unoserver_launcher.py component in pandora-analysis/pandora (version 1.14.1 per supplied context) fails to recover when the LibreOffice subprocess terminates unexpectedly. The _to_run_forever method, which is responsible for maintaining the service lifecycle, was implemented as a no-op (ellipsis body). As a result, when the underlying AbstractManager.run loop observed that the LibreOffice process had exited, the service stopped permanently instead of restarting the document converter. Because pandora processes untrusted and potentially malicious documents as part of its analysis workflow, a crafted or malformed document could cause LibreOffice to crash, leading to a persistent denial of service of the document conversion and analysis functionality. The impact is limited to availability; the patch evidence does not indicate confidentiality or integrity consequences. The vulnerability is a lack of resilience/recovery rather than a crash-prevention fix: the patch does not stop LibreOffice from crashing but ensures the service restarts afterward.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-163565\n  \nPublished : Dec. 31, 2026, 3:18 p.m. | 1 hour, 14 minutes ago\n  \nDescription :The unoserver_launcher.py component in pandora-analysis/pandora (version 1.14.1 per supplied context) fails to recover when the LibreOffice subprocess terminates unexpectedly. The _to_run_forever method, which is responsible for maintaining the service lifecycle, was implemented as a no-op (ellipsis body). As a result, when the underlying AbstractManager.run loop observed that the LibreOffice process had exited, the service stopped permanently instead of restarting the document converter. Because pandora processes untrusted and potentially malicious documents as part of its analysis workflow, a crafted or malformed document could cause LibreOffice to crash, leading to a persistent denial of service of the document conversion and analysis functionality. The impact is limited to availability; the patch evidence does not indicate confidentiality or integrity consequences. The vulnerability is a lack of resilience/recovery rather than a crash-prevention fix: the patch does not stop LibreOffice from crashing but ensures the service restarts afterward.\n  \nSeverity: 6.9 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-163565\n2. 27.01.01 오전12:18\n3. The unoserver_launcher.py component in pandora-ana",
+      "cve_id": "CVE-2026-163565",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-163565",
+      "source": "cvefeed",
+      "published": "2027-01-01T00:18:10+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2026-162426 - Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m",
       "summary": "CVE ID :CVE-2026-162426\n  \nPublished : Dec. 31, 2026, 2:10 p.m. | 19 minutes ago\n  \nDescription :Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin in dig and dig_m.\n\nData::Dig walks a chain of methods, hash keys and array indexes, stopping at the first undef.\n\nA step taken on an object or a string is called as a method, and nothing refuses a name that contains \"::\". Perl resolves such a name in the named package, so a step such as File::Path::remove_tree or CORE::readpipe calls that function with the walked value as its argument. dig takes every string it reaches as a class name, so no object is needed and the strings in decoded JSON are enough.\n\nAn attacker who chooses the steps, such as through a dotted field selector, can call any function loaded in the process with a value from the data. If a string in the data is also theirs, they can run it as a shell command or as Perl code.\n  \nSeverity: 0.0 | NA\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
@@ -6121,6 +6151,21 @@
       "link": "https://cvefeed.io/vuln/detail/CVE-2026-162591",
       "source": "cvefeed",
       "published": "2026-12-31T01:19:27+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "description": "Updated an acknowledgement. This is an informational change only.",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-142746\n2. MSRC\n3. Updated an acknowledgement. This is an information",
+      "cve_id": "CVE-2026-142746",
+      "cvss": "",
+      "severity": "",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+      "source": "msrc",
+      "published": "2026-12-31T01:00:00+09:00",
       "lang": "en"
     },
     {
