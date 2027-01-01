@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T23:02:40.814956+09:00",
+  "fetched_at": "2027-01-01T23:32:24.006558+09:00",
   "security_news": [
+    {
+      "title": "LG에너지솔루션, 개인정보 유출 가능성···외부 클라우드PC 격리·차단",
+      "summary": "인프라 보안 점검이 이어지고 있다. 1일 LG에너지솔루션에 따르면 외부 서비스제공자의 업무용 클라우드... LG에너지솔루션은 침해 정황이 확인된 시스템의 격리, 접속 경로 차단, 보안 모니터링 강화 등의 조치를...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. LG에너지솔루션, 외부 클라우드PC에서 침해 정황 발견\n2. 외부 서비스 제공자 클라우드PC서 정보 유출 가능성 확인\n3. 침해 시스템 격리, 접속 차단 등 긴급 조치 진행",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030084",
+      "source": "naver",
+      "published": "2027-01-01T23:16:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "서울대 이어 연세대 미래캠퍼스도 개인정보 유출",
       "summary": "앞서 서울대는 지난해 11월 중앙도서관 홈페이지 해킹으로도 개인정보 유출 피해를 입었다. 연세대... 경희대도 지난달 학사·행정 시스템인 인포21에서 해킹 공격을 발견했다. 경희대 대학주보에 따르면 공격자가...",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-30T03:48:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "\"AI 해킹 심각, 범정부 대응기구 마련할 것\"",
-      "summary": "NHN클라우드, KT클라우드, 네이버클라우드, 카카오클라우드 등 국내 주요 클라우드 사업자에서 침해사고가 잇따르자 정부가 업계 보안책임자들을 소집해 긴급 보안점검에 나섰다. 정부가 추진 중인 범정부 사이버보안...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. \"AI 해킹 심각, 범정부 대응기구 마련할 것\" NHN클라우드, KT클라우드, 네이버클라우\n2. 정부가 추진 중인 범정부 사이버보안...",
-      "link": "https://n.news.naver.com/mnews/article/008/0005461668?sid=105",
-      "source": "naver",
-      "published": "2026-12-30T03:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6527,21 +6527,6 @@
       "source": "krcert_notice",
       "published": "2026-12-30T00:00:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "CVE-2026-161909 - XWiki Blog Application vulnerable to remote code execution via the blog title",
-      "summary": "CVE ID :CVE-2026-161909\n  \nPublished : Dec. 29, 2026, 2:21 p.m. | 59 minutes ago\n  \nDescription :XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected.\n\n\n\nThe Blog Application evaluates the attacker-controlled title property of a Blog.BlogClass object as Velocity code from the privileged, administrator-authored Blog.BlogSheet document. Because the title is evaluated in the sheet's security context, it runs with the sheet author's rights (programming right), regardless of who authored the page that carries the object. As a result, any registered user who can edit a single page, normally every logged-in user since they can edit their own profile, can add a Blog.BlogClass object to a page and place Velocity code in its title, for example a call to $xwiki.parseGroovyFromString. When the page is viewed, the blog sheet executes that code with programming right, giving arbitrary Groovy compilation and operating system command execution in the XWiki server process. No script, programming or admin right is required, and no privileged victim needs to interact with the page: the attacker triggers execution simply by viewing the page they created. This is the blog title counterpart of the blog post content execution fixed in 9.14 (GHSA-gwj6-xpfg-pxwr, CVE-2025-58365); the title code path was not covered by that fix. The blog post title (Blog.BlogPostSheet) is not affected because it is displayed as data without being evaluated. Versions from 6.2-milestone-2 and before 9.15.11 are affected.\n\n\n\nThe vulnerability has been patched in version 9.15.11 of the Blog Application. The patch makes Blog.BlogSheet display the title as data instead of evaluating it, and moves the localized default blog title to a non-evaluating fallback in the sheet, so a stored title is never executed. A migration clears the previous default title value on upgrade so the localized title is preserved.\n\n\n\nThe reliable mitigation is to upgrade. As a temporary mitigation before upgrading, an administrator can edit the Blog.BlogSheet page and replace its evaluated title, #evaluate($!{doc.getValue('title')}), with the non-evaluating $!doc.getValue('title'). The default blog's home page may then show its title literally until the upgrade, which also restores the localized title.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-161909\n  \nPublished : Dec. 29, 2026, 2:21 p.m. | 59 minutes ago\n  \nDescription :XWiki Blog Application is an XWiki extension to create and manage blogs in a wiki. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected.\n\n\n\nThe Blog Application evaluates the attacker-controlled title property of a Blog.BlogClass object as Velocity code from the privileged, administrator-authored Blog.BlogSheet document. Because the title is evaluated in the sheet's security context, it runs with the sheet author's rights (programming right), regardless of who authored the page that carries the object. As a result, any registered user who can edit a single page, normally every logged-in user since they can edit their own profile, can add a Blog.BlogClass object to a page and place Velocity code in its title, for example a call to $xwiki.parseGroovyFromString. When the page is viewed, the blog sheet executes that code with programming right, giving arbitrary Groovy compilation and operating system command execution in the XWiki server process. No script, programming or admin right is required, and no privileged victim needs to interact with the page: the attacker triggers execution simply by viewing the page they created. This is the blog title counterpart of the blog post content execution fixed in 9.14 (GHSA-gwj6-xpfg-pxwr, CVE-2025-58365); the title code path was not covered by that fix. The blog post title (Blog.BlogPostSheet) is not affected because it is displayed as data without being evaluated. Versions from 6.2-milestone-2 and before 9.15.11 are affected.\n\n\n\nThe vulnerability has been patched in version 9.15.11 of the Blog Application. The patch makes Blog.BlogSheet display the title as data instead of evaluating it, and moves the localized default blog title to a non-evaluating fallback in the sheet, so a stored title is never executed. A migration clears the previous default title value on upgrade so the localized title is preserved.\n\n\n\nThe reliable mitigation is to upgrade. As a temporary mitigation before upgrading, an administrator can edit the Blog.BlogSheet page and replace its evaluated title, #evaluate($!{doc.getValue('title')}), with the non-evaluating $!doc.getValue('title'). The default blog's home page may then show its title literally until the upgrade, which also restores the localized title.\n  \nSeverity: 8.7 | HIGH\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-161909\n2. 26.12.29 오후11:21\n3. XWiki Blog Application is an XWiki extension to cr",
-      "cve_id": "CVE-2026-161909",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-161909",
-      "source": "cvefeed",
-      "published": "2026-12-29T23:21:49+09:00",
-      "lang": "en"
     }
   ],
   "reputation": [
