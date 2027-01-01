@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T22:01:31.190656+09:00",
+  "fetched_at": "2027-01-01T22:31:13.973511+09:00",
   "security_news": [
     {
       "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해...",
@@ -6003,6 +6003,21 @@
     }
   ],
   "vulnerability": [
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "summary": "Introduction\r",
+      "description": "Introduction\r",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. Another site impersonating a legitimate software c\n2. SANS_ISC\n3. Introduction",
+      "cve_id": "",
+      "cvss": "",
+      "severity": "",
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "source": "sans_isc",
+      "published": "2027-01-01T22:20:57+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2027-1972 - Missing subscription check on the MCP endpoints lets organizations without a plan use the AI agent",
       "summary": "CVE ID :CVE-2027-1972\n  \nPublished : Jan. 1, 2027, 9:34 a.m. | 23 minutes ago\n  \nDescription :Postiz offers an MCP server that accepts the same API key as the public API and exposes the Postiz tools and the AI agent to MCP clients. The public API refuses an organization without a subscription, and the web interface makes the AI agent available on paid plans only. The MCP endpoints that sign in with an API key did not check for a subscription, so an organization without one could connect and call the agent, and each call ran the configured language model at the operator's expense. No credits were deducted. This is a missing authorization check in the MCP server.\n\nThis affects installations with Stripe billing configured, such as the hosted service. Installations without billing make every feature available and are not affected. Any registered user can make the requests, and self-registration is open unless DISABLE_REGISTRATION is set.\n  \nSeverity: 5.4 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
