@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2027-01-01T19:01:43.062533+09:00",
+  "fetched_at": "2027-01-01T19:31:30.548533+09:00",
   "security_news": [
+    {
+      "title": "서울대 이메일 해킹…학적정보 노출도 2년 가까이 몰라(종합)",
+      "summary": "에쓰비씨테크놀로지는 \"비밀번호 자체는 유출되지 않았지만 보안 강화를 위해 구글 계정 설정에서 2단계 인증 사용 및 비밀번호 변경을 권장한다\"고 전했다. 외부 공격뿐 아니라 학내 구성원의 관리 소홀로...",
+      "content": "",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. 서울대 이메일 해킹으로 학적정보 노출, 2년간 인지 못함\n2. 에쓰비씨테크놀로지는 비밀번호 유출은 없었으나, 2단계 인증 권장\n3. 외부 공격 및 구성원 관리 소홀로 보안 강화 필요",
+      "link": "https://n.news.naver.com/mnews/article/003/0014419730?sid=102",
+      "source": "naver",
+      "published": "2027-01-01T19:08:00+09:00",
+      "lang": "ko"
+    },
     {
       "title": "릴레이 프로토콜, 해킹 공격에 전 체인 서비스 중단…피해 1,090만달러 추...",
       "summary": "사이버식스티가 이더리움과 베이스 원장을 추적하니, 유출은 UTC 오전 6시42분(오후 3시42분)... 사이버식스티는 상당액이 릴레이가 공개한 solver 지갑에서, 나머지는 고객 예치금이 쌓이는 예치 계약에서...",
@@ -5988,18 +6000,6 @@
       "source": "naver",
       "published": "2026-12-30T00:02:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[증시 프리즘] 인프라 구축 끝나고 '수익화' 열린다…2027년 상반기 AI 소...",
-      "summary": "생성형 AI와 에이전트 기반 자동화가 기업 내부망과 클라우드 깊숙이 파고들수록 고도화된 해킹과 데이터 유출 위협도 비례해서 커지고 있다. 보안 투자는 경기를 크게 타지 않는 필수 지출 성격이 강한 데다 지정학적...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. [증시 프리즘] 인프라 구축 끝나고 '수익화' 열린다…2027년 상반기 AI 소...\n2. 생성형 AI와 에이전트 기반 자동화가 기업 내부망과 클라우드 깊숙이 파고들수록 고도화된 해\n3. 보안 투자는 경기를 크게 타지 않는 필수 지출 성격이 강한 데다 지정학적...",
-      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99259",
-      "source": "naver",
-      "published": "2026-12-30T00:00:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
@@ -6661,21 +6661,6 @@
       "link": "https://isc.sans.edu/diary/rss/33658",
       "source": "sans_isc",
       "published": "2026-12-29T20:22:43+09:00",
-      "lang": "en"
-    },
-    {
-      "title": "CVE-2026-161067 - httpx2: Cookie handling on long URLs can exhaust client memory and CPU",
-      "summary": "CVE ID :CVE-2026-161067\n  \nPublished : Dec. 29, 2026, 10:18 a.m. | 1 hour, 1 minute ago\n  \nDescription :HTTPX2 before 2.17.0 passed the full request URL to Python's http.cookiejar. An attacker-controlled or compromised HTTP server can make Client or AsyncClient allocate excessive memory or spend several seconds of CPU time processing cookies. Applications can suffer event loop stalls, worker starvation, or process termination from memory exhaustion.\n\nFor every cookie without a Path attribute, the jar stored a separate copy of the request directory, so a response with many Set-Cookie headers on a long request path retained memory proportional to the number of cookies multiplied by the directory length. This variant requires redirect following or an attacker-supplied request URL.\n\nThe jar also escaped the request path once for every stored cookie path when building a Cookie header. A response that stores cookies at many distinct paths and returns a long Location header triggers this cost even when redirects are not followed, so default clients are affected. Network timeouts do not bound this synchronous work.\n\nVersion 2.17.0 bounds the request path exposed to the cookie jar.\n  \nSeverity: 6.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "description": "CVE ID :CVE-2026-161067\n  \nPublished : Dec. 29, 2026, 10:18 a.m. | 1 hour, 1 minute ago\n  \nDescription :HTTPX2 before 2.17.0 passed the full request URL to Python's http.cookiejar. An attacker-controlled or compromised HTTP server can make Client or AsyncClient allocate excessive memory or spend several seconds of CPU time processing cookies. Applications can suffer event loop stalls, worker starvation, or process termination from memory exhaustion.\n\nFor every cookie without a Path attribute, the jar stored a separate copy of the request directory, so a response with many Set-Cookie headers on a long request path retained memory proportional to the number of cookies multiplied by the directory length. This variant requires redirect following or an attacker-supplied request URL.\n\nThe jar also escaped the request path once for every stored cookie path when building a Cookie header. A response that stores cookies at many distinct paths and returns a long Location header triggers this cost even when redirects are not followed, so default clients are affected. Network timeouts do not bound this synchronous work.\n\nVersion 2.17.0 bounds the request path exposed to the cookie jar.\n  \nSeverity: 6.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. CVE-2026-161067\n2. 26.12.29 오후7:18\n3. HTTPX2 before 2.17.0 passed the full request URL t",
-      "cve_id": "CVE-2026-161067",
-      "cvss": "",
-      "severity": "",
-      "link": "https://cvefeed.io/vuln/detail/CVE-2026-161067",
-      "source": "cvefeed",
-      "published": "2026-12-29T19:18:48+09:00",
       "lang": "en"
     }
   ],
