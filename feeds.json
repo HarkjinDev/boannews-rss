@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T17:31:30.276104+09:00",
+  "fetched_at": "2027-01-02T18:01:13.057577+09:00",
   "security_news": [
     {
       "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
@@ -4812,57 +4812,39 @@
       "source": "naver",
       "published": "2026-12-30T18:16:00+09:00",
       "lang": "ko"
-    },
-    {
-      "title": "[이슈플러스] 구글마저 뚫렸다…국내외 클라우드 보안 비상",
-      "summary": "해킹 피해를 입은 가운데 글로벌 빅테크인 구글마저 뚫렸습니다. 이번에는 인공지능(AI) 모델의 코드가 유출됐는데요. 산업2부 최연두 기자와 자세히 알아보겠습니다. 안녕하세요. 안녕하세요. [앵커] 구글이 해킹 공격을...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 구글 AI 모델 코드, 4200만 건 유출\n2. AI 모델 학습 데이터 270GB, API 키 12개 유출\n3. 국내외 클라우드 보안 비상, 구글 및 관련 기업 조사",
-      "link": "https://www.sentv.co.kr/article/view/sentv202612300097",
-      "source": "naver",
-      "published": "2026-12-30T17:56:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "티빙, 1년 넘게 CI 안전조치 소홀…과태료 1125만원 제재",
-      "summary": "당시 조사에서는 티빙이 2024년 모의해킹을 통해 보안 취약점을 발견하고도 개선하지 않은 사실이 드러난 바 있다. 방미통위는 향후 사업자의 CI 운영·관리 실태를 지속적으로 점검하고 이용자 보호를 위한 제도...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 티빙, 1년 이상 CI 안전조치 소홀로 과태료 1125만원 부과\n2. 2024년 모의해킹서 발견된 취약점 개선 미흡\n3. 방미통위, CI 운영·관리 점검 및 이용자 보호 제도 강화",
-      "link": "https://n.news.naver.com/mnews/article/014/0005626800?sid=105",
-      "source": "naver",
-      "published": "2026-12-30T17:51:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "개인식별정보 1323만건 유출된 티빙…안전관리 규정도 없었다",
-      "summary": "지난 9월 과학기술정보통신부는 티빙이 해킹당해 중복 계정을 포함한 3954만개 계정의 정보가 유출됐으며 보안관리도 부실했다고 발표했다. 개인정보보호위원회는 내년 1분기 중 별도 제재에 나설 예정이다. 김종철...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. 티빙, 1323만 건 개인식별정보 유출 발생\n2. 3954만 계정 정보 유출, 보안 관리 부실 드러나\n3. 과기정통부 발표, 개인정보위 1분기 제재 예정",
-      "link": "https://n.news.naver.com/mnews/article/032/0003492225?sid=102",
-      "source": "naver",
-      "published": "2026-12-30T17:46:00+09:00",
-      "lang": "ko"
-    },
-    {
-      "title": "AI 전환 속도 내는 금융지주…정보보호 조직 강화",
-      "summary": "올해 KB국민·신한·하나·우리은행에서 잇따라 해킹에 따른 고객정보 유출 사고가 발생하면서 금융권 전반의 정보보호 및 사이버 위협 대응 역량 강화 필요성이 커졌다. 이런 가운데 금융회사들은 생성형 AI를 활용한...",
-      "content": "",
-      "title_ko": null,
-      "summary_ko": null,
-      "summary_3lines": "1. KB국민·신한·하나·우리은행 등에서 고객 정보 유출 사고 발생.\n2. 금융권, 생성형 AI 활용해 사이버 위협 대응 역량 강화.\n3. 금융지주, 정보보호 조직 강화로 AI 전환 가속화.",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762890",
-      "source": "naver",
-      "published": "2026-12-30T17:36:00+09:00",
-      "lang": "ko"
     }
   ],
   "vulnerability": [
+    {
+      "title": "CVE-2026-103609 - PKCS#12 bag-decryption KDF iteration count unbounded in the BC-FJA key store (DoS), incomplete fix for CVE-2026-13586",
+      "summary": "CVE ID :CVE-2026-103609\n  \nPublished : Jan. 2, 2027, 8:18 a.m. | 26 minutes ago\n  \nDescription :In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-40RC2 key stores of the BCFIPS provider did not bound the PBE iteration count of the encrypted bags (the encryptedData certificate bag and the pkcs8ShroudedKeyBag, under PKCS#12 PBE or PBES2/PBKDF2) read from a store, so KeyStore.load() of a crafted PKCS#12 file ran the key derivation with a file-supplied count near 2^31 before anything in the file could be checked, holding a thread for tens of minutes of CPU per bag, with the MacData removed or with a valid MacData. The fix for CVE-2026-13586 bounded only the MacData iteration count. bc-fips 2.1.4 rejects an iteration count above org.bouncycastle.pbe.max_iteration_count (default 10,000,000) in its PBE Cipher, Mac and SecretKeyFactory implementations before deriving. The PKCS#12 key store is not available in approved-only mode.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-103609\n  \nPublished : Jan. 2, 2027, 8:18 a.m. | 26 minutes ago\n  \nDescription :In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-40RC2 key stores of the BCFIPS provider did not bound the PBE iteration count of the encrypted bags (the encryptedData certificate bag and the pkcs8ShroudedKeyBag, under PKCS#12 PBE or PBES2/PBKDF2) read from a store, so KeyStore.load() of a crafted PKCS#12 file ran the key derivation with a file-supplied count near 2^31 before anything in the file could be checked, holding a thread for tens of minutes of CPU per bag, with the MacData removed or with a valid MacData. The fix for CVE-2026-13586 bounded only the MacData iteration count. bc-fips 2.1.4 rejects an iteration count above org.bouncycastle.pbe.max_iteration_count (default 10,000,000) in its PBE Cipher, Mac and SecretKeyFactory implementations before deriving. The PKCS#12 key store is not available in approved-only mode.\n  \nSeverity: 5.3 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-103609\n2. 27.01.02 오후5:18\n3. In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.",
+      "cve_id": "CVE-2026-103609",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-103609",
+      "source": "cvefeed",
+      "published": "2027-01-02T17:18:51+09:00",
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-103616 - NTRU+ decapsulation returns a predictable or message-dependent secret for a rejected ciphertext instead of reporting the rejection",
+      "summary": "CVE ID :CVE-2026-103616\n  \nPublished : Jan. 2, 2027, 8:11 a.m. | 33 minutes ago\n  \nDescription :In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation, which rejects invalid ciphertexts explicitly, and returned a secret for a rejected ciphertext: all zero bytes when the re-encryption check failed, and, because the port of the message decoding check's unsigned failure flag used a signed shift, the real secret derived from the decrypted message with only the low bit of each byte cleared when that check failed. An attacker able to submit chosen ciphertexts to a reused decapsulation key and observe a function of the resulting secret obtained a plaintext-checking oracle, which could be used toward recovery of the private key. Keys used for a single decapsulation are not exposed. A rejected ciphertext now raises an exception, non-canonical ciphertext and public key encodings are refused, and secrets for valid ciphertexts are unchanged.\n  \nSeverity: 4.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "description": "CVE ID :CVE-2026-103616\n  \nPublished : Jan. 2, 2027, 8:11 a.m. | 33 minutes ago\n  \nDescription :In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation, which rejects invalid ciphertexts explicitly, and returned a secret for a rejected ciphertext: all zero bytes when the re-encryption check failed, and, because the port of the message decoding check's unsigned failure flag used a signed shift, the real secret derived from the decrypted message with only the low bit of each byte cleared when that check failed. An attacker able to submit chosen ciphertexts to a reused decapsulation key and observe a function of the resulting secret obtained a plaintext-checking oracle, which could be used toward recovery of the private key. Keys used for a single decapsulation are not exposed. A rejected ciphertext now raises an exception, non-canonical ciphertext and public key encodings are refused, and secrets for valid ciphertexts are unchanged.\n  \nSeverity: 4.6 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "title_ko": null,
+      "summary_ko": null,
+      "summary_3lines": "1. CVE-2026-103616\n2. 27.01.02 오후5:11\n3. In Bouncy Castle for Java from 1.84 before 1.87, N",
+      "cve_id": "CVE-2026-103616",
+      "cvss": "",
+      "severity": "",
+      "link": "https://cvefeed.io/vuln/detail/CVE-2026-103616",
+      "source": "cvefeed",
+      "published": "2027-01-02T17:11:24+09:00",
+      "lang": "en"
+    },
     {
       "title": "CVE-2027-26797 - Vercel Workflow Webhook Token Exposure and Unauthorized Workflow Resumption",
       "summary": "CVE ID :CVE-2027-26797\n  \nPublished : Jan. 2, 2027, 6:10 a.m. | 5 minutes ago\n  \nDescription :In Vercel Workflow @workflow/web through 5.6.11, users can sometimes recover live webhook hook tokens from RunUsage span names because fetchRunUsage is not blocked. A read-only authenticated web UI user obtains a live webhook bearer token intended to be a write capability. The token alone authorizes the public workflow webhook route, and thus the user can resume a paused workflow, which has security relevance in some situations.\n  \nSeverity: 6.0 | MEDIUM\n  \n  Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
